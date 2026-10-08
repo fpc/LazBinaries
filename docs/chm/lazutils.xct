@@ -244,6 +244,7 @@
    WriteAssign compwriterpas/tcompwriterpas.writeassign.html
    WriteWithDo compwriterpas/tcompwriterpas.writewithdo.html
    WriteWithEnd compwriterpas/tcompwriterpas.writewithend.html
+   WriteError compwriterpas/tcompwriterpas.writeerror.html
    GetComponentPath compwriterpas/tcompwriterpas.getcomponentpath.html
    GetBoolLiteral compwriterpas/tcompwriterpas.getboolliteral.html
    GetCharLiteral compwriterpas/tcompwriterpas.getcharliteral.html
@@ -476,6 +477,7 @@
   FileIsInDirectory fileutil/fileisindirectory.html
   GetAllFilesMask fileutil/getallfilesmask.html
   GetExeExt fileutil/getexeext.html
+  ReadFileToBytes fileutil/readfiletobytes.html
   ReadFileToString fileutil/readfiletostring.html
   SearchFileInPath fileutil/searchfileinpath.html
   SearchAllFilesInPath fileutil/searchallfilesinpath.html
@@ -513,6 +515,7 @@
   Distance graphmath/distance.html
   EccentricAngle graphmath/eccentricangle.html
   EllipseRadialLength graphmath/ellipseradiallength.html
+  EllipseRadialLengthFromPolarAngle graphmath/ellipseradiallengthfrompolarangle.html
   EllipsePolygon graphmath/ellipsepolygon.html
   FloatPoint graphmath/floatpoint.html
   LineEndPoint graphmath/lineendpoint.html
@@ -1163,7 +1166,6 @@
    IsLegacyList laz2_xmlcfg/txmlconfig.islegacylist.html
    GetListItemCount laz2_xmlcfg/txmlconfig.getlistitemcount.html
    GetListItemXPath laz2_xmlcfg/txmlconfig.getlistitemxpath.html
-   SetListItemCount laz2_xmlcfg/txmlconfig.setlistitemcount.html
    Modified laz2_xmlcfg/txmlconfig.modified.html
    InvalidatePathCache laz2_xmlcfg/txmlconfig.invalidatepathcache.html
    Filename laz2_xmlcfg/txmlconfig.filename.html
@@ -1175,6 +1177,8 @@
    ReadProperty laz2_xmlcfg/trttixmlconfig.readproperty.html
    WriteObject laz2_xmlcfg/trttixmlconfig.writeobject.html
    ReadObject laz2_xmlcfg/trttixmlconfig.readobject.html
+   CheckPropertyDefault laz2_xmlcfg/trttixmlconfig.checkpropertydefault.html
+   WriteAllNestedObjects laz2_xmlcfg/trttixmlconfig.writeallnestedobjects.html
   CompareDomNodeNames laz2_xmlcfg/comparedomnodenames.html
  Laz2_XMLRead laz2_xmlread/index.html
   TErrorSeverity laz2_xmlread/terrorseverity.html
@@ -1470,15 +1474,17 @@
    Destroy lazclasses/tfreenotifyingobject.destroy.html
    AddFreeNotification lazclasses/tfreenotifyingobject.addfreenotification.html
    RemoveFreeNotification lazclasses/tfreenotifyingobject.removefreenotification.html
+  TRefCountedGeneric lazclasses/trefcountedgeneric.html
+   DoFree lazclasses/trefcountedgeneric.dofree.html
+   DoReferenceAdded lazclasses/trefcountedgeneric.doreferenceadded.html
+   DoReferenceReleased lazclasses/trefcountedgeneric.doreferencereleased.html
+   RefCount lazclasses/trefcountedgeneric.refcount.html
+   Create lazclasses/trefcountedgeneric.create.html
+   DoDestroy lazclasses/trefcountedgeneric.dodestroy.html
+   AddReference lazclasses/trefcountedgeneric.addreference.html
+   ReleaseReference lazclasses/trefcountedgeneric.releasereference.html
   TRefCountedObject lazclasses/trefcountedobject.html
-   DoFree lazclasses/trefcountedobject.dofree.html
-   DoReferenceAdded lazclasses/trefcountedobject.doreferenceadded.html
-   DoReferenceReleased lazclasses/trefcountedobject.doreferencereleased.html
-   RefCount lazclasses/trefcountedobject.refcount.html
-   Create lazclasses/trefcountedobject.create.html
    Destroy lazclasses/trefcountedobject.destroy.html
-   AddReference lazclasses/trefcountedobject.addreference.html
-   ReleaseReference lazclasses/trefcountedobject.releasereference.html
   TRefCntObjList lazclasses/trefcntobjlist.html
    Notify lazclasses/trefcntobjlist.notify.html
   ReleaseRefAndNil lazclasses/releaserefandnil.html
@@ -1666,6 +1672,10 @@
   TPathDelimSwitch lazfileutils/tpathdelimswitch.html
   TPhysicalFilenameOnError lazfileutils/tphysicalfilenameonerror.html
   TInvalidateFileStateCacheEvent lazfileutils/tinvalidatefilestatecacheevent.html
+  TUnicodeSearchRecHelper lazfileutils/tunicodesearchrechelper.html
+   UniversalTime lazfileutils/tunicodesearchrechelper.universaltime.html
+  TRawbyteSearchRecHelper lazfileutils/trawbytesearchrechelper.html
+   UniversalTime lazfileutils/trawbytesearchrechelper.universaltime.html
   CompareFilenames lazfileutils/comparefilenames.html
   CompareFilenamesIgnoreCase lazfileutils/comparefilenamesignorecase.html
   CompareFilenameStarts lazfileutils/comparefilenamestarts.html
@@ -1673,6 +1683,7 @@
   CompareFileExt lazfileutils/comparefileext.html
   FilenameExtIs lazfileutils/filenameextis.html
   FilenameExtIn lazfileutils/filenameextin.html
+  GetLazNormalizedFilename lazfileutils/getlaznormalizedfilename.html
   DirPathExists lazfileutils/dirpathexists.html
   DirectoryIsWritable lazfileutils/directoryiswritable.html
   ExtractFileNameOnly lazfileutils/extractfilenameonly.html
@@ -1716,6 +1727,7 @@
   FileExistsUTF8 lazfileutils/fileexistsutf8.html
   FileExistsTreatPackageAsFile lazfileutils/fileexiststreatpackageasfile.html
   FileAgeUTF8 lazfileutils/fileageutf8.html
+  UniversalFileAgeUtf8 lazfileutils/universalfileageutf8.html
   DirectoryExistsUTF8 lazfileutils/directoryexistsutf8.html
   ExpandFileNameUTF8 lazfileutils/expandfilenameutf8.html
   FindFirstUTF8 lazfileutils/findfirstutf8.html
@@ -1737,6 +1749,7 @@
   FileCreateUTF8 lazfileutils/filecreateutf8.html
   FileSizeUtf8 lazfileutils/filesizeutf8.html
   GetFileDescription lazfileutils/getfiledescription.html
+  GetPermissions lazfileutils/getpermissions.html
   ReadAllLinks lazfileutils/readalllinks.html
   TryReadAllLinks lazfileutils/tryreadalllinks.html
   GetShellLinkTarget lazfileutils/getshelllinktarget.html
@@ -1777,99 +1790,158 @@
  LazListClasses lazlistclasses/index.html
   TLazStorageMemShrinkProc lazlistclasses/tlazstoragememshrinkproc.html
   TLazStorageMemGrowProc lazlistclasses/tlazstoragememgrowproc.html
-  TLazPagedListObjParent lazlistclasses/tlazpagedlistobjparent.html
-  TLazListClassesItemSize lazlistclasses/tlazlistclassesitemsize.html
-   ItemSize lazlistclasses/tlazlistclassesitemsize.itemsize.html
-  TLazListClassesVarItemSize lazlistclasses/tlazlistclassesvaritemsize.html
-   ItemSize lazlistclasses/tlazlistclassesvaritemsize.itemsize.html
-  TLazListClassesInternalMem lazlistclasses/tlazlistclassesinternalmem.html
-   TMemRecord lazlistclasses/tlazlistclassesinternalmem.tmemrecord.html
-   PMemRecord lazlistclasses/tlazlistclassesinternalmem.pmemrecord.html
-   CapacityFast lazlistclasses/tlazlistclassesinternalmem.capacityfast.html
-   Init lazlistclasses/tlazlistclassesinternalmem.init.html
-   Alloc lazlistclasses/tlazlistclassesinternalmem.alloc.html
-   Free lazlistclasses/tlazlistclassesinternalmem.free.html
-   IsAllocated lazlistclasses/tlazlistclassesinternalmem.isallocated.html
-   Capacity lazlistclasses/tlazlistclassesinternalmem.capacity.html
-   Count lazlistclasses/tlazlistclassesinternalmem.count.html
-   DataPointer lazlistclasses/tlazlistclassesinternalmem.datapointer.html
-   FirstItemPointer lazlistclasses/tlazlistclassesinternalmem.firstitempointer.html
-   FirstItemIndex lazlistclasses/tlazlistclassesinternalmem.firstitemindex.html
+  TLazListAspectCapacityCallback lazlistclasses/tlazlistaspectcapacitycallback.html
+  TLazListAspectItemSiz lazlistclasses/tlazlistaspectitemsiz.html
+   ItemSize lazlistclasses/tlazlistaspectitemsiz.itemsize.html
+  TLazListAspectVarItemSize lazlistclasses/tlazlistaspectvaritemsize.html
+   ItemSize lazlistclasses/tlazlistaspectvaritemsize.itemsize.html
+  TLazListAspectMemInitZero lazlistclasses/tlazlistaspectmeminitzero.html
+   InitMem lazlistclasses/tlazlistaspectmeminitzero.initmem.html
+   FinalizeMem lazlistclasses/tlazlistaspectmeminitzero.finalizemem.html
+  TLazListAspectMemAllocZero lazlistclasses/tlazlistaspectmemalloczero.html
+   InitMemOnce lazlistclasses/tlazlistaspectmemalloczero.initmemonce.html
+  TLazListAspectMemInitManagedRefCnt lazlistclasses/tlazlistaspectmeminitmanagedrefcnt.html
+   InitMem lazlistclasses/tlazlistaspectmeminitmanagedrefcnt.initmem.html
+   FinalizeMem lazlistclasses/tlazlistaspectmeminitmanagedrefcnt.finalizemem.html
+  TLazListAspectCapacityExp0x8000 lazlistclasses/tlazlistaspectcapacityexp0x8000.html
+   GrowCapacity lazlistclasses/tlazlistaspectcapacityexp0x8000.growcapacity.html
+   ShrinkCapacity lazlistclasses/tlazlistaspectcapacityexp0x8000.shrinkcapacity.html
+  TGenListAspectCapacityCallback lazlistclasses/tgenlistaspectcapacitycallback.html
+   FGrowProc lazlistclasses/tgenlistaspectcapacitycallback.fgrowproc.html
+   FShrinkProc lazlistclasses/tgenlistaspectcapacitycallback.fshrinkproc.html
+   FFallBack lazlistclasses/tgenlistaspectcapacitycallback.ffallback.html
+   Init lazlistclasses/tgenlistaspectcapacitycallback.init.html
+   GrowCapacity lazlistclasses/tgenlistaspectcapacitycallback.growcapacity.html
+   ShrinkCapacity lazlistclasses/tgenlistaspectcapacitycallback.shrinkcapacity.html
+  TLazListAspectCapacityFixed lazlistclasses/tlazlistaspectcapacityfixed.html
+   GrowCapacity lazlistclasses/tlazlistaspectcapacityfixed.growcapacity.html
+   ShrinkCapacity lazlistclasses/tlazlistaspectcapacityfixed.shrinkcapacity.html
+  TLazListAspectCapacityFieldConst lazlistclasses/tlazlistaspectcapacityfieldconst.html
+   TCapacityOrdT lazlistclasses/tlazlistaspectcapacityfieldconst.tcapacityordt.html
+   TCAWrap lazlistclasses/tlazlistaspectcapacityfieldconst.tcawrap.html
+  TLazListAspectRangeIndexCheckReturnNil lazlistclasses/tlazlistaspectrangeindexcheckreturnnil.html
+   CheckIndex lazlistclasses/tlazlistaspectrangeindexcheckreturnnil.checkindex.html
+   CheckInsert lazlistclasses/tlazlistaspectrangeindexcheckreturnnil.checkinsert.html
+   CheckDelete lazlistclasses/tlazlistaspectrangeindexcheckreturnnil.checkdelete.html
+   CheckMove lazlistclasses/tlazlistaspectrangeindexcheckreturnnil.checkmove.html
+   CheckSwap lazlistclasses/tlazlistaspectrangeindexcheckreturnnil.checkswap.html
+  TLazListClassesIndexError lazlistclasses/tlazlistclassesindexerror.html
+  TLazListAspectRangeIndexCheckExcept lazlistclasses/tlazlistaspectrangeindexcheckexcept.html
+   CheckIndex lazlistclasses/tlazlistaspectrangeindexcheckexcept.checkindex.html
+   CheckInsert lazlistclasses/tlazlistaspectrangeindexcheckexcept.checkinsert.html
+   CheckDelete lazlistclasses/tlazlistaspectrangeindexcheckexcept.checkdelete.html
+   CheckMove lazlistclasses/tlazlistaspectrangeindexcheckexcept.checkmove.html
+   CheckSwap lazlistclasses/tlazlistaspectrangeindexcheckexcept.checkswap.html
+  TGenListConfig_4 lazlistclasses/tgenlistconfig_4.html
+   TSizeT lazlistclasses/tgenlistconfig_4.tsizet.html
+   TInitMemT lazlistclasses/tgenlistconfig_4.tinitmemt.html
+   TCapacityT lazlistclasses/tgenlistconfig_4.tcapacityt.html
+   TIdxCheckT lazlistclasses/tgenlistconfig_4.tidxcheckt.html
+  TLazListConfigFixSize lazlistclasses/tlazlistconfigfixsize.html
+   _TC lazlistclasses/tlazlistconfigfixsize._tc.html
+  TGenListConfigFixSize_3 lazlistclasses/tgenlistconfigfixsize_3.html
+   TInitMemT lazlistclasses/tgenlistconfigfixsize_3.tinitmemt.html
+   TCapacityT lazlistclasses/tgenlistconfigfixsize_3.tcapacityt.html
+   TIdxCheckT lazlistclasses/tgenlistconfigfixsize_3.tidxcheckt.html
+  TLazListConfigVarSize lazlistclasses/tlazlistconfigvarsize.html
+   TSizeT lazlistclasses/tlazlistconfigvarsize.tsizet.html
+  TGenListConfigVarSize_3 lazlistclasses/tgenlistconfigvarsize_3.html
+   TInitMemT lazlistclasses/tgenlistconfigvarsize_3.tinitmemt.html
+   TCapacityT lazlistclasses/tgenlistconfigvarsize_3.tcapacityt.html
+   TIdxCheckT lazlistclasses/tgenlistconfigvarsize_3.tidxcheckt.html
+  TGenListConfigExp_3 lazlistclasses/tgenlistconfigexp_3.html
+  TGenListConfigVarSizeExp_2 lazlistclasses/tgenlistconfigvarsizeexp_2.html
+  TGenListConfigFixSizeExp_2 lazlistclasses/tgenlistconfigfixsizeexp_2.html
+  TGenListConfig_1 lazlistclasses/tgenlistconfig_1.html
+  TLazListConfigFixSize_0 lazlistclasses/tlazlistconfigfixsize_0.html
+  TLazListConfigVarSize_0 lazlistclasses/tlazlistconfigvarsize_0.html
+  TGenListConfigVarSizeNoIdx_2 lazlistclasses/tgenlistconfigvarsizenoidx_2.html
+  TGenListConfigFixSizeNoIdx_2 lazlistclasses/tgenlistconfigfixsizenoidx_2.html
+  TGenListClasses_CapacityFld lazlistclasses/tgenlistclasses_capacityfld.html
+   TCapacityFieldT lazlistclasses/tgenlistclasses_capacityfld.tcapacityfieldt.html
+  TTypeToPointerGeneric lazlistclasses/ttypetopointergeneric.html
+   PT lazlistclasses/ttypetopointergeneric.pt.html
+  TGenLazShiftList lazlistclasses/tgenlazshiftlist.html
+   FItemSize lazlistclasses/tgenlazshiftlist.fitemsize.html
+   FCapacity lazlistclasses/tgenlazshiftlist.fcapacity.html
+   FCapacityAccessor lazlistclasses/tgenlazshiftlist.fcapacityaccessor.html
+   FInitMem lazlistclasses/tgenlazshiftlist.finitmem.html
+   FIndexChecker lazlistclasses/tgenlazshiftlist.findexchecker.html
+   SetCapacityEx lazlistclasses/tgenlazshiftlist.setcapacityex.html
+   ItemPointerFast lazlistclasses/tgenlazshiftlist.itempointerfast.html
+   Create lazlistclasses/tgenlazshiftlist.create.html
+   Destroy lazlistclasses/tgenlazshiftlist.destroy.html
+   InsertRows lazlistclasses/tgenlazshiftlist.insertrows.html
+   DeleteRows lazlistclasses/tgenlazshiftlist.deleterows.html
+   MoveRows lazlistclasses/tgenlazshiftlist.moverows.html
+   SwapEntries lazlistclasses/tgenlazshiftlist.swapentries.html
+   DebugDump lazlistclasses/tgenlazshiftlist.debugdump.html
+   IndexOf lazlistclasses/tgenlazshiftlist.indexof.html
+   Capacity lazlistclasses/tgenlazshiftlist.capacity.html
+   Count lazlistclasses/tgenlazshiftlist.count.html
+   ItemSize lazlistclasses/tgenlazshiftlist.itemsize.html
+   ItemPointer lazlistclasses/tgenlazshiftlist.itempointer.html
+  TGenLazShiftListVarSize lazlistclasses/tgenlazshiftlistvarsize.html
+   Create lazlistclasses/tgenlazshiftlistvarsize.create.html
   TLazShiftBufferListObjBase lazlistclasses/tlazshiftbufferlistobjbase.html
-   GrowCapacity lazlistclasses/tlazshiftbufferlistobjbase.growcapacity.html
-   ShrinkCapacity lazlistclasses/tlazshiftbufferlistobjbase.shrinkcapacity.html
-   SetCapacityEx lazlistclasses/tlazshiftbufferlistobjbase.setcapacityex.html
-   InsertRowsEx lazlistclasses/tlazshiftbufferlistobjbase.insertrowsex.html
-   DeleteRowsEx lazlistclasses/tlazshiftbufferlistobjbase.deleterowsex.html
-   ItemPointerFast lazlistclasses/tlazshiftbufferlistobjbase.itempointerfast.html
-   Create lazlistclasses/tlazshiftbufferlistobjbase.create.html
-   Destroy lazlistclasses/tlazshiftbufferlistobjbase.destroy.html
-   InsertRows lazlistclasses/tlazshiftbufferlistobjbase.insertrows.html
-   DeleteRows lazlistclasses/tlazshiftbufferlistobjbase.deleterows.html
-   MoveRows lazlistclasses/tlazshiftbufferlistobjbase.moverows.html
-   SwapEntries lazlistclasses/tlazshiftbufferlistobjbase.swapentries.html
-   DebugDump lazlistclasses/tlazshiftbufferlistobjbase.debugdump.html
-   Capacity lazlistclasses/tlazshiftbufferlistobjbase.capacity.html
-   Count lazlistclasses/tlazshiftbufferlistobjbase.count.html
-   ItemPointer lazlistclasses/tlazshiftbufferlistobjbase.itempointer.html
   TLazShiftBufferListObj lazlistclasses/tlazshiftbufferlistobj.html
-   Create lazlistclasses/tlazshiftbufferlistobj.create.html
+  TGenLazShiftListFixedSize lazlistclasses/tgenlazshiftlistfixedsize.html
+  TGenLazShiftListFixedType lazlistclasses/tgenlazshiftlistfixedtype.html
+   IndexOf lazlistclasses/tgenlazshiftlistfixedtype.indexof.html
+   Items lazlistclasses/tgenlazshiftlistfixedtype.items.html
   TLazShiftBufferListObjGen lazlistclasses/tlazshiftbufferlistobjgen.html
-   InsertRowsEx lazlistclasses/tlazshiftbufferlistobjgen.insertrowsex.html
-   DeleteRowsEx lazlistclasses/tlazshiftbufferlistobjgen.deleterowsex.html
-   ItemPointerFast lazlistclasses/tlazshiftbufferlistobjgen.itempointerfast.html
-   Create lazlistclasses/tlazshiftbufferlistobjgen.create.html
-   Destroy lazlistclasses/tlazshiftbufferlistobjgen.destroy.html
-   InsertRows lazlistclasses/tlazshiftbufferlistobjgen.insertrows.html
-   DeleteRows lazlistclasses/tlazshiftbufferlistobjgen.deleterows.html
-   MoveRows lazlistclasses/tlazshiftbufferlistobjgen.moverows.html
-   SwapEntries lazlistclasses/tlazshiftbufferlistobjgen.swapentries.html
-   DebugDump lazlistclasses/tlazshiftbufferlistobjgen.debugdump.html
-   Capacity lazlistclasses/tlazshiftbufferlistobjgen.capacity.html
-   Count lazlistclasses/tlazshiftbufferlistobjgen.count.html
-   ItemPointer lazlistclasses/tlazshiftbufferlistobjgen.itempointer.html
-   IndexOf lazlistclasses/tlazshiftbufferlistobjgen.indexof.html
-   Items lazlistclasses/tlazshiftbufferlistobjgen.items.html
+  TGenLazRoundList lazlistclasses/tgenlazroundlist.html
+   FItemSize lazlistclasses/tgenlazroundlist.fitemsize.html
+   FCapacity lazlistclasses/tgenlazroundlist.fcapacity.html
+   FCapacityAccessor lazlistclasses/tgenlazroundlist.fcapacityaccessor.html
+   FInitMem lazlistclasses/tgenlazroundlist.finitmem.html
+   FIndexChecker lazlistclasses/tgenlazroundlist.findexchecker.html
+   InternalMoveUp lazlistclasses/tgenlazroundlist.internalmoveup.html
+   InternalMoveDown lazlistclasses/tgenlazroundlist.internalmovedown.html
+   MoveRowsUp lazlistclasses/tgenlazroundlist.moverowsup.html
+   MoveRowsDown lazlistclasses/tgenlazroundlist.moverowsdown.html
+   SetCapacityEx lazlistclasses/tgenlazroundlist.setcapacityex.html
+   ItemPointerFast lazlistclasses/tgenlazroundlist.itempointerfast.html
+   Create lazlistclasses/tgenlazroundlist.create.html
+   Destroy lazlistclasses/tgenlazroundlist.destroy.html
+   InsertRows lazlistclasses/tgenlazroundlist.insertrows.html
+   DeleteRows lazlistclasses/tgenlazroundlist.deleterows.html
+   MoveRows lazlistclasses/tgenlazroundlist.moverows.html
+   SwapEntries lazlistclasses/tgenlazroundlist.swapentries.html
+   DebugDump lazlistclasses/tgenlazroundlist.debugdump.html
+   Capacity lazlistclasses/tgenlazroundlist.capacity.html
+   Count lazlistclasses/tgenlazroundlist.count.html
+   ItemSize lazlistclasses/tgenlazroundlist.itemsize.html
+   ItemPointer lazlistclasses/tgenlazroundlist.itempointer.html
+  TGenLazRoundListVarSize lazlistclasses/tgenlazroundlistvarsize.html
+   Create lazlistclasses/tgenlazroundlistvarsize.create.html
   TLazRoundBufferListObjBase lazlistclasses/tlazroundbufferlistobjbase.html
-   InternalMoveUp lazlistclasses/tlazroundbufferlistobjbase.internalmoveup.html
-   InternalMoveDown lazlistclasses/tlazroundbufferlistobjbase.internalmovedown.html
-   GrowCapacity lazlistclasses/tlazroundbufferlistobjbase.growcapacity.html
-   ShrinkCapacity lazlistclasses/tlazroundbufferlistobjbase.shrinkcapacity.html
-   SetCapacityEx lazlistclasses/tlazroundbufferlistobjbase.setcapacityex.html
-   InsertRowsEx lazlistclasses/tlazroundbufferlistobjbase.insertrowsex.html
-   DeleteRowsEx lazlistclasses/tlazroundbufferlistobjbase.deleterowsex.html
-   ItemPointerFast lazlistclasses/tlazroundbufferlistobjbase.itempointerfast.html
-   Create lazlistclasses/tlazroundbufferlistobjbase.create.html
-   Destroy lazlistclasses/tlazroundbufferlistobjbase.destroy.html
-   InsertRows lazlistclasses/tlazroundbufferlistobjbase.insertrows.html
-   DeleteRows lazlistclasses/tlazroundbufferlistobjbase.deleterows.html
-   MoveRows lazlistclasses/tlazroundbufferlistobjbase.moverows.html
-   SwapEntries lazlistclasses/tlazroundbufferlistobjbase.swapentries.html
-   DebugDump lazlistclasses/tlazroundbufferlistobjbase.debugdump.html
-   Capacity lazlistclasses/tlazroundbufferlistobjbase.capacity.html
-   Count lazlistclasses/tlazroundbufferlistobjbase.count.html
-   ItemPointer lazlistclasses/tlazroundbufferlistobjbase.itempointer.html
   TLazRoundBufferListObj lazlistclasses/tlazroundbufferlistobj.html
-   Create lazlistclasses/tlazroundbufferlistobj.create.html
+  TGenLazRoundListFixedSize lazlistclasses/tgenlazroundlistfixedsize.html
+  TGenLazRoundListFixedType lazlistclasses/tgenlazroundlistfixedtype.html
+   IndexOf lazlistclasses/tgenlazroundlistfixedtype.indexof.html
+   Items lazlistclasses/tgenlazroundlistfixedtype.items.html
   TLazRoundBufferListObjGen lazlistclasses/tlazroundbufferlistobjgen.html
-   InsertRowsEx lazlistclasses/tlazroundbufferlistobjgen.insertrowsex.html
-   DeleteRowsEx lazlistclasses/tlazroundbufferlistobjgen.deleterowsex.html
-   ItemPointerFast lazlistclasses/tlazroundbufferlistobjgen.itempointerfast.html
-   Create lazlistclasses/tlazroundbufferlistobjgen.create.html
-   Destroy lazlistclasses/tlazroundbufferlistobjgen.destroy.html
-   InsertRows lazlistclasses/tlazroundbufferlistobjgen.insertrows.html
-   DeleteRows lazlistclasses/tlazroundbufferlistobjgen.deleterows.html
-   MoveRows lazlistclasses/tlazroundbufferlistobjgen.moverows.html
-   SwapEntries lazlistclasses/tlazroundbufferlistobjgen.swapentries.html
-   DebugDump lazlistclasses/tlazroundbufferlistobjgen.debugdump.html
-   Capacity lazlistclasses/tlazroundbufferlistobjgen.capacity.html
-   Count lazlistclasses/tlazroundbufferlistobjgen.count.html
-   ItemPointer lazlistclasses/tlazroundbufferlistobjgen.itempointer.html
-   IndexOf lazlistclasses/tlazroundbufferlistobjgen.indexof.html
-   Items lazlistclasses/tlazroundbufferlistobjgen.items.html
+  __TLazListAspectPageSizeExpConstBase lazlistclasses/__tlazlistaspectpagesizeexpconstbase.html
+   Init lazlistclasses/__tlazlistaspectpagesizeexpconstbase.init.html
+  TLazListAspectPageSizeExpConst_8 lazlistclasses/tlazlistaspectpagesizeexpconst_8.html
+   FPageSizeExp lazlistclasses/tlazlistaspectpagesizeexpconst_8.fpagesizeexp.html
+   FPageSizeMask lazlistclasses/tlazlistaspectpagesizeexpconst_8.fpagesizemask.html
+  TLazListAspectPageSizeExpConst_10 lazlistclasses/tlazlistaspectpagesizeexpconst_10.html
+   FPageSizeExp lazlistclasses/tlazlistaspectpagesizeexpconst_10.fpagesizeexp.html
+   FPageSizeMask lazlistclasses/tlazlistaspectpagesizeexpconst_10.fpagesizemask.html
+  TLazListAspectPageSizeExpConst_12 lazlistclasses/tlazlistaspectpagesizeexpconst_12.html
+   FPageSizeExp lazlistclasses/tlazlistaspectpagesizeexpconst_12.fpagesizeexp.html
+   FPageSizeMask lazlistclasses/tlazlistaspectpagesizeexpconst_12.fpagesizemask.html
+  TGenListPageConfig lazlistclasses/tgenlistpageconfig.html
+   TPageSizeT lazlistclasses/tgenlistpageconfig.tpagesizet.html
+   TPageCapacityFieldT lazlistclasses/tgenlistpageconfig.tpagecapacityfieldt.html
+  __Internal_LazListClassesPgConfConstCapFld lazlistclasses/__internal_lazlistclassespgconfconstcapfld.html
+   TCapacityAccessor lazlistclasses/__internal_lazlistclassespgconfconstcapfld.tcapacityaccessor.html
+  TGenListPageConfigConst lazlistclasses/tgenlistpageconfigconst.html
+   TPageSizeT lazlistclasses/tgenlistpageconfigconst.tpagesizet.html
+   TPageCapacityFieldT lazlistclasses/tgenlistpageconfigconst.tpagecapacityfieldt.html
   TLazFixedRoundBufferListMemBase lazlistclasses/tlazfixedroundbufferlistmembase.html
-   GrowCapacity lazlistclasses/tlazfixedroundbufferlistmembase.growcapacity.html
-   ShrinkCapacity lazlistclasses/tlazfixedroundbufferlistmembase.shrinkcapacity.html
    Mem lazlistclasses/tlazfixedroundbufferlistmembase.mem.html
    AdjustFirstItemOffset lazlistclasses/tlazfixedroundbufferlistmembase.adjustfirstitemoffset.html
    InsertRowsAtStart lazlistclasses/tlazfixedroundbufferlistmembase.insertrowsatstart.html
@@ -1882,36 +1954,45 @@
    MoveBytesToOther lazlistclasses/tlazfixedroundbufferlistmembase.movebytestoother.html
    ItemPointerMasked lazlistclasses/tlazfixedroundbufferlistmembase.itempointermasked.html
    Create lazlistclasses/tlazfixedroundbufferlistmembase.create.html
-   InsertRows lazlistclasses/tlazfixedroundbufferlistmembase.insertrows.html
-   DeleteRows lazlistclasses/tlazfixedroundbufferlistmembase.deleterows.html
+  TGenLazPagedList lazlistclasses/tgenlazpagedlist.html
+   FItemSize lazlistclasses/tgenlazpagedlist.fitemsize.html
+   FPageSize lazlistclasses/tgenlazpagedlist.fpagesize.html
+   FInitMem lazlistclasses/tgenlazpagedlist.finitmem.html
+   FIndexChecker lazlistclasses/tgenlazpagedlist.findexchecker.html
+   FCapacity lazlistclasses/tgenlazpagedlist.fcapacity.html
+   PagePointer lazlistclasses/tgenlazpagedlist.pagepointer.html
+   Create lazlistclasses/tgenlazpagedlist.create.html
+   Destroy lazlistclasses/tgenlazpagedlist.destroy.html
+   InsertRows lazlistclasses/tgenlazpagedlist.insertrows.html
+   DeleteRows lazlistclasses/tgenlazpagedlist.deleterows.html
+   MoveRows lazlistclasses/tgenlazpagedlist.moverows.html
+   DebugDump lazlistclasses/tgenlazpagedlist.debugdump.html
+   IndexOf lazlistclasses/tgenlazpagedlist.indexof.html
+   Capacity lazlistclasses/tgenlazpagedlist.capacity.html
+   Count lazlistclasses/tgenlazpagedlist.count.html
+   PageCount lazlistclasses/tgenlazpagedlist.pagecount.html
+   ItemPointer lazlistclasses/tgenlazpagedlist.itempointer.html
+   GrowProc lazlistclasses/tgenlazpagedlist.growproc.html
+   ShrinkProc lazlistclasses/tgenlazpagedlist.shrinkproc.html
+   ItemSize lazlistclasses/tgenlazpagedlist.itemsize.html
+  TGenLazPagedListVarSize lazlistclasses/tgenlazpagedlistvarsize.html
+   Create lazlistclasses/tgenlazpagedlistvarsize.create.html
   TLazPagedListObjBase lazlistclasses/tlazpagedlistobjbase.html
-   GrowCapacity lazlistclasses/tlazpagedlistobjbase.growcapacity.html
-   ShrinkCapacity lazlistclasses/tlazpagedlistobjbase.shrinkcapacity.html
-   PagePointer lazlistclasses/tlazpagedlistobjbase.pagepointer.html
-   Create lazlistclasses/tlazpagedlistobjbase.create.html
-   Destroy lazlistclasses/tlazpagedlistobjbase.destroy.html
-   InsertRows lazlistclasses/tlazpagedlistobjbase.insertrows.html
-   DeleteRows lazlistclasses/tlazpagedlistobjbase.deleterows.html
-   MoveRows lazlistclasses/tlazpagedlistobjbase.moverows.html
-   DebugDump lazlistclasses/tlazpagedlistobjbase.debugdump.html
-   Capacity lazlistclasses/tlazpagedlistobjbase.capacity.html
-   Count lazlistclasses/tlazpagedlistobjbase.count.html
-   PageCount lazlistclasses/tlazpagedlistobjbase.pagecount.html
-   ItemPointer lazlistclasses/tlazpagedlistobjbase.itempointer.html
-   GrowProc lazlistclasses/tlazpagedlistobjbase.growproc.html
-   ShrinkProc lazlistclasses/tlazpagedlistobjbase.shrinkproc.html
   TLazPagedListObj lazlistclasses/tlazpagedlistobj.html
-   Create lazlistclasses/tlazpagedlistobj.create.html
-  TLazShiftBufferList lazlistclasses/tlazshiftbufferlist.html
-   Create lazlistclasses/tlazshiftbufferlist.create.html
-   Destroy lazlistclasses/tlazshiftbufferlist.destroy.html
-   Add lazlistclasses/tlazshiftbufferlist.add.html
-   Clear lazlistclasses/tlazshiftbufferlist.clear.html
-   Delete lazlistclasses/tlazshiftbufferlist.delete.html
-   Insert lazlistclasses/tlazshiftbufferlist.insert.html
-   Capacity lazlistclasses/tlazshiftbufferlist.capacity.html
-   Count lazlistclasses/tlazshiftbufferlist.count.html
-   ItemPointer lazlistclasses/tlazshiftbufferlist.itempointer.html
+  TGenLazPagedListFixedSize lazlistclasses/tgenlazpagedlistfixedsize.html
+  TGenLazPagedListFixedType lazlistclasses/tgenlazpagedlistfixedtype.html
+   IndexOf lazlistclasses/tgenlazpagedlistfixedtype.indexof.html
+   Items lazlistclasses/tgenlazpagedlistfixedtype.items.html
+  TLazShiftList lazlistclasses/tlazshiftlist.html
+   Create lazlistclasses/tlazshiftlist.create.html
+   Destroy lazlistclasses/tlazshiftlist.destroy.html
+   Add lazlistclasses/tlazshiftlist.add.html
+   Clear lazlistclasses/tlazshiftlist.clear.html
+   Delete lazlistclasses/tlazshiftlist.delete.html
+   Insert lazlistclasses/tlazshiftlist.insert.html
+   Capacity lazlistclasses/tlazshiftlist.capacity.html
+   Count lazlistclasses/tlazshiftlist.count.html
+   ItemPointer lazlistclasses/tlazshiftlist.itempointer.html
   TLazShiftBufferListGen lazlistclasses/tlazshiftbufferlistgen.html
    Create lazlistclasses/tlazshiftbufferlistgen.create.html
    Destroy lazlistclasses/tlazshiftbufferlistgen.destroy.html
@@ -1925,6 +2006,57 @@
    Count lazlistclasses/tlazshiftbufferlistgen.count.html
    ItemPointer lazlistclasses/tlazshiftbufferlistgen.itempointer.html
    Items lazlistclasses/tlazshiftbufferlistgen.items.html
+ LazListClassesBase lazlistclassesbase/index.html
+  TLazListAspectMemInitNone lazlistclassesbase/tlazlistaspectmeminitnone.html
+   Init lazlistclassesbase/tlazlistaspectmeminitnone.init.html
+   InitMem lazlistclassesbase/tlazlistaspectmeminitnone.initmem.html
+   InitMemOnce lazlistclassesbase/tlazlistaspectmeminitnone.initmemonce.html
+   FinalizeMem lazlistclassesbase/tlazlistaspectmeminitnone.finalizemem.html
+  TLazListAspectCapacitySimple lazlistclassesbase/tlazlistaspectcapacitysimple.html
+   Init lazlistclassesbase/tlazlistaspectcapacitysimple.init.html
+   GrowCapacity lazlistclassesbase/tlazlistaspectcapacitysimple.growcapacity.html
+   ShrinkCapacity lazlistclassesbase/tlazlistaspectcapacitysimple.shrinkcapacity.html
+  TLazListAspectCapacityFieldMem lazlistclassesbase/tlazlistaspectcapacityfieldmem.html
+  TLazListAspectRangeNoIndexCheck lazlistclassesbase/tlazlistaspectrangenoindexcheck.html
+   CheckIndex lazlistclassesbase/tlazlistaspectrangenoindexcheck.checkindex.html
+   CheckInsert lazlistclassesbase/tlazlistaspectrangenoindexcheck.checkinsert.html
+   CheckDelete lazlistclassesbase/tlazlistaspectrangenoindexcheck.checkdelete.html
+   CheckMove lazlistclassesbase/tlazlistaspectrangenoindexcheck.checkmove.html
+   CheckSwap lazlistclassesbase/tlazlistaspectrangenoindexcheck.checkswap.html
+  TLazListAspectPageSizeExp lazlistclassesbase/tlazlistaspectpagesizeexp.html
+   FPageSizeMask lazlistclassesbase/tlazlistaspectpagesizeexp.fpagesizemask.html
+   FPageSizeExp lazlistclassesbase/tlazlistaspectpagesizeexp.fpagesizeexp.html
+   Init lazlistclassesbase/tlazlistaspectpagesizeexp.init.html
+  __Internal__TMemRecord lazlistclassesbase/__internal__tmemrecord.html
+   FirstItemIdx lazlistclassesbase/__internal__tmemrecord.firstitemidx.html
+   Count lazlistclassesbase/__internal__tmemrecord.count.html
+   Capacity lazlistclassesbase/__internal__tmemrecord.capacity.html
+   Data lazlistclassesbase/__internal__tmemrecord.data.html
+  TGenListClassesInternalMem lazlistclassesbase/tgenlistclassesinternalmem.html
+   TMemRecord lazlistclassesbase/tgenlistclassesinternalmem.tmemrecord.html
+   PMemRecord lazlistclassesbase/tgenlistclassesinternalmem.pmemrecord.html
+   FMem lazlistclassesbase/tgenlistclassesinternalmem.fmem.html
+   GetCount lazlistclassesbase/tgenlistclassesinternalmem.getcount.html
+   SetCount lazlistclassesbase/tgenlistclassesinternalmem.setcount.html
+   Init lazlistclassesbase/tgenlistclassesinternalmem.init.html
+   Alloc lazlistclassesbase/tgenlistclassesinternalmem.alloc.html
+   Free lazlistclassesbase/tgenlistclassesinternalmem.free.html
+   IsAllocated lazlistclassesbase/tgenlistclassesinternalmem.isallocated.html
+   Count lazlistclassesbase/tgenlistclassesinternalmem.count.html
+  TLazListConfig lazlistclassesbase/tlazlistconfig.html
+  __TGenLazListClassesInternalBase lazlistclassesbase/__tgenlazlistclassesinternalbase.html
+   TMemHeaderT lazlistclassesbase/__tgenlazlistclassesinternalbase.tmemheadert.html
+   PMemHeaderT lazlistclassesbase/__tgenlazlistclassesinternalbase.pmemheadert.html
+   TSizeT lazlistclassesbase/__tgenlazlistclassesinternalbase.tsizet.html
+   TInitMemT lazlistclassesbase/__tgenlazlistclassesinternalbase.tinitmemt.html
+   TCapacityT lazlistclassesbase/__tgenlazlistclassesinternalbase.tcapacityt.html
+   TCapacityAccessorT lazlistclassesbase/__tgenlazlistclassesinternalbase.tcapacityaccessort.html
+   TIdxCheckT lazlistclassesbase/__tgenlazlistclassesinternalbase.tidxcheckt.html
+   TLazListClassesInternalMem lazlistclassesbase/__tgenlazlistclassesinternalbase.tlazlistclassesinternalmem.html
+  TLazListPageConfig lazlistclassesbase/tlazlistpageconfig.html
+  __TGenLazPagedListInternalBase lazlistclassesbase/__tgenlazpagedlistinternalbase.html
+   TPageSizeT lazlistclassesbase/__tgenlazpagedlistinternalbase.tpagesizet.html
+   TPageCapacityFieldT lazlistclassesbase/__tgenlazpagedlistinternalbase.tpagecapacityfieldt.html
  LazLogger lazlogger/index.html
   PLazLoggerLogGroup lazlogger/plazloggerloggroup.html
   TLazLoggerWriteExEventInfo lazlogger/tlazloggerwriteexeventinfo.html
@@ -2204,7 +2336,6 @@
    Items lazmethodlist/tmethodlist.items.html
    AllowDuplicates lazmethodlist/tmethodlist.allowduplicates.html
   SameMethod lazmethodlist/samemethod.html
-  CompareMethods lazmethodlist/comparemethods.html
  LazPasReadUtil lazpasreadutil/index.html
   ExecCustomCSP lazpasreadutil/execcustomcsp.html
  LazStringUtils lazstringutils/index.html
@@ -2212,13 +2343,19 @@
   MaxTextLen lazstringutils/maxtextlen.html
   TCommentType lazstringutils/tcommenttype.html
   TCommentTypes lazstringutils/tcommenttypes.html
+  TCmpStrType lazstringutils/tcmpstrtype.html
+  TTextSortDirection lazstringutils/ttextsortdirection.html
+  TSortDomain lazstringutils/tsortdomain.html
+  TShowSortSelectionDialogFunc lazstringutils/tshowsortselectiondialogfunc.html
+  TSortTextFunc lazstringutils/tsorttextfunc.html
   LazStartsStr lazstringutils/lazstartsstr.html
   LazEndsStr lazstringutils/lazendsstr.html
   LazStartsText lazstringutils/lazstartstext.html
   LazEndsText lazstringutils/lazendstext.html
   PosI lazstringutils/posi.html
   IsNumeric lazstringutils/isnumeric.html
-  IsNumber lazstringutils/isnumber.html
+  IsLower lazstringutils/islower.html
+  IsUpper lazstringutils/isupper.html
   LineEndingCount lazstringutils/lineendingcount.html
   ChangeLineEndings lazstringutils/changelineendings.html
   LineBreaksToSystemLineBreaks lazstringutils/linebreakstosystemlinebreaks.html
@@ -2231,11 +2368,13 @@
   ShortDotsLine lazstringutils/shortdotsline.html
   BeautifyLineXY lazstringutils/beautifylinexy.html
   BreakString lazstringutils/breakstring.html
+  IntToStrWithSuffix lazstringutils/inttostrwithsuffix.html
   SplitString lazstringutils/splitstring.html
   StringListToText lazstringutils/stringlisttotext.html
   StringListPartToText lazstringutils/stringlistparttotext.html
   StringListToString lazstringutils/stringlisttostring.html
   StringToStringList lazstringutils/stringtostringlist.html
+  IndexInStringList lazstringutils/indexinstringlist.html
   GetNextDelimitedItem lazstringutils/getnextdelimiteditem.html
   HasDelimitedItem lazstringutils/hasdelimiteditem.html
   FindNextDelimitedItem lazstringutils/findnextdelimiteditem.html
@@ -2250,7 +2389,8 @@
   StrLScan lazstringutils/strlscan.html
   SaveStringToFile lazstringutils/savestringtofile.html
   LoadStringFromFile lazstringutils/loadstringfromfile.html
-  LazIsValidIdent lazstringutils/lazisvalidident.html
+  ShowSortSelectionDialogFunc lazstringutils/showsortselectiondialogfunc.html
+  SortTextFunc lazstringutils/sorttextfunc.html
  LazSysUtils lazsysutils/index.html
   NowUTC lazsysutils/nowutc.html
   GetTickCount64 lazsysutils/gettickcount64.html
@@ -2297,7 +2437,11 @@
   UnicodeLowercase lazutf16/unicodelowercase.html
   UTF8LowerCaseViaTables lazutf16/utf8lowercaseviatables.html
  LazUTF8 lazutf8/index.html
+  trNoError lazutf8/trnoerror.html
   TEscapeMode lazutf8/tescapemode.html
+  TControlChars lazutf8/tcontrolchars.html
+  TEscapedStrings lazutf8/tescapedstrings.html
+  PEscapedStrings lazutf8/pescapedstrings.html
   TUTF8TrimFlag lazutf8/tutf8trimflag.html
   TUTF8TrimFlags lazutf8/tutf8trimflags.html
   TConvertResult lazutf8/tconvertresult.html
@@ -2372,6 +2516,7 @@
   UTF8ReverseString lazutf8/utf8reversestring.html
   UTF8RPos lazutf8/utf8rpos.html
   UTF8WrapText lazutf8/utf8wraptext.html
+  IsAscii lazutf8/isascii.html
   IsPureAscii lazutf8/ispureascii.html
   Utf8EscapeControlChars lazutf8/utf8escapecontrolchars.html
   UTF8Trim lazutf8/utf8trim.html
@@ -2379,15 +2524,10 @@
   UTF8CompareStrP lazutf8/utf8comparestrp.html
   UTF8CompareText lazutf8/utf8comparetext.html
   UTF8CompareTextP lazutf8/utf8comparetextp.html
-  UTF8CompareLatinTextFast lazutf8/utf8comparelatintextfast.html
-  UTF8CompareStrCollated lazutf8/utf8comparestrcollated.html
-  CompareStrListUTF8LowerCase lazutf8/comparestrlistutf8lowercase.html
   ConvertUTF8ToUTF16 lazutf8/convertutf8toutf16.html
   ConvertUTF16ToUTF8 lazutf8/convertutf16toutf8.html
   UTF8ToUTF16 lazutf8/utf8toutf16.html
   UTF16ToUTF8 lazutf8/utf16toutf8.html
-  LazGetLanguageIDs lazutf8/lazgetlanguageids.html
-  LazGetShortLanguageID lazutf8/lazgetshortlanguageid.html
   FPUpChars lazutf8/fpupchars.html
  LazUtilities lazutilities/index.html
   TGetSkipCheckByKey lazutilities/tgetskipcheckbykey.html
@@ -2397,6 +2537,8 @@
   FreeThenNil lazutilities/freethennil.html
   ComparePointers lazutilities/comparepointers.html
   CompareBoolean lazutilities/compareboolean.html
+  CompareCaret lazutilities/comparecaret.html
+  ComparePoints lazutilities/comparepoints.html
   GetEnumValueDef lazutilities/getenumvaluedef.html
   RoundToInt lazutilities/roundtoint.html
   RoundToCardinal lazutilities/roundtocardinal.html
@@ -2458,14 +2600,21 @@
   lrsEvalUnknownVariable lazutilsstrconsts/index-1.html#lrsevalunknownvariable
   lrsEvalInvalidArgCount lazutilsstrconsts/index-1.html#lrsevalinvalidargcount
  LazVersion lazversion/index.html
+  LCLPlatformDirNames lazversion/lclplatformdirnames.html
   laz_major lazversion/laz_major.html
   laz_minor lazversion/laz_minor.html
   laz_release lazversion/laz_release.html
   laz_patch lazversion/laz_patch.html
   laz_fullversion lazversion/laz_fullversion.html
   laz_version lazversion/laz_version.html
+  TLCLPlatform lazversion/tlclplatform.html
+  TLCLWidgetTypeEvent lazversion/tlclwidgettypeevent.html
   TLCLWidgetTypeNameEvent lazversion/tlclwidgettypenameevent.html
+  DirNameToLCLPlatform lazversion/dirnametolclplatform.html
+  GetLCLWidgetType lazversion/getlclwidgettype.html
   GetLCLWidgetTypeName lazversion/getlclwidgettypename.html
+  GetBuildLCLWidgetType lazversion/getbuildlclwidgettype.html
+  OnLCLWidgetType lazversion/onlclwidgettype.html
   OnLCLWidgetTypeName lazversion/onlclwidgettypename.html
  Laz_DOM laz_dom/index.html
   TDOMImplementation laz_dom/tdomimplementation.html
@@ -2622,6 +2771,7 @@
   TCharToUTF8Table lconvencoding/tchartoutf8table.html
   TUnicodeToCharID lconvencoding/tunicodetocharid.html
   GuessEncoding lconvencoding/guessencoding.html
+  GuessPascalEncoding lconvencoding/guesspascalencoding.html
   ConvertEncodingFromUTF8 lconvencoding/convertencodingfromutf8.html
   ConvertEncodingToUTF8 lconvencoding/convertencodingtoutf8.html
   ConvertEncoding lconvencoding/convertencoding.html
@@ -2865,7 +3015,6 @@
    Create masks/tmaskutf8.create.html
    Compile masks/tmaskutf8.compile.html
    Matches masks/tmaskutf8.matches.html
-   MatchesWindowsMask masks/tmaskutf8.matcheswindowsmask.html
    Mask masks/tmaskutf8.mask.html
   TMask masks/tmask.html
   TWindowsMaskUTF8 masks/twindowsmaskutf8.html
@@ -2888,7 +3037,6 @@
    Create masks/tmasklist.create.html
    Destroy masks/tmasklist.destroy.html
    Matches masks/tmasklist.matches.html
-   MatchesWindowsMask masks/tmasklist.matcheswindowsmask.html
    Count masks/tmasklist.count.html
    Items masks/tmasklist.items.html
    Mask masks/tmasklist.mask.html
@@ -3244,6 +3392,10 @@
 3MCreate
 #lazutils.AvgLvlTree.TFilenameToPointerTree #lazutils.AvgLvlTree.TStringToPointerTree
 3MCreate
+#lazutils.LazFileUtils.TUnicodeSearchRecHelper 
+0MUniversalTime
+#lazutils.LazFileUtils.TRawbyteSearchRecHelper 
+0MUniversalTime
 #lazutils.LazUTF8.TStringListUTF8Fast #rtl.Classes.TStringList
 2MInsertItem
 3MCreate
@@ -3302,6 +3454,7 @@
 3MWriteAssign
 3MWriteWithDo
 3MWriteWithEnd
+3MWriteError
 3MGetComponentPath
 3MGetBoolLiteral
 3MGetCharLiteral
@@ -3428,7 +3581,7 @@
 3MDestroy
 3MAddFreeNotification
 3MRemoveFreeNotification
-#lazutils.LazClasses.TRefCountedObject #lazutils.LazClasses.TFreeNotifyingObject
+#lazutils.LazClasses.TRefCountedGeneric _B
 1VFRefCount
 1VFInDecRefCount
 2MDoFree
@@ -3436,9 +3589,11 @@
 2MDoReferenceReleased
 2PRefCount r
 3MCreate
-3MDestroy
+3MDoDestroy
 3MAddReference
 3MReleaseReference
+#lazutils.LazClasses.TRefCountedObject #lazutils.LazClasses.TRefCountedObject.(#lazutils.LazClasses.TRefCountedGeneric)
+3MDestroy
 #lazutils.LazClasses.TRefCntObjList #rtl.Classes.TList
 2MNotify
 #lazutils.LazMethodList.TMethodList #rtl.System.TObject
@@ -3802,7 +3957,6 @@
 3MCreate
 3MCompile
 3MMatches
-3MMatchesWindowsMask
 3PMask rw
 #lazutils.Masks.TMask #lazutils.Masks.TMaskUTF8
 #lazutils.Masks.TWindowsMaskUTF8 #lazutils.Masks.TMask
@@ -3841,7 +3995,6 @@
 3MCreate
 3MDestroy
 3MMatches
-3MMatchesWindowsMask
 3PCount r
 3PItems r
 3PMask rw
@@ -4492,7 +4645,6 @@
 3MIsLegacyList
 3MGetListItemCount
 3MGetListItemXPath
-3MSetListItemCount
 3PModified rw
 3MInvalidatePathCache
 4PFilename rw
@@ -4500,10 +4652,14 @@
 4PReadFlags rw
 4PWriteFlags rw
 #lazutils.Laz2_XMLCfg.TRttiXMLConfig #lazutils.Laz2_XMLCfg.TXMLConfig
+1VFCheckPropertyDefault
+1VFWriteAllNestedObjects
 2MWriteProperty
 2MReadProperty
 3MWriteObject
 3MReadObject
+3PCheckPropertyDefault rw
+3PWriteAllNestedObjects rw
 #lazutils.Laz2_XMLRead.EXMLReadError #rtl.sysutils.Exception
 1VFSeverity
 1VFErrorMessage
@@ -4903,47 +5059,152 @@
 3MConsistencyCheck
 3MCreate
 3MDestroy
-#lazutils.LazListClasses.TLazListClassesItemSize 
-2MItemSize
-#lazutils.LazListClasses.TLazListClassesVarItemSize 
-2VItemSize
-#lazutils.LazListClasses.TLazListClassesInternalMem 
-2MTMemRecord
-2MPMemRecord
-1VFMem
-1MGetCapacityFast
-1MGetDataPointer
-1MGetFirstItemIndex
-1MGetFirstItemPointer
-1MSetCapacity
-1MGetCapacity
-1MGetCount
-1MSetCount
-1MSetFirstItemIndex
-1MSetFirstItemPointer
-2PCapacityFast r
+#lazutils.LazListClassesBase.TLazListAspectMemInitNone 
+3MInit
+3MInitMem
+3MInitMemOnce
+3MFinalizeMem
+#lazutils.LazListClassesBase.TLazListAspectCapacitySimple 
+3MInit
+3MGrowCapacity
+3MShrinkCapacity
+#lazutils.LazListClassesBase.TLazListAspectCapacityFieldMem #rtl.System.TObject
+1MTCapacityOrdT
+1MTCAWrap
+#lazutils.LazListClassesBase.TLazListAspectRangeNoIndexCheck 
+3MCheckIndex
+3MCheckInsert
+3MCheckDelete
+3MCheckMove
+3MCheckSwap
+#lazutils.LazListClassesBase.TLazListAspectPageSizeExp 
+3VFPageSizeMask
+3VFPageSizeExp
+3MInit
+#lazutils.LazListClassesBase.__Internal__TMemRecord 
+0VFirstItemIdx
+0VCount
+0VCapacity
+0VData
+#lazutils.LazListClassesBase.TGenListClassesInternalMem 
+3MTMemRecord
+3MPMemRecord
+3VFMem
+3MGetCount
+3MSetCount
 3MInit
 3MAlloc
 3MFree
 3MIsAllocated
-3PCapacity rw
 3PCount rw
-3PDataPointer r
-3PFirstItemPointer rw
-3PFirstItemIndex rw
-#lazutils.LazListClasses.TLazShiftBufferListObjBase 
+#lazutils.LazListClassesBase.TLazListConfig #rtl.System.TObject
+1MTSizeT
+1MTInitMemT
+1MTCapacityT
+1MTCapacityFieldT
+1MTIdxCheckT
+#lazutils.LazListClassesBase.__TGenLazListClassesInternalBase 
+1M_TCapacityOrdT
+2MTMemHeaderT
+2MPMemHeaderT
+2MTSizeT
+2MTInitMemT
+2MTCapacityT
+2MTCapacityAccessorT
+2MTIdxCheckT
+2MTLazListClassesInternalMem
+#lazutils.LazListClassesBase.TLazListPageConfig #rtl.System.TObject
+1MTPageSizeT
+1MTPageCapacityFieldT
+#lazutils.LazListClassesBase.__TGenLazPagedListInternalBase #lazutils.LazListClassesBase.__TGenLazPagedListInternalBase.(#lazutils.LazListClassesBase.__TGenLazListClassesInternalBase)
+2MTPageSizeT
+2MTPageCapacityFieldT
+#lazutils.LazListClasses.TLazListAspectItemSiz 
+2MItemSize
+#lazutils.LazListClasses.TLazListAspectVarItemSize 
+3VItemSize
+#lazutils.LazListClasses.TLazListAspectMemInitZero #lazutils.LazListClassesBase.TLazListAspectMemInitNone
+3MInitMem
+3MFinalizeMem
+#lazutils.LazListClasses.TLazListAspectMemAllocZero #lazutils.LazListClassesBase.TLazListAspectMemInitNone
+3MInitMemOnce
+#lazutils.LazListClasses.TLazListAspectMemInitManagedRefCnt #lazutils.LazListClassesBase.TLazListAspectMemInitNone
+1MPItemT
+3MInitMem
+3MFinalizeMem
+#lazutils.LazListClasses.TLazListAspectCapacityExp0x8000 #lazutils.LazListClassesBase.TLazListAspectCapacitySimple
+3MGrowCapacity
+3MShrinkCapacity
+#lazutils.LazListClasses.TGenListAspectCapacityCallback #lazutils.LazListClassesBase.TLazListAspectCapacitySimple
+3VFGrowProc
+3VFShrinkProc
+3VFFallBack
+3MInit
+3MGrowCapacity
+3MShrinkCapacity
+#lazutils.LazListClasses.TLazListAspectCapacityFixed #lazutils.LazListClassesBase.TLazListAspectCapacitySimple
+0MGrowCapacity
+0MShrinkCapacity
+#lazutils.LazListClasses.TLazListAspectCapacityFieldConst #lazutils.LazListClassesBase.TLazListAspectCapacityFieldMem
+3MTCapacityOrdT
+3MTCAWrap
+#lazutils.LazListClasses.TLazListAspectRangeIndexCheckReturnNil 
+3MCheckIndex
+3MCheckInsert
+3MCheckDelete
+3MCheckMove
+3MCheckSwap
+#lazutils.LazListClasses.TLazListClassesIndexError #rtl.sysutils.Exception
+#lazutils.LazListClasses.TLazListAspectRangeIndexCheckExcept 
+3MCheckIndex
+3MCheckInsert
+3MCheckDelete
+3MCheckMove
+3MCheckSwap
+#lazutils.LazListClasses.TGenListConfig_4 #lazutils.LazListClassesBase.TLazListConfig
+3MTSizeT
+3MTInitMemT
+3MTCapacityT
+3MTIdxCheckT
+#lazutils.LazListClasses.TLazListConfigFixSize #lazutils.LazListClassesBase.TLazListConfig
+3M_TC
+#lazutils.LazListClasses.TGenListConfigFixSize_3 #lazutils.LazListClasses.TLazListConfigFixSize
+3MTInitMemT
+3MTCapacityT
+3MTIdxCheckT
+#lazutils.LazListClasses.TLazListConfigVarSize #lazutils.LazListClassesBase.TLazListConfig
+3MTSizeT
+#lazutils.LazListClasses.TGenListConfigVarSize_3 #lazutils.LazListClasses.TLazListConfigVarSize
+3MTInitMemT
+3MTCapacityT
+3MTIdxCheckT
+#lazutils.LazListClasses.TGenListConfigExp_3 #lazutils.LazListClasses.TGenListConfigExp_3.(#lazutils.LazListClasses.TGenListConfig_4)
+#lazutils.LazListClasses.TGenListConfigVarSizeExp_2 #lazutils.LazListClasses.TGenListConfigVarSizeExp_2.(#lazutils.LazListClasses.TGenListConfigVarSize_3)
+#lazutils.LazListClasses.TGenListConfigFixSizeExp_2 #lazutils.LazListClasses.TGenListConfigFixSizeExp_2.(#lazutils.LazListClasses.TGenListConfigFixSize_3)
+#lazutils.LazListClasses.TGenListConfig_1 #lazutils.LazListClasses.TGenListConfig_1.(#lazutils.LazListClasses.TGenListConfigExp_3)
+#lazutils.LazListClasses.TLazListConfigFixSize_0 #lazutils.LazListClasses.TLazListConfigFixSize_0.(#lazutils.LazListClasses.TGenListConfigFixSizeExp_2)
+#lazutils.LazListClasses.TLazListConfigVarSize_0 #lazutils.LazListClasses.TLazListConfigVarSize_0.(#lazutils.LazListClasses.TGenListConfigVarSizeExp_2)
+#lazutils.LazListClasses.TGenListConfigVarSizeNoIdx_2 #lazutils.LazListClasses.TGenListConfigVarSizeNoIdx_2.(#lazutils.LazListClasses.TGenListConfigVarSize_3)
+#lazutils.LazListClasses.TGenListConfigFixSizeNoIdx_2 #lazutils.LazListClasses.TGenListConfigFixSizeNoIdx_2.(#lazutils.LazListClasses.TGenListConfigFixSize_3)
+#lazutils.LazListClasses.TGenListClasses_CapacityFld TConfT
+3MTCapacityFieldT
+#lazutils.LazListClasses.TTypeToPointerGeneric #rtl.System.TObject
+3MPT
+#lazutils.LazListClasses.TGenLazShiftList #lazutils.LazListClasses.TGenLazShiftList.(#lazutils.LazListClassesBase.__TGenLazListClassesInternalBase)
 1VFMem
-1VFItemSize
 1MGetItemPointer
 1MGetItemPointerFast
+1MGetFirstItemPointerFast
+1MGetItemSize
 1MSetCapacity
 1MGetCapacity
 1MGetCount
-2MGrowCapacity
-2MShrinkCapacity
+2VFItemSize
+2VFCapacity
+2VFCapacityAccessor
+2VFInitMem
+2VFIndexChecker
 2MSetCapacityEx
-2MInsertRowsEx
-2MDeleteRowsEx
 2PItemPointerFast r
 3MCreate
 3MDestroy
@@ -4952,53 +5213,42 @@
 3MMoveRows
 3MSwapEntries
 3MDebugDump
+3MIndexOf
 3PCapacity rw
 3PCount r
+3PItemSize r
 3PItemPointer r
-#lazutils.LazListClasses.TLazShiftBufferListObj #lazutils.LazListClasses.TLazShiftBufferListObj.(#lazutils.LazListClasses.TLazShiftBufferListObjBase)
+#lazutils.LazListClasses.TGenLazShiftListVarSize #lazutils.LazListClasses.TGenLazShiftListVarSize.(#lazutils.LazListClasses.TGenLazShiftList)
 3MCreate
-#lazutils.LazListClasses.TLazShiftBufferListObjGen 
-1MTItemSize
+#lazutils.LazListClasses.TLazShiftBufferListObjBase #lazutils.LazListClasses.TLazShiftBufferListObjBase.(#lazutils.LazListClasses.TGenLazShiftList)
+#lazutils.LazListClasses.TLazShiftBufferListObj #lazutils.LazListClasses.TLazShiftBufferListObj.(#lazutils.LazListClasses.TGenLazShiftListVarSize)
+#lazutils.LazListClasses.TGenLazShiftListFixedSize #lazutils.LazListClasses.TGenLazShiftListFixedSize.(#lazutils.LazListClasses.TGenLazShiftList)
+#lazutils.LazListClasses.TGenLazShiftListFixedType #lazutils.LazListClasses.TGenLazShiftListFixedType.(#lazutils.LazListClasses.TGenLazShiftListFixedSize)
 1MPT
-1MTListType
-1VFList
-1MGetCapacity
-1MGetCount
-1MGetItemPointer
-1MGetItemPointerFast
-1MSetCapacity
-2MInsertRowsEx
-2MDeleteRowsEx
-2PItemPointerFast r
-3MCreate
-3MDestroy
-3MInsertRows
-3MDeleteRows
-3MMoveRows
-3MSwapEntries
-3MDebugDump
-3PCapacity rw
-3PCount r
-3PItemPointer r
 1MGet
 1MPut
 3MIndexOf
 3PItems rw
-#lazutils.LazListClasses.TLazRoundBufferListObjBase 
+#lazutils.LazListClasses.TLazShiftBufferListObjGen #lazutils.LazListClasses.TLazShiftBufferListObjGen.(#lazutils.LazListClasses.TGenLazShiftListFixedType)
+#lazutils.LazListClasses.TGenLazRoundList #lazutils.LazListClasses.TGenLazRoundList.(#lazutils.LazListClassesBase.__TGenLazListClassesInternalBase)
 1VFMem
-1VFItemSize
 1MGetItemPointer
 1MGetItemPointerFast
+1MGetItemSize
 1MSetCapacity
 1MGetCapacity
 1MGetCount
+1MIndexOf
+2VFItemSize
+2VFCapacity
+2VFCapacityAccessor
+2VFInitMem
+2VFIndexChecker
 2MInternalMoveUp
 2MInternalMoveDown
-2MGrowCapacity
-2MShrinkCapacity
+2MMoveRowsUp
+2MMoveRowsDown
 2MSetCapacityEx
-2MInsertRowsEx
-2MDeleteRowsEx
 2PItemPointerFast r
 3MCreate
 3MDestroy
@@ -5009,42 +5259,44 @@
 3MDebugDump
 3PCapacity rw
 3PCount r
+3PItemSize r
 3PItemPointer r
-#lazutils.LazListClasses.TLazRoundBufferListObj #lazutils.LazListClasses.TLazRoundBufferListObj.(#lazutils.LazListClasses.TLazRoundBufferListObjBase)
+#lazutils.LazListClasses.TGenLazRoundListVarSize #lazutils.LazListClasses.TGenLazRoundListVarSize.(#lazutils.LazListClasses.TGenLazRoundList)
 3MCreate
-#lazutils.LazListClasses.TLazRoundBufferListObjGen 
-1MTItemSize
+#lazutils.LazListClasses.TLazRoundBufferListObjBase #lazutils.LazListClasses.TLazRoundBufferListObjBase.(#lazutils.LazListClasses.TGenLazRoundList)
+#lazutils.LazListClasses.TLazRoundBufferListObj #lazutils.LazListClasses.TLazRoundBufferListObj.(#lazutils.LazListClasses.TGenLazRoundListVarSize)
+#lazutils.LazListClasses.TGenLazRoundListFixedSize #lazutils.LazListClasses.TGenLazRoundListFixedSize.(#lazutils.LazListClasses.TGenLazRoundList)
+#lazutils.LazListClasses.TGenLazRoundListFixedType #lazutils.LazListClasses.TGenLazRoundListFixedType.(#lazutils.LazListClasses.TGenLazRoundListFixedSize)
 1MPT
-1MTListType
-1VFList
-1MGetCapacity
-1MGetCount
-1MGetItemPointer
-1MGetItemPointerFast
-1MSetCapacity
-2MInsertRowsEx
-2MDeleteRowsEx
-2PItemPointerFast r
-3MCreate
-3MDestroy
-3MInsertRows
-3MDeleteRows
-3MMoveRows
-3MSwapEntries
-3MDebugDump
-3PCapacity rw
-3PCount r
-3PItemPointer r
 1MGet
 1MPut
 3MIndexOf
 3PItems rw
-#lazutils.LazListClasses.TLazFixedRoundBufferListMemBase #lazutils.LazListClasses.TLazFixedRoundBufferListMemBase.(#lazutils.LazListClasses.TLazRoundBufferListObjBase)
+#lazutils.LazListClasses.TLazRoundBufferListObjGen #lazutils.LazListClasses.TLazRoundBufferListObjGen.(#lazutils.LazListClasses.TGenLazRoundListFixedType)
+#lazutils.LazListClasses.__TLazListAspectPageSizeExpConstBase 
+3MInit
+#lazutils.LazListClasses.TLazListAspectPageSizeExpConst_8 #lazutils.LazListClasses.__TLazListAspectPageSizeExpConstBase
+3MFPageSizeExp
+3MFPageSizeMask
+#lazutils.LazListClasses.TLazListAspectPageSizeExpConst_10 #lazutils.LazListClasses.__TLazListAspectPageSizeExpConstBase
+3MFPageSizeExp
+3MFPageSizeMask
+#lazutils.LazListClasses.TLazListAspectPageSizeExpConst_12 #lazutils.LazListClasses.__TLazListAspectPageSizeExpConstBase
+3MFPageSizeExp
+3MFPageSizeMask
+#lazutils.LazListClasses.TGenListPageConfig #lazutils.LazListClassesBase.TLazListPageConfig
+3MTPageSizeT
+3MTPageCapacityFieldT
+#lazutils.LazListClasses.__Internal_LazListClassesPgConfConstCapFld #rtl.System.TObject
+3MTCapacityAccessor
+#lazutils.LazListClasses.TGenListPageConfigConst #lazutils.LazListClassesBase.TLazListPageConfig
+3MTPageSizeT
+3MTPageCapacityFieldT
+#lazutils.LazListClasses.TLazFixedRoundBufferListMemBase #lazutils.LazListClasses.TLazFixedRoundBufferListMemBase.(#lazutils.LazListClasses.TGenLazRoundList)
+1MPLazFixedRoundBufferListMemBase
 1MGetItemPointerMasked
 1MGetItemByteOffsetMasked
 1MGetFirstItemByteOffset
-2MGrowCapacity
-2MShrinkCapacity
 2PMem r
 2MAdjustFirstItemOffset
 2MInsertRowsAtStart
@@ -5057,25 +5309,21 @@
 2MMoveBytesToOther
 2PItemPointerMasked r
 3MCreate
-3MInsertRows
-3MDeleteRows
-#lazutils.LazListClasses.TLazPagedListObjBase 
+#lazutils.LazListClasses.TGenLazPagedList #lazutils.LazListClasses.TGenLazPagedList.(#lazutils.LazListClassesBase.__TGenLazPagedListInternalBase)
+1MTOuter_TInitMemT
+1MTOuter_TSizeT
+1MTOuter_TCapacityT
+1MTOuter_TPageCapacityFieldT
 1MTPageType
 1MPPageType
-1MTPageSize
+1MTPageCapacityController
 1MTPageListType
-1VFGrowProc
-1VFShrinkProc
-1VFExtraCapacityNeeded
+6M_InsertRows
 1VFPages
-1VFItemSize
-1VFPageSizeMask
-1VFPageSizeExp
 1VFFirstPageEmpty
 1VFCount
+1MGetItemSize
 1MGetPagePointer
-1MGetPageSubIdx
-1MGetItemPageIdx
 1MGetItemPointer
 1MSetCapacity
 1MGetCapacity
@@ -5084,18 +5332,23 @@
 1MSplitPageToFront
 1MSplitPageToBack
 1MSplitPage
-1MBubbleEntriesDown
-1MBubbleEntriesUp
+1M_DoInitMem
+1MDoInitMem
+1MDoFinalizeMem
 1MInternalBubbleEntriesDown
 1MInternalBubbleEntriesUp
-1MSwapPagesUp
-1MSwapPagesDown
+1MMovePagesUp
+1MMovePagesDown
 1MInternalMoveRowsDown
 1MInternalMoveRowsUp
 1MInsertFilledPages
 1MDeletePages
-2MGrowCapacity
-2MShrinkCapacity
+1MMoveRowsQuick
+2VFItemSize
+2VFPageSize
+2VFInitMem
+2VFIndexChecker
+2PFCapacity r
 2PPagePointer r
 3MCreate
 3MDestroy
@@ -5103,15 +5356,26 @@
 3MDeleteRows
 3MMoveRows
 3MDebugDump
+3MIndexOf
 3PCapacity rw
 3PCount r
 3PPageCount r
 3PItemPointer r
 3PGrowProc rw
 3PShrinkProc rw
-#lazutils.LazListClasses.TLazPagedListObj #lazutils.LazListClasses.TLazPagedListObjParent(#lazutils.LazListClasses.TLazPagedListObjBase)
+3PItemSize r
+#lazutils.LazListClasses.TGenLazPagedListVarSize #lazutils.LazListClasses.TGenLazPagedListVarSize.(#lazutils.LazListClasses.TGenLazPagedList)
 3MCreate
-#lazutils.LazListClasses.TLazShiftBufferList #rtl.System.TObject
+#lazutils.LazListClasses.TLazPagedListObjBase #lazutils.LazListClasses.TLazPagedListObjBase.(#lazutils.LazListClasses.TGenLazPagedList)
+#lazutils.LazListClasses.TLazPagedListObj #lazutils.LazListClasses.TLazPagedListObj.(#lazutils.LazListClasses.TGenLazPagedListVarSize)
+#lazutils.LazListClasses.TGenLazPagedListFixedSize #lazutils.LazListClasses.TGenLazPagedListFixedSize.(#lazutils.LazListClasses.TGenLazPagedList)
+#lazutils.LazListClasses.TGenLazPagedListFixedType #lazutils.LazListClasses.TGenLazPagedListFixedType.(#lazutils.LazListClasses.TGenLazPagedListFixedSize)
+1MPT
+1MGet
+1MPut
+3MIndexOf
+3PItems rw
+#lazutils.LazListClasses.TLazShiftList #rtl.System.TObject
 1VFListMem
 1MGetCapacity
 1MGetCount
