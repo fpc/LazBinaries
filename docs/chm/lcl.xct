@@ -1223,6 +1223,7 @@
    DropDown comboex/tcustomcheckcombo.dropdown.html
    FontChanged comboex/tcustomcheckcombo.fontchanged.html
    InitializeWnd comboex/tcustomcheckcombo.initializewnd.html
+   InitItemState comboex/tcustomcheckcombo.inititemstate.html
    InitItemStates comboex/tcustomcheckcombo.inititemstates.html
    CheckItemStates comboex/tcustomcheckcombo.checkitemstates.html
    QueueCheckItemStates comboex/tcustomcheckcombo.queuecheckitemstates.html
@@ -35939,6 +35940,7 @@
 2MDropDown
 2MFontChanged
 2MInitializeWnd
+2MInitItemState
 2MInitItemStates
 2MCheckItemStates
 2MQueueCheckItemStates

@@ -163,6 +163,7 @@
   EM_PPC elfconsts/em_ppc.html
   EM_PPC64 elfconsts/em_ppc64.html
   EM_ARM elfconsts/em_arm.html
+  EM_SPARCV9 elfconsts/em_sparcv9.html
   EM_IA_64 elfconsts/em_ia_64.html
   EM_MIPS_X elfconsts/em_mips_x.html
   EM_X86_64 elfconsts/em_x86_64.html
@@ -217,6 +218,7 @@
   R_AARCH64_ABS64 elfconsts/r_aarch64_abs64.html
   R_68K_32 elfconsts/r_68k_32.html
   R_SPARC_32 elfconsts/r_sparc_32.html
+  R_SPARC_64 elfconsts/r_sparc_64.html
   R_ALPHA_REFQUAD elfconsts/r_alpha_refquad.html
   R_IA64_DIR64LSB elfconsts/r_ia64_dir64lsb.html
   R_MIPS_32 elfconsts/r_mips_32.html

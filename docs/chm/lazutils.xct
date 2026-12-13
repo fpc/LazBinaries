@@ -494,9 +494,20 @@
   TCompareMemSize fpcadds/tcomparememsize.html
   GetCompiledTargetOS fpcadds/getcompiledtargetos.html
   GetCompiledTargetCPU fpcadds/getcompiledtargetcpu.html
-  StrToWord fpcadds/strtoword.html
   AlignToPtr fpcadds/aligntoptr.html
   AlignToInt fpcadds/aligntoint.html
+  TryStrToShortInt fpcadds/trystrtoshortint.html
+  TryStrToSmallInt fpcadds/trystrtosmallint.html
+  TryStrToByte fpcadds/trystrtobyte.html
+  TryStrToWord fpcadds/trystrtoword.html
+  StrToShortInt fpcadds/strtoshortint.html
+  StrToSmallInt fpcadds/strtosmallint.html
+  StrToByte fpcadds/strtobyte.html
+  StrToWord fpcadds/strtoword.html
+  StrToShortIntDef fpcadds/strtoshortintdef.html
+  StrToSmallIntDef fpcadds/strtosmallintdef.html
+  StrToByteDef fpcadds/strtobytedef.html
+  StrToWordDef fpcadds/strtoworddef.html
  GraphMath graphmath/index.html
   GraphMathOperators graphmath/graphmathoperators.html
   TFloatPoint graphmath/tfloatpoint.html
@@ -2136,6 +2147,7 @@
   DbgWideStr lazlogger/dbgwidestr.html
   GetDebugLogger lazlogger/getdebuglogger.html
   SetDebugLogger lazlogger/setdebuglogger.html
+  DebugLogger lazlogger/debuglogger.html
  LazLoggerBase lazloggerbase/index.html
   TLazLoggerLogGroupFlag lazloggerbase/tlazloggerloggroupflag.html
   TLazLoggerLogGroupFlags lazloggerbase/tlazloggerloggroupflags.html
@@ -2235,6 +2247,8 @@
   LazDebugLoggerCreator lazloggerbase/lazdebugloggercreator.html
   OnWidgetSetDebugLn lazloggerbase/onwidgetsetdebugln.html
   OnWidgetSetDbgOut lazloggerbase/onwidgetsetdbgout.html
+  DebugLogger lazloggerbase/debuglogger.html
+  DebugLoggerGroups lazloggerbase/debugloggergroups.html
  LazLoggerDummy lazloggerdummy/index.html
   TLazLoggerLogGroupFlag lazloggerdummy/tlazloggerloggroupflag.html
   TLazLoggerLogGroupFlags lazloggerdummy/tlazloggerloggroupflags.html
@@ -2295,6 +2309,8 @@
   LazDebugLoggerCreator lazloggerdummy/lazdebugloggercreator.html
   OnWidgetSetDebugLn lazloggerdummy/onwidgetsetdebugln.html
   OnWidgetSetDbgOut lazloggerdummy/onwidgetsetdbgout.html
+  DebugLogger lazloggerdummy/debuglogger.html
+  DebugLoggerGroups lazloggerdummy/debugloggergroups.html
  LazLoggerProfiling lazloggerprofiling/index.html
   TLazLoggerBlockTimer lazloggerprofiling/tlazloggerblocktimer.html
    Create lazloggerprofiling/tlazloggerblocktimer.create.html
@@ -3239,6 +3255,7 @@
   SystemCharSetIsUTF8 translations/systemcharsetisutf8.html
  UTF8Process utf8process/index.html
   TProcessUTF8 utf8process/tprocessutf8.html
+   Execute utf8process/tprocessutf8.execute.html
    ParseCmdLine utf8process/tprocessutf8.parsecmdline.html
   RunCmdFromPath utf8process/runcmdfrompath.html
   FindFilenameOfCmd utf8process/findfilenameofcmd.html
@@ -5938,5 +5955,9 @@
 #lazutils.Translations.EPOFileError #rtl.sysutils.Exception
 3VResFileName
 3VPOFileName
-#lazutils.UTF8Process.TProcessUTF8 #fcl.process.TPROCESS
+#lazutils.UTF8Process.TProcessUTF8 #fcl.process.TProcess
+1VFSysCurrentDir
+1VFOrigForkEvent
+1MChDirForkEvent
+3MExecute
 3MParseCmdLine

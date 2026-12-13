@@ -614,6 +614,7 @@
   wtermsig baseunix/wtermsig.html
   CreateShellArgV baseunix/createshellargv.html
   FreeShellArgV baseunix/freeshellargv.html
+  errno baseunix/errno.html
  Character character/index.html
   TUnicodeCategory character/tunicodecategory.html
   TUnicodeCategorySet character/tunicodecategoryset.html
@@ -685,6 +686,7 @@
   getascii charset/getascii.html
  Classes classes/index.html
   MaxListSize classes/maxlistsize.html
+  scCommand classes/sccommand.html
   scShift classes/scshift.html
   scCtrl classes/scctrl.html
   scAlt classes/scalt.html
@@ -706,12 +708,11 @@
   toFloat classes/tofloat.html
   toWString classes/towstring.html
   FilerSignature classes/filersignature.html
+  FilerSignature1 classes/filersignature1.html
+  ssCommand classes/sscommand.html
   SGUIDObserved classes/sguidobserved.html
   SGUIDObserver classes/sguidobserver.html
-  BITSHIFT classes/bitshift.html
-  MASK classes/mask.html
   MaxBitFlags classes/maxbitflags.html
-  MaxBitRec classes/maxbitrec.html
   HRSRC classes/hrsrc.html
   TComponentName classes/tcomponentname.html
   THandle classes/thandle.html
@@ -732,8 +733,10 @@
   THelpType classes/thelptype.html
   TShortCut classes/tshortcut.html
   TNotifyEvent classes/tnotifyevent.html
+  THintEvent classes/thintevent.html
   THelpEvent classes/thelpevent.html
   TGetStrProc classes/tgetstrproc.html
+  EListError classes/elisterror.html
   TExceptionClass classes/texceptionclass.html
   TFPObservedOperation classes/tfpobservedoperation.html
   PPointerList classes/ppointerlist.html
@@ -743,7 +746,9 @@
   TListStaticCallback classes/tliststaticcallback.html
   TListAssignOp classes/tlistassignop.html
   TListNotification classes/tlistnotification.html
-  TBitArray classes/tbitarray.html
+  TBitsBase classes/tbitsbase.html
+  PBitsBase classes/pbitsbase.html
+  TBitsBaseUnsigned classes/tbitsbaseunsigned.html
   TPersistentClass classes/tpersistentclass.html
   TCollectionItemClass classes/tcollectionitemclass.html
   TCollectionNotification classes/tcollectionnotification.html
@@ -803,6 +808,7 @@
   TComponentStyle classes/tcomponentstyle.html
   TGetChildProc classes/tgetchildproc.html
   TBasicActionLinkClass classes/tbasicactionlinkclass.html
+  TActionEvent classes/tactionevent.html
   TBasicActionClass classes/tbasicactionclass.html
   TActiveXRegType classes/tactivexregtype.html
   TDataModuleClass classes/tdatamoduleclass.html
@@ -822,7 +828,6 @@
   EMethodNotFound classes/emethodnotfound.html
   EInvalidImage classes/einvalidimage.html
   EResNotFound classes/eresnotfound.html
-  EListError classes/elisterror.html
   EBitsError classes/ebitserror.html
   EStringListError classes/estringlisterror.html
   EComponentError classes/ecomponenterror.html
@@ -854,6 +859,7 @@
    Extract classes/tfplist.extract.html
    First classes/tfplist.first.html
    GetEnumerator classes/tfplist.getenumerator.html
+   Contains classes/tfplist.contains.html
    IndexOf classes/tfplist.indexof.html
    IndexOfItem classes/tfplist.indexofitem.html
    Insert classes/tfplist.insert.html
@@ -889,6 +895,7 @@
    Extract classes/tlist.extract.html
    First classes/tlist.first.html
    GetEnumerator classes/tlist.getenumerator.html
+   Contains classes/tlist.contains.html
    IndexOf classes/tlist.indexof.html
    Insert classes/tlist.insert.html
    Last classes/tlist.last.html
@@ -1019,7 +1026,10 @@
    GetEnumerator classes/tstrings.getenumerator.html
    GetNameValue classes/tstrings.getnamevalue.html
    GetText classes/tstrings.gettext.html
+   Contains classes/tstrings.contains.html
+   ContainsObject classes/tstrings.containsobject.html
    IndexOf classes/tstrings.indexof.html
+   ContainsName classes/tstrings.containsname.html
    IndexOfName classes/tstrings.indexofname.html
    IndexOfObject classes/tstrings.indexofobject.html
    Insert classes/tstrings.insert.html
@@ -1064,8 +1074,10 @@
    Values classes/tstrings.values.html
    WriteBOM classes/tstrings.writebom.html
   TStringList classes/tstringlist.html
+   Create classes/tstrings.create.html
    Destroy classes/tstringlist.destroy.html
    Add classes/tstringlist.add.html
+   AddObject classes/tstrings.addobject.html
    Clear classes/tstringlist.clear.html
    Delete classes/tstringlist.delete.html
    Exchange classes/tstringlist.exchange.html
@@ -1132,6 +1144,7 @@
   TFileStream classes/tfilestream.html
    Create classes/tfilestream.create.html
    Destroy classes/tfilestream.destroy.html
+   Flush classes/tfilestream.flush.html
    FileName classes/tfilestream.filename.html
   TCustomMemoryStream classes/tcustommemorystream.html
    Read classes/tcustommemorystream.read.html
@@ -1164,7 +1177,7 @@
    OwnsEncoding classes/tstringstream.ownsencoding.html
    Encoding classes/tstringstream.encoding.html
   TRawByteStringStream classes/trawbytestringstream.html
-   Create classes/tbytesstream.create.html
+   Create classes/trawbytestringstream.create.html
    DataString classes/trawbytestringstream.datastring.html
    ReadString classes/trawbytestringstream.readstring.html
    WriteString classes/trawbytestringstream.writestring.html
@@ -1207,6 +1220,7 @@
    ReadBinary classes/tabstractobjectreader.readbinary.html
    ReadFloat classes/tabstractobjectreader.readfloat.html
    ReadSingle classes/tabstractobjectreader.readsingle.html
+   ReadDouble classes/tabstractobjectreader.readdouble.html
    ReadDate classes/tabstractobjectreader.readdate.html
    ReadCurrency classes/tabstractobjectreader.readcurrency.html
    ReadIdent classes/tabstractobjectreader.readident.html
@@ -1234,6 +1248,7 @@
    ReadBinary classes/tbinaryobjectreader.readbinary.html
    ReadFloat classes/tbinaryobjectreader.readfloat.html
    ReadSingle classes/tbinaryobjectreader.readsingle.html
+   ReadDouble classes/tbinaryobjectreader.readdouble.html
    ReadDate classes/tbinaryobjectreader.readdate.html
    ReadCurrency classes/tbinaryobjectreader.readcurrency.html
    ReadIdent classes/tbinaryobjectreader.readident.html
@@ -1260,6 +1275,7 @@
    EndOfList classes/treader.endoflist.html
    EndReferences classes/treader.endreferences.html
    FixupReferences classes/treader.fixupreferences.html
+   SkipValue classes/treader.skipvalue.html
    NextValue classes/treader.nextvalue.html
    Read classes/treader.read.html
    ReadBoolean classes/treader.readboolean.html
@@ -1271,6 +1287,7 @@
    ReadComponents classes/treader.readcomponents.html
    ReadFloat classes/treader.readfloat.html
    ReadSingle classes/treader.readsingle.html
+   ReadDouble classes/treader.readdouble.html
    ReadDate classes/treader.readdate.html
    ReadCurrency classes/treader.readcurrency.html
    ReadIdent classes/treader.readident.html
@@ -1326,6 +1343,8 @@
    WriteWideString classes/tabstractobjectwriter.writewidestring.html
    WriteUnicodeString classes/tabstractobjectwriter.writeunicodestring.html
   TBinaryObjectWriter classes/tbinaryobjectwriter.html
+   TBOWVersion classes/tbinaryobjectwriter.tbowversion.html
+   UnitnameSeparator classes/tbinaryobjectwriter.unitnameseparator.html
    Create classes/tbinaryobjectwriter.create.html
    Destroy classes/tbinaryobjectwriter.destroy.html
    WriteSignature classes/tbinaryobjectwriter.writesignature.html
@@ -1337,6 +1356,7 @@
    WriteWideString classes/tbinaryobjectwriter.writewidestring.html
    WriteUnicodeString classes/tbinaryobjectwriter.writeunicodestring.html
    WriteVariant classes/tbinaryobjectwriter.writevariant.html
+   Version classes/tbinaryobjectwriter.version.html
    BeginCollection classes/tabstractobjectwriter.begincollection.html
    BeginComponent classes/tabstractobjectwriter.begincomponent.html
    BeginList classes/tabstractobjectwriter.beginlist.html
@@ -1416,6 +1436,7 @@
    Execute classes/tthread.execute.html
    Synchronize classes/tthread.synchronize.html
    Queue classes/tthread.queue.html
+   ForceQueue classes/tthread.forcequeue.html
    Create classes/tthread.create.html
    Destroy classes/tthread.destroy.html
    CreateAnonymousThread classes/tthread.createanonymousthread.html
@@ -1427,6 +1448,7 @@
    Sleep classes/tthread.sleep.html
    Yield classes/tthread.yield.html
    GetSystemTimes classes/tthread.getsystemtimes.html
+   GetCPUUsage classes/tthread.getcpuusage.html
    GetTickCount classes/tthread.gettickcount.html
    GetTickCount64 classes/tthread.gettickcount64.html
    ExecuteInThread classes/tthread.executeinthread.html
@@ -1436,7 +1458,9 @@
    Suspend classes/tthread.suspend.html
    Terminate classes/tthread.terminate.html
    WaitFor classes/tthread.waitfor.html
+   CurrentIsMain classes/tthread.currentismain.html
    CurrentThread classes/tthread.currentthread.html
+   Current classes/tthread.current.html
    ProcessorCount classes/tthread.processorcount.html
    IsSingleProcessor classes/tthread.issingleprocessor.html
    FreeOnTerminate classes/tthread.freeonterminate.html
@@ -1517,9 +1541,11 @@
    RegisterChanges classes/tbasicaction.registerchanges.html
    UnRegisterChanges classes/tbasicaction.unregisterchanges.html
    Update classes/tbasicaction.update.html
+   Suspended classes/tbasicaction.suspended.html
    ActionComponent classes/tbasicaction.actioncomponent.html
    OnExecute classes/tbasicaction.onexecute.html
    OnUpdate classes/tbasicaction.onupdate.html
+   Clients classes/tbasicaction.clients.html
   IInterfaceList classes/iinterfacelist.html
    Get classes/iinterfacelist.get.html
    GetCapacity classes/iinterfacelist.getcapacity.html
@@ -1546,6 +1572,8 @@
    GetCurrent classes/tinterfacelistenumerator.getcurrent.html
    MoveNext classes/tinterfacelistenumerator.movenext.html
    Current classes/tinterfacelistenumerator.current.html
+  IInterfaceListEx classes/iinterfacelistex.html
+   GetEnumerator classes/iinterfacelistex.getenumerator.html
   TInterfaceList classes/tinterfacelist.html
    Create classes/tinterfacelist.create.html
    Destroy classes/tinterfacelist.destroy.html
@@ -1633,6 +1661,7 @@
   BinToHex classes/bintohex.html
   HexToBin classes/hextobin.html
   ExtractStrings classes/extractstrings.html
+  IfThen classes/ifthen.html
   AddDataModule classes/adddatamodule.html
   RemoveDataModule classes/removedatamodule.html
   ApplicationHandleException classes/applicationhandleexception.html
@@ -1854,10 +1883,107 @@
   RecodeLeaveFieldAsIs dateutils/recodeleavefieldasis.html
   ApproxDaysPerMonth dateutils/approxdayspermonth.html
   ApproxDaysPerYear dateutils/approxdaysperyear.html
+  DateTimeEpsilon dateutils/datetimeepsilon.html
+  TLocalTimeType dateutils/tlocaltimetype.html
+  TDateTimeHelper dateutils/tdatetimehelper.html
+   Create dateutils/tdatetimehelper.create.html
+   CreateLocal dateutils/tdatetimehelper.createlocal.html
+   CreateUnixTime dateutils/tdatetimehelper.createunixtime.html
+   CreateTotalSeconds dateutils/tdatetimehelper.createtotalseconds.html
+   Now dateutils/tdatetimehelper.now.html
+   Today dateutils/tdatetimehelper.today.html
+   Yesterday dateutils/tdatetimehelper.yesterday.html
+   Tomorrow dateutils/tdatetimehelper.tomorrow.html
+   GetDate dateutils/tdatetimehelper.getdate.html
+   GetTime dateutils/tdatetimehelper.gettime.html
+   ToString dateutils/tdatetimehelper.tostring.html
+   Format dateutils/tdatetimehelper.format.html
+   StartOfYear dateutils/tdatetimehelper.startofyear.html
+   EndOfYear dateutils/tdatetimehelper.endofyear.html
+   StartOfMonth dateutils/tdatetimehelper.startofmonth.html
+   EndOfMonth dateutils/tdatetimehelper.endofmonth.html
+   StartOfWeek dateutils/tdatetimehelper.startofweek.html
+   EndOfWeek dateutils/tdatetimehelper.endofweek.html
+   StartOfDay dateutils/tdatetimehelper.startofday.html
+   EndOfDay dateutils/tdatetimehelper.endofday.html
+   AddYears dateutils/tdatetimehelper.addyears.html
+   AddMonths dateutils/tdatetimehelper.addmonths.html
+   AddDays dateutils/tdatetimehelper.adddays.html
+   AddHours dateutils/tdatetimehelper.addhours.html
+   AddMinutes dateutils/tdatetimehelper.addminutes.html
+   AddSeconds dateutils/tdatetimehelper.addseconds.html
+   AddMilliseconds dateutils/tdatetimehelper.addmilliseconds.html
+   CompareTo dateutils/tdatetimehelper.compareto.html
+   Equals dateutils/tdatetimehelper.equals.html
+   IsSameDay dateutils/tdatetimehelper.issameday.html
+   InRange dateutils/tdatetimehelper.inrange.html
+   IsInLeapYear dateutils/tdatetimehelper.isinleapyear.html
+   IsToday dateutils/tdatetimehelper.istoday.html
+   IsAM dateutils/tdatetimehelper.isam.html
+   IsPM dateutils/tdatetimehelper.ispm.html
+   YearsBetween dateutils/tdatetimehelper.yearsbetween.html
+   MonthsBetween dateutils/tdatetimehelper.monthsbetween.html
+   WeeksBetween dateutils/tdatetimehelper.weeksbetween.html
+   DaysBetween dateutils/tdatetimehelper.daysbetween.html
+   HoursBetween dateutils/tdatetimehelper.hoursbetween.html
+   MinutesBetween dateutils/tdatetimehelper.minutesbetween.html
+   SecondsBetween dateutils/tdatetimehelper.secondsbetween.html
+   MilliSecondsBetween dateutils/tdatetimehelper.millisecondsbetween.html
+   WithinPastYears dateutils/tdatetimehelper.withinpastyears.html
+   WithinPastMonths dateutils/tdatetimehelper.withinpastmonths.html
+   WithinPastWeeks dateutils/tdatetimehelper.withinpastweeks.html
+   WithinPastDays dateutils/tdatetimehelper.withinpastdays.html
+   WithinPastHours dateutils/tdatetimehelper.withinpasthours.html
+   WithinPastMinutes dateutils/tdatetimehelper.withinpastminutes.html
+   WithinPastSeconds dateutils/tdatetimehelper.withinpastseconds.html
+   WithinPastMilliSeconds dateutils/tdatetimehelper.withinpastmilliseconds.html
+   WithinYears dateutils/tdatetimehelper.withinyears.html
+   WithinMonths dateutils/tdatetimehelper.withinmonths.html
+   WithinWeeks dateutils/tdatetimehelper.withinweeks.html
+   WithinDays dateutils/tdatetimehelper.withindays.html
+   WithinHours dateutils/tdatetimehelper.withinhours.html
+   WithinMinutes dateutils/tdatetimehelper.withinminutes.html
+   WithinSeconds dateutils/tdatetimehelper.withinseconds.html
+   WithinMilliseconds dateutils/tdatetimehelper.withinmilliseconds.html
+   Date dateutils/tdatetimehelper.date.html
+   Time dateutils/tdatetimehelper.time.html
+   DayOfWeek dateutils/tdatetimehelper.dayofweek.html
+   DayOfYear dateutils/tdatetimehelper.dayofyear.html
+   Year dateutils/tdatetimehelper.year.html
+   Month dateutils/tdatetimehelper.month.html
+   Day dateutils/tdatetimehelper.day.html
+   Hour dateutils/tdatetimehelper.hour.html
+   Minute dateutils/tdatetimehelper.minute.html
+   Second dateutils/tdatetimehelper.second.html
+   Millisecond dateutils/tdatetimehelper.millisecond.html
+   UnixTime dateutils/tdatetimehelper.unixtime.html
+   TotalSeconds dateutils/tdatetimehelper.totalseconds.html
+  ELocalTimeInvalid dateutils/elocaltimeinvalid.html
+  EDateTimeException dateutils/edatetimeexception.html
+  TTimeZone dateutils/ttimezone.html
+   Init dateutils/ttimezone.init.html
+   Done dateutils/ttimezone.done.html
+   GetUtcOffset dateutils/ttimezone.getutcoffset.html
+   ToUniversalTime dateutils/ttimezone.touniversaltime.html
+   ToLocalTime dateutils/ttimezone.tolocaltime.html
+   GetDisplayName dateutils/ttimezone.getdisplayname.html
+   GetAbbreviation dateutils/ttimezone.getabbreviation.html
+   GetLocalTimeType dateutils/ttimezone.getlocaltimetype.html
+   HasDST dateutils/ttimezone.hasdst.html
+   IsStandardTime dateutils/ttimezone.isstandardtime.html
+   IsInvalidTime dateutils/ttimezone.isinvalidtime.html
+   IsAmbiguousTime dateutils/ttimezone.isambiguoustime.html
+   IsDaylightTime dateutils/ttimezone.isdaylighttime.html
+   ID dateutils/ttimezone.id.html
+   DisplayName dateutils/ttimezone.displayname.html
+   Abbreviation dateutils/ttimezone.abbreviation.html
+   UtcOffset dateutils/ttimezone.utcoffset.html
+   Local dateutils/ttimezone.local.html
   DateOf dateutils/dateof.html
   TimeOf dateutils/timeof.html
   IsInLeapYear dateutils/isinleapyear.html
   IsPM dateutils/ispm.html
+  IsAM dateutils/isam.html
   IsValidDate dateutils/isvaliddate.html
   IsValidTime dateutils/isvalidtime.html
   IsValidDateTime dateutils/isvaliddatetime.html
@@ -2126,6 +2252,8 @@
   StrError errors/strerror.html
   PError errors/perror.html
  exeinfo exeinfo/index.html
+  TExeProcessAddress exeinfo/texeprocessaddress.html
+  TExeOffset exeinfo/texeoffset.html
   TExeFile exeinfo/texefile.html
   OpenExeFile exeinfo/openexefile.html
   FindExeSection exeinfo/findexesection.html
@@ -2300,6 +2428,7 @@
   OptSpecifier getopts/optspecifier.html
   POption getopts/poption.html
   TOption getopts/toption.html
+   SetOption getopts/toption.setoption.html
   Orderings getopts/orderings.html
   GetOpt getopts/getopt.html
   GetLongOpts getopts/getlongopts.html
@@ -3231,6 +3360,33 @@
   MAX_CLOCKS linux/max_clocks.html
   CLOCKS_MASK linux/clocks_mask.html
   CLOCKS_MONO linux/clocks_mono.html
+  STATX_TYPE linux/statx_type.html
+  STATX_MODE linux/statx_mode.html
+  STATX_NLINK linux/statx_nlink.html
+  STATX_UID linux/statx_uid.html
+  STATX_GID linux/statx_gid.html
+  STATX_ATIME linux/statx_atime.html
+  STATX_MTIME linux/statx_mtime.html
+  STATX_CTIME linux/statx_ctime.html
+  STATX_INO linux/statx_ino.html
+  STATX_SIZE linux/statx_size.html
+  STATX_BLOCKS linux/statx_blocks.html
+  STATX_BASIC_STATS linux/statx_basic_stats.html
+  STATX_BTIME linux/statx_btime.html
+  STATX_ALL linux/statx_all.html
+  STATX__RESERVED linux/statx__reserved.html
+  STATX_ATTR_COMPRESSED linux/statx_attr_compressed.html
+  STATX_ATTR_IMMUTABLE linux/statx_attr_immutable.html
+  STATX_ATTR_APPEND linux/statx_attr_append.html
+  STATX_ATTR_NODUMP linux/statx_attr_nodump.html
+  STATX_ATTR_ENCRYPTED linux/statx_attr_encrypted.html
+  STATX_ATTR_AUTOMOUNT linux/statx_attr_automount.html
+  __u16 linux/__u16.html
+  __s16 linux/__s16.html
+  __u32 linux/__u32.html
+  __s32 linux/__s32.html
+  __u64 linux/__u64.html
+  __s64 linux/__s64.html
   TSysInfo linux/tsysinfo.html
   PSysInfo linux/psysinfo.html
   TCloneFunc linux/tclonefunc.html
@@ -3250,6 +3406,14 @@
   inotify_event linux/inotify_event.html
   Pinotify_event linux/pinotify_event.html
   clockid_t linux/clockid_t.html
+  statx_timestamp linux/statx_timestamp.html
+  pstatx_timestamp linux/pstatx_timestamp.html
+  tstatx linux/tstatx.html
+  pstatx linux/pstatx.html
+  kernel_time64_t linux/kernel_time64_t.html
+  kernel_timespec linux/kernel_timespec.html
+  pkernel_timespec linux/pkernel_timespec.html
+  tkernel_timespecs linux/tkernel_timespecs.html
   Sysinfo linux/sysinfo.html
   futex linux/futex.html
   futex_op linux/futex_op.html
@@ -3272,6 +3436,9 @@
   clock_settime linux/clock_settime.html
   setregid linux/setregid.html
   setreuid linux/setreuid.html
+  statx linux/statx.html
+  utimensat linux/utimensat.html
+  futimens linux/futimens.html
  lnfodwrf lnfodwrf/index.html
   CodePointer lnfodwrf/codepointer.html
   GetLineInfo lnfodwrf/getlineinfo.html
@@ -3333,6 +3500,10 @@
   RadToGrad math/radtograd.html
   DegToGrad math/degtograd.html
   GradToDeg math/gradtodeg.html
+  CycleToDeg math/cycletodeg.html
+  DegToCycle math/degtocycle.html
+  CycleToGrad math/cycletograd.html
+  GradToCycle math/gradtocycle.html
   CycleToRad math/cycletorad.html
   RadToCycle math/radtocycle.html
   DegNormalize math/degnormalize.html
@@ -3347,20 +3518,30 @@
   ArcCos math/arccos.html
   ArcSin math/arcsin.html
   ArcTan2 math/arctan2.html
-  CosH math/cosh.html
-  SinH math/sinh.html
-  TanH math/tanh.html
+  cosh math/cosh.html
+  sinh math/sinh.html
+  tanh math/tanh.html
+  SecH math/sech.html
+  CscH math/csch.html
+  CotH math/coth.html
   ArcCosH math/arccosh.html
   ArcSinH math/arcsinh.html
   ArcTanH math/arctanh.html
   ArCosH math/arcosh.html
   ArSinH math/arsinh.html
   ArTanH math/artanh.html
+  ArcSec math/arcsec.html
+  ArcCsc math/arccsc.html
+  ArcCot math/arccot.html
+  ArcSecH math/arcsech.html
+  ArcCscH math/arccsch.html
+  ArcCotH math/arccoth.html
   Hypot math/hypot.html
   Log10 math/log10.html
   Log2 math/log2.html
   LogN math/logn.html
   LnXP1 math/lnxp1.html
+  ExpM1 math/expm1.html
   Power math/power.html
   IntPower math/intpower.html
   power(Float,Float):Float math/op-power-float-float-float.html
@@ -3938,6 +4119,8 @@
   MouseMiddleButton mouse/mousemiddlebutton.html
   MouseButton4 mouse/mousebutton4.html
   MouseButton5 mouse/mousebutton5.html
+  MouseXButton1 mouse/mousexbutton1.html
+  MouseXButton2 mouse/mousexbutton2.html
   MouseEventBufSize mouse/mouseeventbufsize.html
   PMouseEvent mouse/pmouseevent.html
   TMouseEvent mouse/tmouseevent.html
@@ -4217,6 +4400,8 @@
   PPointerArray objpas/ppointerarray.html
   FixedInt objpas/fixedint.html
   FixedUInt objpas/fixeduint.html
+  PFixedInt objpas/pfixedint.html
+  PFixedUInt objpas/pfixeduint.html
   TEndian objpas/tendian.html
  ports ports/index.html
   tport ports/tport.html
@@ -4562,6 +4747,43 @@
   UDP_ENCAP_ESPINUDP_NON_IKE sockets/udp_encap_espinudp_non_ike.html
   UDP_ENCAP_ESPINUDP sockets/udp_encap_espinudp.html
   UDP_ENCAP_L2TPINUDP sockets/udp_encap_l2tpinudp.html
+  EINTR sockets/eintr.html
+  EWOULDBLOCK sockets/ewouldblock.html
+  EINPROGRESS sockets/einprogress.html
+  EALREADY sockets/ealready.html
+  ENOTSOCK sockets/enotsock.html
+  EDESTADDRREQ sockets/edestaddrreq.html
+  EMSGSIZE sockets/emsgsize.html
+  EPROTOTYPE sockets/eprototype.html
+  ENOPROTOOPT sockets/enoprotoopt.html
+  EPROTONOSUPPORT sockets/eprotonosupport.html
+  ESOCKTNOSUPPORT sockets/esocktnosupport.html
+  EOPNOTSUPP sockets/eopnotsupp.html
+  EPFNOSUPPORT sockets/epfnosupport.html
+  EAFNOSUPPORT sockets/eafnosupport.html
+  EADDRINUSE sockets/eaddrinuse.html
+  EADDRNOTAVAIL sockets/eaddrnotavail.html
+  ENETDOWN sockets/enetdown.html
+  ENETUNREACH sockets/enetunreach.html
+  ENETRESET sockets/enetreset.html
+  ECONNABORTED sockets/econnaborted.html
+  ECONNRESET sockets/econnreset.html
+  ENOBUFS sockets/enobufs.html
+  EISCONN sockets/eisconn.html
+  ENOTCONN sockets/enotconn.html
+  ESHUTDOWN sockets/eshutdown.html
+  ETOOMANYREFS sockets/etoomanyrefs.html
+  ETIMEDOUT sockets/etimedout.html
+  ECONNREFUSED sockets/econnrefused.html
+  ELOOP sockets/eloop.html
+  ENAMETOOLONG sockets/enametoolong.html
+  EHOSTDOWN sockets/ehostdown.html
+  EHOSTUNREACH sockets/ehostunreach.html
+  ENOTEMPTY sockets/enotempty.html
+  EUSERS sockets/eusers.html
+  EDQUOT sockets/edquot.html
+  ESTALE sockets/estale.html
+  EREMOTE sockets/eremote.html
   SOCK_STREAM sockets/sock_stream.html
   SOCK_DGRAM sockets/sock_dgram.html
   SOCK_RAW sockets/sock_raw.html
@@ -4654,10 +4876,13 @@
   StrToHostAddr sockets/strtohostaddr.html
   StrToNetAddr sockets/strtonetaddr.html
   TryStrToHostAddr sockets/trystrtohostaddr.html
+  TryStrToNetAddr sockets/trystrtonetaddr.html
   HostToNet sockets/hosttonet.html
   NetToHost sockets/nettohost.html
   ShortHostToNet sockets/shorthosttonet.html
   ShortNetToHost sockets/shortnettohost.html
+  NetAddrIsPrivate sockets/netaddrisprivate.html
+  NetAddrIsPrivate6 sockets/netaddrisprivate6.html
   HostAddrToStr6 sockets/hostaddrtostr6.html
   StrToHostAddr6 sockets/strtohostaddr6.html
   NetAddrToStr6 sockets/netaddrtostr6.html
@@ -4735,7 +4960,7 @@
   EndsStr strutils/endsstr.html
   MatchStr strutils/matchstr.html
   IndexStr strutils/indexstr.html
-  in(string,):Boolean strutils/op-in-string-boolean.html
+  in(Ansistring,):Boolean strutils/op-in-ansistring-boolean.html
   in(UnicodeString,):Boolean strutils/op-in-unicodestring-boolean.html
   ContainsStr strutils/containsstr.html
   DupeString strutils/dupestring.html
@@ -4813,7 +5038,7 @@
   HexToBin strutils/hextobin.html
   PosSet strutils/posset.html
   PosSetEx strutils/possetex.html
-  Removeleadingchars strutils/removeleadingchars.html
+  RemoveLeadingChars strutils/removeleadingchars.html
   RemoveTrailingChars strutils/removetrailingchars.html
   RemovePadChars strutils/removepadchars.html
   TrimLeftSet strutils/trimleftset.html
@@ -4824,6 +5049,7 @@
   StringReplace strutils/stringreplace.html
   SplitCommandLine strutils/splitcommandline.html
  System system/index.html
+  ManagedTypes system/managedtypes.html
   UnicodeSupport system/unicodesupport.html
   MiscellaneousFunctions system/miscellaneousfunctions.html
   OSfunctions system/osfunctions.html
@@ -5065,6 +5291,7 @@
   E_NOINTERFACE system/e_nointerface.html
   E_UNEXPECTED system/e_unexpected.html
   E_NOTIMPL system/e_notimpl.html
+  PtrToNil system/ptrtonil.html
   ExceptProc system/exceptproc.html
   RaiseProc system/raiseproc.html
   RaiseMaxFrameCount system/raisemaxframecount.html
@@ -5303,8 +5530,9 @@
   TProcedure system/tprocedure.html
   THandle system/thandle.html
   TThreadID system/tthreadid.html
+  TOSTimestamp system/tostimestamp.html
   PRTLCriticalSection system/prtlcriticalsection.html
-  TRTLCRITICALSECTION system/trtlcriticalsection.html
+  TRTLCriticalSection system/trtlcriticalsection.html
   TEntryInformationOS system/tentryinformationos.html
   FileRec system/filerec.html
   TLineEndStr system/tlineendstr.html
@@ -5334,6 +5562,7 @@
    Sign system/textended80rec.sign.html
    Exp system/textended80rec.exp.html
    SpecialType system/textended80rec.specialtype.html
+   BuildUp system/textended80rec.buildup.html
   TDoubleRec system/tdoublerec.html
    Mantissa system/tdoublerec.mantissa.html
    Fraction system/tdoublerec.fraction.html
@@ -5351,6 +5580,7 @@
    Exp system/tsinglerec.exp.html
    Frac system/tsinglerec.frac.html
    SpecialType system/tsinglerec.specialtype.html
+   BuildUp system/tsinglerec.buildup.html
   TCompareOption system/tcompareoption.html
   TCompareOptions system/tcompareoptions.html
   TStandardCodePageEnum system/tstandardcodepageenum.html
@@ -5379,6 +5609,11 @@
    vParent system/tvmt.vparent.html
   PGuid system/pguid.html
   TGuid system/tguid.html
+   equal(TGUID,TGUID):Boolean system/tguidop-equal-tguid-tguid-boolean.html
+   notequal(TGUID,TGUID):Boolean system/tguidop-notequal-tguid-tguid-boolean.html
+   Empty system/tguid.empty.html
+   Create system/tguid.create.html
+   IsEmpty system/tguid.isempty.html
   tinterfaceentrytype system/tinterfaceentrytype.html
   pinterfaceentry system/pinterfaceentry.html
   tinterfaceentry system/tinterfaceentry.html
@@ -5731,6 +5966,8 @@
   SetTextLineEnding system/settextlineending.html
   GetTextCodePage system/gettextcodepage.html
   SetTextCodePage system/settextcodepage.html
+  SetTextAutoFlush system/settextautoflush.html
+  GetTextAutoFlush system/gettextautoflush.html
   ChDir system/chdir.html
   MkDir system/mkdir.html
   RmDir system/rmdir.html
@@ -5796,10 +6033,12 @@
   assign(LongInt):variant system/op-assign-longint-variant.html
   assign(QWord):variant system/op-assign-qword-variant.html
   assign(Int64):variant system/op-assign-int64-variant.html
+  assign(NativeInt):variant system/op-assign-nativeint-variant.html
+  assign(NativeUInt):variant system/op-assign-nativeuint-variant.html
   assign(Boolean):variant system/op-assign-boolean-variant.html
   assign(wordbool):variant system/op-assign-wordbool-variant.html
   assign(longbool):variant system/op-assign-longbool-variant.html
-  assign(Char):variant system/op-assign-char-variant.html
+  assign(char):variant system/op-assign-char-variant.html
   assign(WideChar):variant system/op-assign-widechar-variant.html
   assign(shortstring):variant system/op-assign-shortstring-variant.html
   assign(ansistring):variant system/op-assign-ansistring-variant.html
@@ -5823,10 +6062,12 @@
   assign(variant):LongInt system/op-assign-variant-longint.html
   assign(variant):QWord system/op-assign-variant-qword.html
   assign(variant):Int64 system/op-assign-variant-int64.html
+  assign(variant):NativeInt system/op-assign-variant-nativeint.html
+  assign(variant):NativeUInt system/op-assign-variant-nativeuint.html
   assign(variant):Boolean system/op-assign-variant-boolean.html
   assign(variant):wordbool system/op-assign-variant-wordbool.html
   assign(variant):longbool system/op-assign-variant-longbool.html
-  assign(variant):Char system/op-assign-variant-char.html
+  assign(variant):char system/op-assign-variant-char.html
   assign(variant):WideChar system/op-assign-variant-widechar.html
   assign(variant):shortstring system/op-assign-variant-shortstring.html
   assign(variant):ansistring system/op-assign-variant-ansistring.html
@@ -5876,7 +6117,7 @@
   assign(olevariant):Boolean system/op-assign-olevariant-boolean.html
   assign(olevariant):wordbool system/op-assign-olevariant-wordbool.html
   assign(olevariant):longbool system/op-assign-olevariant-longbool.html
-  assign(olevariant):Char system/op-assign-olevariant-char.html
+  assign(olevariant):char system/op-assign-olevariant-char.html
   assign(olevariant):WideChar system/op-assign-olevariant-widechar.html
   assign(olevariant):shortstring system/op-assign-olevariant-shortstring.html
   assign(olevariant):ansistring system/op-assign-olevariant-ansistring.html
@@ -5901,7 +6142,7 @@
   assign(Boolean):olevariant system/op-assign-boolean-olevariant.html
   assign(wordbool):olevariant system/op-assign-wordbool-olevariant.html
   assign(longbool):olevariant system/op-assign-longbool-olevariant.html
-  assign(Char):olevariant system/op-assign-char-olevariant.html
+  assign(char):olevariant system/op-assign-char-olevariant.html
   assign(WideChar):olevariant system/op-assign-widechar-olevariant.html
   assign(shortstring):olevariant system/op-assign-shortstring-olevariant.html
   assign(ansistring):olevariant system/op-assign-ansistring-olevariant.html
@@ -5979,6 +6220,8 @@
   RTLEventSetEvent system/rtleventsetevent.html
   RTLEventResetEvent system/rtleventresetevent.html
   RTLEventWaitFor system/rtleventwaitfor.html
+  RegisterLazyInitThreadingProc system/registerlazyinitthreadingproc.html
+  LazyInitThreading system/lazyinitthreading.html
   SafeLoadLibrary system/safeloadlibrary.html
   LoadLibrary system/loadlibrary.html
   GetProcedureAddress system/getprocedureaddress.html
@@ -6081,6 +6324,8 @@
   argc system/argc.html
   argv system/argv.html
   envp system/envp.html
+  CPUCount system/cpucount.html
+  cmdline system/cmdline.html
  sysutils sysutils/index.html
   TypeHelpers sysutils/typehelpers.html
   Localization sysutils/localization.html
@@ -6143,6 +6388,7 @@
   fmShareDenyWrite sysutils/fmsharedenywrite.html
   fmShareDenyRead sysutils/fmsharedenyread.html
   fmShareDenyNone sysutils/fmsharedenynone.html
+  fmShareNoLocking sysutils/fmsharenolocking.html
   fsFromBeginning sysutils/fsfrombeginning.html
   fsFromCurrent sysutils/fsfromcurrent.html
   fsFromEnd sysutils/fsfromend.html
@@ -6168,6 +6414,7 @@
   ufOrgWeakUnit sysutils/uforgweakunit.html
   ufImplicitUnit sysutils/ufimplicitunit.html
   ufWeakPackageUnit sysutils/ufweakpackageunit.html
+  INVALID_HANDLE_VALUE sysutils/invalid_handle_value.html
   RTL_SIGINT sysutils/rtl_sigint.html
   RTL_SIGFPE sysutils/rtl_sigfpe.html
   RTL_SIGSEGV sysutils/rtl_sigsegv.html
@@ -6179,6 +6426,9 @@
   TMonthNameArray sysutils/tmonthnamearray.html
   TWeekNameArray sysutils/tweeknamearray.html
   TFormatSettings sysutils/tformatsettings.html
+   Invariant sysutils/tformatsettings.invariant.html
+   Create sysutils/tformatsettings.create.html
+  TInitFormatSettingsHook sysutils/tinitformatsettingshook.html
   TSysLocale sysutils/tsyslocale.html
   TExecuteFlags sysutils/texecuteflags.html
   TGetVendorNameEvent sysutils/tgetvendornameevent.html
@@ -6202,6 +6452,8 @@
   TMbcsByteType sysutils/tmbcsbytetype.html
   TSysCharSet sysutils/tsyscharset.html
   PSysCharSet sysutils/psyscharset.html
+  TCmdLineSwitchType sysutils/tcmdlineswitchtype.html
+  TCmdLineSwitchTypes sysutils/tcmdlineswitchtypes.html
   TStringBuilder sysutils/tstringbuilder.html
   THandle sysutils/thandle.html
   TProcedure sysutils/tprocedure.html
@@ -6227,15 +6479,34 @@
   TUnicodeCharArray sysutils/tunicodechararray.html
   TFilenameCaseMatch sysutils/tfilenamecasematch.html
   TUnicodeSearchRec sysutils/tunicodesearchrec.html
+   IsDirectory sysutils/tunicodesearchrec.isdirectory.html
+   IsCurrentOrParentDir sysutils/tunicodesearchrec.iscurrentorparentdir.html
+   TimeStamp sysutils/tunicodesearchrec.timestamp.html
+   TimeStampUTC sysutils/tunicodesearchrec.timestamputc.html
   TRawbyteSearchRec sysutils/trawbytesearchrec.html
+   IsDirectory sysutils/trawbytesearchrec.isdirectory.html
+   IsCurrentOrParentDir sysutils/trawbytesearchrec.iscurrentorparentdir.html
+   TimeStamp sysutils/trawbytesearchrec.timestamp.html
+   TimeStampUTC sysutils/trawbytesearchrec.timestamputc.html
   TSearchRec sysutils/tsearchrec.html
   TUnicodeSymLinkRec sysutils/tunicodesymlinkrec.html
+   TimeStamp sysutils/tunicodesymlinkrec.timestamp.html
   TRawbyteSymLinkRec sysutils/trawbytesymlinkrec.html
+   TimeStamp sysutils/trawbytesymlinkrec.timestamp.html
   TSymLinkRec sysutils/tsymlinkrec.html
+  TDateTimeInfoRec sysutils/tdatetimeinforec.html
+   CreationTime sysutils/tdatetimeinforec.creationtime.html
+   LastAccessTime sysutils/tdatetimeinforec.lastaccesstime.html
+   TimeStamp sysutils/tdatetimeinforec.timestamp.html
   TFileSearchOption sysutils/tfilesearchoption.html
   TFileSearchOptions sysutils/tfilesearchoptions.html
-  TArray sysutils/tarray.html
   TStringArray sysutils/tstringarray.html
+  TAnsiStringArray sysutils/tansistringarray.html
+  TUnicodeStringArray sysutils/tunicodestringarray.html
+  TWideStringArray sysutils/twidestringarray.html
+  TShortStringArray sysutils/tshortstringarray.html
+  TAnsiCharArray sysutils/tansichararray.html
+  TWideCharArray sysutils/twidechararray.html
   TCharArray sysutils/tchararray.html
   TEndian sysutils/tendian.html
   TByteBitIndex sysutils/tbytebitindex.html
@@ -6243,7 +6514,6 @@
   TWordBitIndex sysutils/twordbitindex.html
   TSmallIntBitIndex sysutils/tsmallintbitindex.html
   TCardinalBitIndex sysutils/tcardinalbitindex.html
-  TIntegerBitIndex sysutils/tintegerbitindex.html
   TLongIntBitIndex sysutils/tlongintbitindex.html
   TQwordBitIndex sysutils/tqwordbitindex.html
   TInt64BitIndex sysutils/tint64bitindex.html
@@ -6252,9 +6522,62 @@
   TCompareOption sysutils/tcompareoption.html
   TCompareOptions sysutils/tcompareoptions.html
   TStringSplitOptions sysutils/tstringsplitoptions.html
+  nibble sysutils/nibble.html
+  TNibbleBitIndex sysutils/tnibblebitindex.html
+  TByteNibbleIndex sysutils/tbytenibbleindex.html
+  TByteOverlay sysutils/tbyteoverlay.html
+  TShortIntNibbleIndex sysutils/tshortintnibbleindex.html
+  TShortIntOverlay sysutils/tshortintoverlay.html
+  TWordByteIndex sysutils/twordbyteindex.html
+  TWordNibbleIndex sysutils/twordnibbleindex.html
+  TWordOverlay sysutils/twordoverlay.html
+  TSmallIntByteIndex sysutils/tsmallintbyteindex.html
+  TSmallIntNibbleIndex sysutils/tsmallintnibbleindex.html
+  TSmallIntOverlay sysutils/tsmallintoverlay.html
+  TDwordBitIndex sysutils/tdwordbitindex.html
+  TDwordNibbleIndex sysutils/tdwordnibbleindex.html
+  TDwordByteIndex sysutils/tdwordbyteindex.html
+  TDwordWordIndex sysutils/tdwordwordindex.html
+  TDwordOverlay sysutils/tdwordoverlay.html
+  TCardinalNibbleIndex sysutils/tcardinalnibbleindex.html
+  TCardinalByteIndex sysutils/tcardinalbyteindex.html
+  TCardinalWordIndex sysutils/tcardinalwordindex.html
+  TCardinalOverlay sysutils/tcardinaloverlay.html
+  TLongIntNibbleIndex sysutils/tlongintnibbleindex.html
+  TLongIntByteIndex sysutils/tlongintbyteindex.html
+  TLongIntWordIndex sysutils/tlongintwordindex.html
+  TLongIntOverlay sysutils/tlongintoverlay.html
+  TQwordNibbleIndex sysutils/tqwordnibbleindex.html
+  TQwordByteIndex sysutils/tqwordbyteindex.html
+  TQwordWordIndex sysutils/tqwordwordindex.html
+  TQwordDwordIndex sysutils/tqworddwordindex.html
+  TQwordOverlay sysutils/tqwordoverlay.html
+  TInt64NibbleIndex sysutils/tint64nibbleindex.html
+  TInt64ByteIndex sysutils/tint64byteindex.html
+  TInt64WordIndex sysutils/tint64wordindex.html
+  TInt64DwordIndex sysutils/tint64dwordindex.html
+  TInt64Overlay sysutils/tint64overlay.html
   TUseBoolStrs sysutils/tuseboolstrs.html
+  TUTF8StringDynArray sysutils/tutf8stringdynarray.html
+  TOSVersion sysutils/tosversion.html
+   Check sysutils/tosversion.check.html
+   ToString sysutils/tosversion.tostring.html
+   Architecture sysutils/tosversion.architecture.html
+   Build sysutils/tosversion.build.html
+   Major sysutils/tosversion.major.html
+   Minor sysutils/tosversion.minor.html
+   Name sysutils/tosversion.name.html
+   Platform sysutils/tosversion.platform.html
+   ServicePackMajor sysutils/tosversion.servicepackmajor.html
+   ServicePackMinor sysutils/tosversion.servicepackminor.html
+   PrettyName sysutils/tosversion.prettyname.html
+   LibCVersionMajor sysutils/tosversion.libcversionmajor.html
+   LibCVersionMinor sysutils/tosversion.libcversionminor.html
+  TArchitectures sysutils/tarchitectures.html
+  TPlatforms sysutils/tplatforms.html
+  TDelphiPlatforms sysutils/tdelphiplatforms.html
   TSignalState sysutils/tsignalstate.html
-  TANSISTRINGBUILDER sysutils/tansistringbuilder.html
+  TAnsiStringBuilder sysutils/tansistringbuilder.html
    Create sysutils/tansistringbuilder.create.html
    Append sysutils/tansistringbuilder.append.html
    AppendFormat sysutils/tansistringbuilder.appendformat.html
@@ -6263,6 +6586,7 @@
    CopyTo sysutils/tansistringbuilder.copyto.html
    EnsureCapacity sysutils/tansistringbuilder.ensurecapacity.html
    Equals sysutils/tansistringbuilder.equals.html
+   GetEnumerator sysutils/tansistringbuilder.getenumerator.html
    Insert sysutils/tansistringbuilder.insert.html
    Remove sysutils/tansistringbuilder.remove.html
    Replace sysutils/tansistringbuilder.replace.html
@@ -6271,7 +6595,7 @@
    Length sysutils/tansistringbuilder.length.html
    Capacity sysutils/tansistringbuilder.capacity.html
    MaxCapacity sysutils/tansistringbuilder.maxcapacity.html
-  TUNICODESTRINGBUILDER sysutils/tunicodestringbuilder.html
+  TUnicodeStringBuilder sysutils/tunicodestringbuilder.html
    Create sysutils/tunicodestringbuilder.create.html
    Append sysutils/tunicodestringbuilder.append.html
    AppendFormat sysutils/tunicodestringbuilder.appendformat.html
@@ -6280,6 +6604,7 @@
    CopyTo sysutils/tunicodestringbuilder.copyto.html
    EnsureCapacity sysutils/tunicodestringbuilder.ensurecapacity.html
    Equals sysutils/tunicodestringbuilder.equals.html
+   GetEnumerator sysutils/tunicodestringbuilder.getenumerator.html
    Insert sysutils/tunicodestringbuilder.insert.html
    Remove sysutils/tunicodestringbuilder.remove.html
    Replace sysutils/tunicodestringbuilder.replace.html
@@ -6298,6 +6623,7 @@
    CreateResHelp sysutils/exception.createreshelp.html
    CreateResFmtHelp sysutils/exception.createresfmthelp.html
    ToString sysutils/exception.tostring.html
+   GetBaseException sysutils/exception.getbaseexception.html
    HelpContext sysutils/exception.helpcontext.html
    Message sysutils/exception.message.html
   EExternal sysutils/eexternal.html
@@ -6340,6 +6666,7 @@
   EInvalidContainer sysutils/einvalidcontainer.html
   EInvalidInsert sysutils/einvalidinsert.html
   EPackageError sysutils/epackageerror.html
+  ECFError sysutils/ecferror.html
   EOSError sysutils/eoserror.html
    ErrorCode sysutils/eoserror.errorcode.html
   ESafecallException sysutils/esafecallexception.html
@@ -6347,6 +6674,10 @@
   ENoWideStringSupport sysutils/enowidestringsupport.html
   ENoDynLibsSupport sysutils/enodynlibssupport.html
   EProgrammerNotFound sysutils/eprogrammernotfound.html
+  EMonitor sysutils/emonitor.html
+  EMonitorLockException sysutils/emonitorlockexception.html
+  ENoMonitorSupportException sysutils/enomonitorsupportexception.html
+  EObjectDisposed sysutils/eobjectdisposed.html
   ENotImplemented sysutils/enotimplemented.html
   EArgumentException sysutils/eargumentexception.html
   EArgumentOutOfRangeException sysutils/eargumentoutofrangeexception.html
@@ -6356,8 +6687,15 @@
   EDirectoryNotFoundException sysutils/edirectorynotfoundexception.html
   EFileNotFoundException sysutils/efilenotfoundexception.html
   EPathNotFoundException sysutils/epathnotfoundexception.html
+  EInOutArgumentException sysutils/einoutargumentexception.html
+   Path sysutils/einoutargumentexception.path.html
+   Create sysutils/einoutargumentexception.create.html
+   CreateRes sysutils/einoutargumentexception.createres.html
+   CreateFmt sysutils/einoutargumentexception.createfmt.html
   EInvalidOpException sysutils/einvalidopexception.html
   ENoConstructException sysutils/enoconstructexception.html
+  EListError sysutils/elisterror.html
+  EOperationCancelled sysutils/eoperationcancelled.html
   EEncodingError sysutils/eencodingerror.html
   TEncoding sysutils/tencoding.html
    Clone sysutils/tencoding.clone.html
@@ -6433,65 +6771,253 @@
    NewGuid sysutils/tguidhelper.newguid.html
    ToByteArray sysutils/tguidhelper.tobytearray.html
    ToString sysutils/tguidhelper.tostring.html
-  TStringHelper sysutils/tstringhelper.html
-   Empty sysutils/tstringhelper.empty.html
-   Compare sysutils/tstringhelper.compare.html
-   CompareOrdinal sysutils/tstringhelper.compareordinal.html
-   CompareText sysutils/tstringhelper.comparetext.html
-   Copy sysutils/tstringhelper.copy.html
-   Create sysutils/tstringhelper.create.html
-   EndsText sysutils/tstringhelper.endstext.html
-   Equals sysutils/tstringhelper.equals.html
-   Format sysutils/tstringhelper.format.html
-   IsNullOrEmpty sysutils/tstringhelper.isnullorempty.html
-   IsNullOrWhiteSpace sysutils/tstringhelper.isnullorwhitespace.html
-   Join sysutils/tstringhelper.join.html
-   LowerCase sysutils/tstringhelper.lowercase.html
-   Parse sysutils/tstringhelper.parse.html
-   ToBoolean sysutils/tstringhelper.toboolean.html
-   ToDouble sysutils/tstringhelper.todouble.html
-   ToExtended sysutils/tstringhelper.toextended.html
-   ToInt64 sysutils/tstringhelper.toint64.html
-   ToInteger sysutils/tstringhelper.tointeger.html
-   ToSingle sysutils/tstringhelper.tosingle.html
-   UpperCase sysutils/tstringhelper.uppercase.html
-   CompareTo sysutils/tstringhelper.compareto.html
-   Contains sysutils/tstringhelper.contains.html
-   CopyTo sysutils/tstringhelper.copyto.html
-   CountChar sysutils/tstringhelper.countchar.html
-   DeQuotedString sysutils/tstringhelper.dequotedstring.html
-   EndsWith sysutils/tstringhelper.endswith.html
-   GetHashCode sysutils/tstringhelper.gethashcode.html
-   IndexOf sysutils/tstringhelper.indexof.html
-   IndexOfUnQuoted sysutils/tstringhelper.indexofunquoted.html
-   IndexOfAny sysutils/tstringhelper.indexofany.html
-   IndexOfAnyUnquoted sysutils/tstringhelper.indexofanyunquoted.html
-   Insert sysutils/tstringhelper.insert.html
-   IsDelimiter sysutils/tstringhelper.isdelimiter.html
-   IsEmpty sysutils/tstringhelper.isempty.html
-   LastDelimiter sysutils/tstringhelper.lastdelimiter.html
-   LastIndexOf sysutils/tstringhelper.lastindexof.html
-   LastIndexOfAny sysutils/tstringhelper.lastindexofany.html
-   PadLeft sysutils/tstringhelper.padleft.html
-   PadRight sysutils/tstringhelper.padright.html
-   QuotedString sysutils/tstringhelper.quotedstring.html
-   Remove sysutils/tstringhelper.remove.html
-   Replace sysutils/tstringhelper.replace.html
-   Split sysutils/tstringhelper.split.html
-   StartsWith sysutils/tstringhelper.startswith.html
-   Substring sysutils/tstringhelper.substring.html
-   ToCharArray sysutils/tstringhelper.tochararray.html
-   ToLower sysutils/tstringhelper.tolower.html
-   ToLowerInvariant sysutils/tstringhelper.tolowerinvariant.html
-   ToUpper sysutils/tstringhelper.toupper.html
-   ToUpperInvariant sysutils/tstringhelper.toupperinvariant.html
-   Trim sysutils/tstringhelper.trim.html
-   TrimLeft sysutils/tstringhelper.trimleft.html
-   TrimRight sysutils/tstringhelper.trimright.html
-   TrimEnd sysutils/tstringhelper.trimend.html
-   TrimStart sysutils/tstringhelper.trimstart.html
-   Chars sysutils/tstringhelper.chars.html
-   Length sysutils/tstringhelper.length.html
+  TAnsiStringHelper sysutils/tansistringhelper.html
+   Empty sysutils/tansistringhelper.empty.html
+   Compare sysutils/tansistringhelper.compare.html
+   CompareOrdinal sysutils/tansistringhelper.compareordinal.html
+   CompareText sysutils/tansistringhelper.comparetext.html
+   Copy sysutils/tansistringhelper.copy.html
+   Create sysutils/tansistringhelper.create.html
+   EndsText sysutils/tansistringhelper.endstext.html
+   Equals sysutils/tansistringhelper.equals.html
+   Format sysutils/tansistringhelper.format.html
+   IsNullOrEmpty sysutils/tansistringhelper.isnullorempty.html
+   IsNullOrWhiteSpace sysutils/tansistringhelper.isnullorwhitespace.html
+   Join sysutils/tansistringhelper.join.html
+   LowerCase sysutils/tansistringhelper.lowercase.html
+   Parse sysutils/tansistringhelper.parse.html
+   ToBoolean sysutils/tansistringhelper.toboolean.html
+   ToDouble sysutils/tansistringhelper.todouble.html
+   ToExtended sysutils/tansistringhelper.toextended.html
+   ToInt64 sysutils/tansistringhelper.toint64.html
+   ToInteger sysutils/tansistringhelper.tointeger.html
+   ToSingle sysutils/tansistringhelper.tosingle.html
+   UpperCase sysutils/tansistringhelper.uppercase.html
+   CompareTo sysutils/tansistringhelper.compareto.html
+   Contains sysutils/tansistringhelper.contains.html
+   CopyTo sysutils/tansistringhelper.copyto.html
+   CountChar sysutils/tansistringhelper.countchar.html
+   DeQuotedString sysutils/tansistringhelper.dequotedstring.html
+   EndsWith sysutils/tansistringhelper.endswith.html
+   GetHashCode sysutils/tansistringhelper.gethashcode.html
+   IndexOf sysutils/tansistringhelper.indexof.html
+   IndexOfUnQuoted sysutils/tansistringhelper.indexofunquoted.html
+   IndexOfAny sysutils/tansistringhelper.indexofany.html
+   IndexOfAnyUnquoted sysutils/tansistringhelper.indexofanyunquoted.html
+   Insert sysutils/tansistringhelper.insert.html
+   IsDelimiter sysutils/tansistringhelper.isdelimiter.html
+   IsEmpty sysutils/tansistringhelper.isempty.html
+   LastDelimiter sysutils/tansistringhelper.lastdelimiter.html
+   LastIndexOf sysutils/tansistringhelper.lastindexof.html
+   LastIndexOfAny sysutils/tansistringhelper.lastindexofany.html
+   PadLeft sysutils/tansistringhelper.padleft.html
+   PadRight sysutils/tansistringhelper.padright.html
+   QuotedString sysutils/tansistringhelper.quotedstring.html
+   Remove sysutils/tansistringhelper.remove.html
+   Replace sysutils/tansistringhelper.replace.html
+   Split sysutils/tansistringhelper.split.html
+   StartsWith sysutils/tansistringhelper.startswith.html
+   Substring sysutils/tansistringhelper.substring.html
+   ToCharArray sysutils/tansistringhelper.tochararray.html
+   ToLower sysutils/tansistringhelper.tolower.html
+   ToLowerInvariant sysutils/tansistringhelper.tolowerinvariant.html
+   ToUpper sysutils/tansistringhelper.toupper.html
+   ToUpperInvariant sysutils/tansistringhelper.toupperinvariant.html
+   Trim sysutils/tansistringhelper.trim.html
+   TrimLeft sysutils/tansistringhelper.trimleft.html
+   TrimRight sysutils/tansistringhelper.trimright.html
+   TrimEnd sysutils/tansistringhelper.trimend.html
+   TrimStart sysutils/tansistringhelper.trimstart.html
+   Chars sysutils/tansistringhelper.chars.html
+   Length sysutils/tansistringhelper.length.html
+  TWideStringHelper sysutils/twidestringhelper.html
+   Empty sysutils/twidestringhelper.empty.html
+   Compare sysutils/twidestringhelper.compare.html
+   CompareOrdinal sysutils/twidestringhelper.compareordinal.html
+   CompareText sysutils/twidestringhelper.comparetext.html
+   Copy sysutils/twidestringhelper.copy.html
+   Create sysutils/twidestringhelper.create.html
+   EndsText sysutils/twidestringhelper.endstext.html
+   Equals sysutils/twidestringhelper.equals.html
+   Format sysutils/twidestringhelper.format.html
+   IsNullOrEmpty sysutils/twidestringhelper.isnullorempty.html
+   IsNullOrWhiteSpace sysutils/twidestringhelper.isnullorwhitespace.html
+   Join sysutils/twidestringhelper.join.html
+   LowerCase sysutils/twidestringhelper.lowercase.html
+   Parse sysutils/twidestringhelper.parse.html
+   ToBoolean sysutils/twidestringhelper.toboolean.html
+   ToDouble sysutils/twidestringhelper.todouble.html
+   ToExtended sysutils/twidestringhelper.toextended.html
+   ToInt64 sysutils/twidestringhelper.toint64.html
+   ToInteger sysutils/twidestringhelper.tointeger.html
+   ToSingle sysutils/twidestringhelper.tosingle.html
+   UpperCase sysutils/twidestringhelper.uppercase.html
+   CompareTo sysutils/twidestringhelper.compareto.html
+   Contains sysutils/twidestringhelper.contains.html
+   CopyTo sysutils/twidestringhelper.copyto.html
+   CountChar sysutils/twidestringhelper.countchar.html
+   DeQuotedString sysutils/twidestringhelper.dequotedstring.html
+   EndsWith sysutils/twidestringhelper.endswith.html
+   GetHashCode sysutils/twidestringhelper.gethashcode.html
+   IndexOf sysutils/twidestringhelper.indexof.html
+   IndexOfUnQuoted sysutils/twidestringhelper.indexofunquoted.html
+   IndexOfAny sysutils/twidestringhelper.indexofany.html
+   IndexOfAnyUnquoted sysutils/twidestringhelper.indexofanyunquoted.html
+   Insert sysutils/twidestringhelper.insert.html
+   IsDelimiter sysutils/twidestringhelper.isdelimiter.html
+   IsEmpty sysutils/twidestringhelper.isempty.html
+   LastDelimiter sysutils/twidestringhelper.lastdelimiter.html
+   LastIndexOf sysutils/twidestringhelper.lastindexof.html
+   LastIndexOfAny sysutils/twidestringhelper.lastindexofany.html
+   PadLeft sysutils/twidestringhelper.padleft.html
+   PadRight sysutils/twidestringhelper.padright.html
+   QuotedString sysutils/twidestringhelper.quotedstring.html
+   Remove sysutils/twidestringhelper.remove.html
+   Replace sysutils/twidestringhelper.replace.html
+   Split sysutils/twidestringhelper.split.html
+   StartsWith sysutils/twidestringhelper.startswith.html
+   Substring sysutils/twidestringhelper.substring.html
+   ToCharArray sysutils/twidestringhelper.tochararray.html
+   ToLower sysutils/twidestringhelper.tolower.html
+   ToLowerInvariant sysutils/twidestringhelper.tolowerinvariant.html
+   ToUpper sysutils/twidestringhelper.toupper.html
+   ToUpperInvariant sysutils/twidestringhelper.toupperinvariant.html
+   Trim sysutils/twidestringhelper.trim.html
+   TrimLeft sysutils/twidestringhelper.trimleft.html
+   TrimRight sysutils/twidestringhelper.trimright.html
+   TrimEnd sysutils/twidestringhelper.trimend.html
+   TrimStart sysutils/twidestringhelper.trimstart.html
+   Chars sysutils/twidestringhelper.chars.html
+   Length sysutils/twidestringhelper.length.html
+  TUnicodeStringHelper sysutils/tunicodestringhelper.html
+   Empty sysutils/tunicodestringhelper.empty.html
+   Compare sysutils/tunicodestringhelper.compare.html
+   CompareOrdinal sysutils/tunicodestringhelper.compareordinal.html
+   CompareText sysutils/tunicodestringhelper.comparetext.html
+   Copy sysutils/tunicodestringhelper.copy.html
+   Create sysutils/tunicodestringhelper.create.html
+   EndsText sysutils/tunicodestringhelper.endstext.html
+   Equals sysutils/tunicodestringhelper.equals.html
+   Format sysutils/tunicodestringhelper.format.html
+   IsNullOrEmpty sysutils/tunicodestringhelper.isnullorempty.html
+   IsNullOrWhiteSpace sysutils/tunicodestringhelper.isnullorwhitespace.html
+   Join sysutils/tunicodestringhelper.join.html
+   LowerCase sysutils/tunicodestringhelper.lowercase.html
+   Parse sysutils/tunicodestringhelper.parse.html
+   ToBoolean sysutils/tunicodestringhelper.toboolean.html
+   ToDouble sysutils/tunicodestringhelper.todouble.html
+   ToExtended sysutils/tunicodestringhelper.toextended.html
+   ToInt64 sysutils/tunicodestringhelper.toint64.html
+   ToInteger sysutils/tunicodestringhelper.tointeger.html
+   ToSingle sysutils/tunicodestringhelper.tosingle.html
+   UpperCase sysutils/tunicodestringhelper.uppercase.html
+   CompareTo sysutils/tunicodestringhelper.compareto.html
+   Contains sysutils/tunicodestringhelper.contains.html
+   CopyTo sysutils/tunicodestringhelper.copyto.html
+   CountChar sysutils/tunicodestringhelper.countchar.html
+   DeQuotedString sysutils/tunicodestringhelper.dequotedstring.html
+   EndsWith sysutils/tunicodestringhelper.endswith.html
+   GetHashCode sysutils/tunicodestringhelper.gethashcode.html
+   IndexOf sysutils/tunicodestringhelper.indexof.html
+   IndexOfUnQuoted sysutils/tunicodestringhelper.indexofunquoted.html
+   IndexOfAny sysutils/tunicodestringhelper.indexofany.html
+   IndexOfAnyUnquoted sysutils/tunicodestringhelper.indexofanyunquoted.html
+   Insert sysutils/tunicodestringhelper.insert.html
+   IsDelimiter sysutils/tunicodestringhelper.isdelimiter.html
+   IsEmpty sysutils/tunicodestringhelper.isempty.html
+   LastDelimiter sysutils/tunicodestringhelper.lastdelimiter.html
+   LastIndexOf sysutils/tunicodestringhelper.lastindexof.html
+   LastIndexOfAny sysutils/tunicodestringhelper.lastindexofany.html
+   PadLeft sysutils/tunicodestringhelper.padleft.html
+   PadRight sysutils/tunicodestringhelper.padright.html
+   QuotedString sysutils/tunicodestringhelper.quotedstring.html
+   Remove sysutils/tunicodestringhelper.remove.html
+   Replace sysutils/tunicodestringhelper.replace.html
+   Split sysutils/tunicodestringhelper.split.html
+   StartsWith sysutils/tunicodestringhelper.startswith.html
+   Substring sysutils/tunicodestringhelper.substring.html
+   ToCharArray sysutils/tunicodestringhelper.tochararray.html
+   ToLower sysutils/tunicodestringhelper.tolower.html
+   ToLowerInvariant sysutils/tunicodestringhelper.tolowerinvariant.html
+   ToUpper sysutils/tunicodestringhelper.toupper.html
+   ToUpperInvariant sysutils/tunicodestringhelper.toupperinvariant.html
+   Trim sysutils/tunicodestringhelper.trim.html
+   TrimLeft sysutils/tunicodestringhelper.trimleft.html
+   TrimRight sysutils/tunicodestringhelper.trimright.html
+   TrimEnd sysutils/tunicodestringhelper.trimend.html
+   TrimStart sysutils/tunicodestringhelper.trimstart.html
+   Chars sysutils/tunicodestringhelper.chars.html
+   Length sysutils/tunicodestringhelper.length.html
+  TShortStringHelper sysutils/tshortstringhelper.html
+   Empty sysutils/tshortstringhelper.empty.html
+   Compare sysutils/tshortstringhelper.compare.html
+   CompareOrdinal sysutils/tshortstringhelper.compareordinal.html
+   CompareText sysutils/tshortstringhelper.comparetext.html
+   Copy sysutils/tshortstringhelper.copy.html
+   Create sysutils/tshortstringhelper.create.html
+   EndsText sysutils/tshortstringhelper.endstext.html
+   Equals sysutils/tshortstringhelper.equals.html
+   Format sysutils/tshortstringhelper.format.html
+   IsNullOrEmpty sysutils/tshortstringhelper.isnullorempty.html
+   IsNullOrWhiteSpace sysutils/tshortstringhelper.isnullorwhitespace.html
+   Join sysutils/tshortstringhelper.join.html
+   LowerCase sysutils/tshortstringhelper.lowercase.html
+   Parse sysutils/tshortstringhelper.parse.html
+   ToBoolean sysutils/tshortstringhelper.toboolean.html
+   ToDouble sysutils/tshortstringhelper.todouble.html
+   ToExtended sysutils/tshortstringhelper.toextended.html
+   ToInt64 sysutils/tshortstringhelper.toint64.html
+   ToInteger sysutils/tshortstringhelper.tointeger.html
+   ToSingle sysutils/tshortstringhelper.tosingle.html
+   UpperCase sysutils/tshortstringhelper.uppercase.html
+   CompareTo sysutils/tshortstringhelper.compareto.html
+   Contains sysutils/tshortstringhelper.contains.html
+   CopyTo sysutils/tshortstringhelper.copyto.html
+   CountChar sysutils/tshortstringhelper.countchar.html
+   DeQuotedString sysutils/tshortstringhelper.dequotedstring.html
+   EndsWith sysutils/tshortstringhelper.endswith.html
+   GetHashCode sysutils/tshortstringhelper.gethashcode.html
+   IndexOf sysutils/tshortstringhelper.indexof.html
+   IndexOfUnQuoted sysutils/tshortstringhelper.indexofunquoted.html
+   IndexOfAny sysutils/tshortstringhelper.indexofany.html
+   IndexOfAnyUnquoted sysutils/tshortstringhelper.indexofanyunquoted.html
+   Insert sysutils/tshortstringhelper.insert.html
+   IsDelimiter sysutils/tshortstringhelper.isdelimiter.html
+   IsEmpty sysutils/tshortstringhelper.isempty.html
+   LastDelimiter sysutils/tshortstringhelper.lastdelimiter.html
+   LastIndexOf sysutils/tshortstringhelper.lastindexof.html
+   LastIndexOfAny sysutils/tshortstringhelper.lastindexofany.html
+   PadLeft sysutils/tshortstringhelper.padleft.html
+   PadRight sysutils/tshortstringhelper.padright.html
+   QuotedString sysutils/tshortstringhelper.quotedstring.html
+   Remove sysutils/tshortstringhelper.remove.html
+   Replace sysutils/tshortstringhelper.replace.html
+   Split sysutils/tshortstringhelper.split.html
+   StartsWith sysutils/tshortstringhelper.startswith.html
+   Substring sysutils/tshortstringhelper.substring.html
+   ToCharArray sysutils/tshortstringhelper.tochararray.html
+   ToLower sysutils/tshortstringhelper.tolower.html
+   ToLowerInvariant sysutils/tshortstringhelper.tolowerinvariant.html
+   ToUpper sysutils/tshortstringhelper.toupper.html
+   ToUpperInvariant sysutils/tshortstringhelper.toupperinvariant.html
+   Trim sysutils/tshortstringhelper.trim.html
+   TrimLeft sysutils/tshortstringhelper.trimleft.html
+   TrimRight sysutils/tshortstringhelper.trimright.html
+   TrimEnd sysutils/tshortstringhelper.trimend.html
+   TrimStart sysutils/tshortstringhelper.trimstart.html
+   Chars sysutils/tshortstringhelper.chars.html
+   Length sysutils/tshortstringhelper.length.html
+  TCurrencyHelper sysutils/tcurrencyhelper.html
+   Ceil sysutils/tcurrencyhelper.ceil.html
+   Floor sysutils/tcurrencyhelper.floor.html
+   Frac sysutils/tcurrencyhelper.frac.html
+   Parse sysutils/tcurrencyhelper.parse.html
+   Size sysutils/tcurrencyhelper.size.html
+   ToString sysutils/tcurrencyhelper.tostring.html
+   Trunc sysutils/tcurrencyhelper.trunc.html
+   TryParse sysutils/tcurrencyhelper.tryparse.html
+   MaxValue sysutils/tcurrencyhelper.maxvalue.html
+   MinValue sysutils/tcurrencyhelper.minvalue.html
   TSingleHelper sysutils/tsinglehelper.html
    Epsilon sysutils/tsinglehelper.epsilon.html
    MaxValue sysutils/tsinglehelper.maxvalue.html
@@ -6570,6 +7096,10 @@
   TByteHelper sysutils/tbytehelper.html
    MaxValue sysutils/tbytehelper.maxvalue.html
    MinValue sysutils/tbytehelper.minvalue.html
+   MaxBit sysutils/tbytehelper.maxbit.html
+   MinBit sysutils/tbytehelper.minbit.html
+   MaxNibble sysutils/tbytehelper.maxnibble.html
+   MinNibble sysutils/tbytehelper.minnibble.html
    Parse sysutils/tbytehelper.parse.html
    Size sysutils/tbytehelper.size.html
    ToString sysutils/tbytehelper.tostring.html
@@ -6584,9 +7114,19 @@
    ClearBit sysutils/tbytehelper.clearbit.html
    ToggleBit sysutils/tbytehelper.togglebit.html
    TestBit sysutils/tbytehelper.testbit.html
+   Clear sysutils/tbytehelper.clear.html
+   HighestSetBitPos sysutils/tbytehelper.highestsetbitpos.html
+   LowestSetBitPos sysutils/tbytehelper.lowestsetbitpos.html
+   SetBitsCount sysutils/tbytehelper.setbitscount.html
+   Bits sysutils/tbytehelper.bits.html
+   Nibbles sysutils/tbytehelper.nibbles.html
   TShortIntHelper sysutils/tshortinthelper.html
    MaxValue sysutils/tshortinthelper.maxvalue.html
    MinValue sysutils/tshortinthelper.minvalue.html
+   MaxBit sysutils/tshortinthelper.maxbit.html
+   MinBit sysutils/tshortinthelper.minbit.html
+   MaxNibble sysutils/tshortinthelper.maxnibble.html
+   MinNibble sysutils/tshortinthelper.minnibble.html
    Parse sysutils/tshortinthelper.parse.html
    Size sysutils/tshortinthelper.size.html
    ToString sysutils/tshortinthelper.tostring.html
@@ -6601,26 +7141,21 @@
    ClearBit sysutils/tshortinthelper.clearbit.html
    ToggleBit sysutils/tshortinthelper.togglebit.html
    TestBit sysutils/tshortinthelper.testbit.html
-  TSmallIntHelper sysutils/tsmallinthelper.html
-   MaxValue sysutils/tsmallinthelper.maxvalue.html
-   MinValue sysutils/tsmallinthelper.minvalue.html
-   Parse sysutils/tsmallinthelper.parse.html
-   Size sysutils/tsmallinthelper.size.html
-   ToString sysutils/tsmallinthelper.tostring.html
-   TryParse sysutils/tsmallinthelper.tryparse.html
-   ToBoolean sysutils/tsmallinthelper.toboolean.html
-   ToBinString sysutils/tsmallinthelper.tobinstring.html
-   ToHexString sysutils/tsmallinthelper.tohexstring.html
-   ToSingle sysutils/tsmallinthelper.tosingle.html
-   ToDouble sysutils/tsmallinthelper.todouble.html
-   ToExtended sysutils/tsmallinthelper.toextended.html
-   SetBit sysutils/tsmallinthelper.setbit.html
-   ClearBit sysutils/tsmallinthelper.clearbit.html
-   ToggleBit sysutils/tsmallinthelper.togglebit.html
-   TestBit sysutils/tsmallinthelper.testbit.html
+   Clear sysutils/tshortinthelper.clear.html
+   HighestSetBitPos sysutils/tshortinthelper.highestsetbitpos.html
+   LowestSetBitPos sysutils/tshortinthelper.lowestsetbitpos.html
+   SetBitsCount sysutils/tshortinthelper.setbitscount.html
+   Bits sysutils/tshortinthelper.bits.html
+   Nibbles sysutils/tshortinthelper.nibbles.html
   TWordHelper sysutils/twordhelper.html
    MaxValue sysutils/twordhelper.maxvalue.html
    MinValue sysutils/twordhelper.minvalue.html
+   MaxBit sysutils/twordhelper.maxbit.html
+   MinBit sysutils/twordhelper.minbit.html
+   MaxNibble sysutils/twordhelper.maxnibble.html
+   MinNibble sysutils/twordhelper.minnibble.html
+   MaxByte sysutils/twordhelper.maxbyte.html
+   MinByte sysutils/twordhelper.minbyte.html
    Parse sysutils/twordhelper.parse.html
    Size sysutils/twordhelper.size.html
    ToString sysutils/twordhelper.tostring.html
@@ -6635,9 +7170,54 @@
    ClearBit sysutils/twordhelper.clearbit.html
    ToggleBit sysutils/twordhelper.togglebit.html
    TestBit sysutils/twordhelper.testbit.html
+   Clear sysutils/twordhelper.clear.html
+   HighestSetBitPos sysutils/twordhelper.highestsetbitpos.html
+   LowestSetBitPos sysutils/twordhelper.lowestsetbitpos.html
+   SetBitsCount sysutils/twordhelper.setbitscount.html
+   Bits sysutils/twordhelper.bits.html
+   Nibbles sysutils/twordhelper.nibbles.html
+   Bytes sysutils/twordhelper.bytes.html
+  TSmallIntHelper sysutils/tsmallinthelper.html
+   MaxValue sysutils/tsmallinthelper.maxvalue.html
+   MinValue sysutils/tsmallinthelper.minvalue.html
+   MaxBit sysutils/tsmallinthelper.maxbit.html
+   MinBit sysutils/tsmallinthelper.minbit.html
+   MaxNibble sysutils/tsmallinthelper.maxnibble.html
+   MinNibble sysutils/tsmallinthelper.minnibble.html
+   MaxByte sysutils/tsmallinthelper.maxbyte.html
+   MinByte sysutils/tsmallinthelper.minbyte.html
+   Parse sysutils/tsmallinthelper.parse.html
+   Size sysutils/tsmallinthelper.size.html
+   ToString sysutils/tsmallinthelper.tostring.html
+   TryParse sysutils/tsmallinthelper.tryparse.html
+   ToBoolean sysutils/tsmallinthelper.toboolean.html
+   ToBinString sysutils/tsmallinthelper.tobinstring.html
+   ToHexString sysutils/tsmallinthelper.tohexstring.html
+   ToSingle sysutils/tsmallinthelper.tosingle.html
+   ToDouble sysutils/tsmallinthelper.todouble.html
+   ToExtended sysutils/tsmallinthelper.toextended.html
+   SetBit sysutils/tsmallinthelper.setbit.html
+   ClearBit sysutils/tsmallinthelper.clearbit.html
+   ToggleBit sysutils/tsmallinthelper.togglebit.html
+   TestBit sysutils/tsmallinthelper.testbit.html
+   Clear sysutils/tsmallinthelper.clear.html
+   HighestSetBitPos sysutils/tsmallinthelper.highestsetbitpos.html
+   LowestSetBitPos sysutils/tsmallinthelper.lowestsetbitpos.html
+   SetBitsCount sysutils/tsmallinthelper.setbitscount.html
+   Bits sysutils/tsmallinthelper.bits.html
+   Nibbles sysutils/tsmallinthelper.nibbles.html
+   Bytes sysutils/tsmallinthelper.bytes.html
   TCardinalHelper sysutils/tcardinalhelper.html
    MaxValue sysutils/tcardinalhelper.maxvalue.html
    MinValue sysutils/tcardinalhelper.minvalue.html
+   MaxBit sysutils/tcardinalhelper.maxbit.html
+   MinBit sysutils/tcardinalhelper.minbit.html
+   MaxNibble sysutils/tcardinalhelper.maxnibble.html
+   MinNibble sysutils/tcardinalhelper.minnibble.html
+   MaxByte sysutils/tcardinalhelper.maxbyte.html
+   MinByte sysutils/tcardinalhelper.minbyte.html
+   MaxWord sysutils/tcardinalhelper.maxword.html
+   MinWord sysutils/tcardinalhelper.minword.html
    Parse sysutils/tcardinalhelper.parse.html
    Size sysutils/tcardinalhelper.size.html
    ToString sysutils/tcardinalhelper.tostring.html
@@ -6652,9 +7232,23 @@
    ClearBit sysutils/tcardinalhelper.clearbit.html
    ToggleBit sysutils/tcardinalhelper.togglebit.html
    TestBit sysutils/tcardinalhelper.testbit.html
+   Clear sysutils/tcardinalhelper.clear.html
+   HighestSetBitPos sysutils/tcardinalhelper.highestsetbitpos.html
+   LowestSetBitPos sysutils/tcardinalhelper.lowestsetbitpos.html
+   SetBitsCount sysutils/tcardinalhelper.setbitscount.html
+   Bits sysutils/tcardinalhelper.bits.html
+   Nibbles sysutils/tcardinalhelper.nibbles.html
+   Bytes sysutils/tcardinalhelper.bytes.html
+   Words sysutils/tcardinalhelper.words.html
   TIntegerHelper sysutils/tintegerhelper.html
    MaxValue sysutils/tintegerhelper.maxvalue.html
    MinValue sysutils/tintegerhelper.minvalue.html
+   MaxBit sysutils/tintegerhelper.maxbit.html
+   MinBit sysutils/tintegerhelper.minbit.html
+   MaxNibble sysutils/tintegerhelper.maxnibble.html
+   MinNibble sysutils/tintegerhelper.minnibble.html
+   MaxByte sysutils/tintegerhelper.maxbyte.html
+   MinByte sysutils/tintegerhelper.minbyte.html
    Size sysutils/tintegerhelper.size.html
    ToString sysutils/tintegerhelper.tostring.html
    Parse sysutils/tintegerhelper.parse.html
@@ -6669,26 +7263,59 @@
    ClearBit sysutils/tintegerhelper.clearbit.html
    ToggleBit sysutils/tintegerhelper.togglebit.html
    TestBit sysutils/tintegerhelper.testbit.html
-  TInt64Helper sysutils/tint64helper.html
-   MaxValue sysutils/tint64helper.maxvalue.html
-   MinValue sysutils/tint64helper.minvalue.html
-   Parse sysutils/tint64helper.parse.html
-   Size sysutils/tint64helper.size.html
-   ToString sysutils/tint64helper.tostring.html
-   TryParse sysutils/tint64helper.tryparse.html
-   ToBoolean sysutils/tint64helper.toboolean.html
-   ToDouble sysutils/tint64helper.todouble.html
-   ToExtended sysutils/tint64helper.toextended.html
-   ToBinString sysutils/tint64helper.tobinstring.html
-   ToHexString sysutils/tint64helper.tohexstring.html
-   ToSingle sysutils/tint64helper.tosingle.html
-   SetBit sysutils/tint64helper.setbit.html
-   ClearBit sysutils/tint64helper.clearbit.html
-   ToggleBit sysutils/tint64helper.togglebit.html
-   TestBit sysutils/tint64helper.testbit.html
+   Clear sysutils/tintegerhelper.clear.html
+   HighestSetBitPos sysutils/tintegerhelper.highestsetbitpos.html
+   LowestSetBitPos sysutils/tintegerhelper.lowestsetbitpos.html
+   SetBitsCount sysutils/tintegerhelper.setbitscount.html
+   Bits sysutils/tintegerhelper.bits.html
+   Nibbles sysutils/tintegerhelper.nibbles.html
+   Bytes sysutils/tintegerhelper.bytes.html
+  TLongIntHelper sysutils/tlonginthelper.html
+   MaxValue sysutils/tlonginthelper.maxvalue.html
+   MinValue sysutils/tlonginthelper.minvalue.html
+   MaxBit sysutils/tlonginthelper.maxbit.html
+   MinBit sysutils/tlonginthelper.minbit.html
+   MaxNibble sysutils/tlonginthelper.maxnibble.html
+   MinNibble sysutils/tlonginthelper.minnibble.html
+   MaxByte sysutils/tlonginthelper.maxbyte.html
+   MinByte sysutils/tlonginthelper.minbyte.html
+   MaxWord sysutils/tlonginthelper.maxword.html
+   MinWord sysutils/tlonginthelper.minword.html
+   Size sysutils/tlonginthelper.size.html
+   ToString sysutils/tlonginthelper.tostring.html
+   Parse sysutils/tlonginthelper.parse.html
+   TryParse sysutils/tlonginthelper.tryparse.html
+   ToBoolean sysutils/tlonginthelper.toboolean.html
+   ToDouble sysutils/tlonginthelper.todouble.html
+   ToExtended sysutils/tlonginthelper.toextended.html
+   ToBinString sysutils/tlonginthelper.tobinstring.html
+   ToHexString sysutils/tlonginthelper.tohexstring.html
+   ToSingle sysutils/tlonginthelper.tosingle.html
+   SetBit sysutils/tlonginthelper.setbit.html
+   ClearBit sysutils/tlonginthelper.clearbit.html
+   ToggleBit sysutils/tlonginthelper.togglebit.html
+   TestBit sysutils/tlonginthelper.testbit.html
+   Clear sysutils/tlonginthelper.clear.html
+   HighestSetBitPos sysutils/tlonginthelper.highestsetbitpos.html
+   LowestSetBitPos sysutils/tlonginthelper.lowestsetbitpos.html
+   SetBitsCount sysutils/tlonginthelper.setbitscount.html
+   Bits sysutils/tlonginthelper.bits.html
+   Nibbles sysutils/tlonginthelper.nibbles.html
+   Bytes sysutils/tlonginthelper.bytes.html
+   Words sysutils/tlonginthelper.words.html
   TQWordHelper sysutils/tqwordhelper.html
    MaxValue sysutils/tqwordhelper.maxvalue.html
    MinValue sysutils/tqwordhelper.minvalue.html
+   MaxBit sysutils/tqwordhelper.maxbit.html
+   MinBit sysutils/tqwordhelper.minbit.html
+   MaxNibble sysutils/tqwordhelper.maxnibble.html
+   MinNibble sysutils/tqwordhelper.minnibble.html
+   MaxByte sysutils/tqwordhelper.maxbyte.html
+   MinByte sysutils/tqwordhelper.minbyte.html
+   MaxWord sysutils/tqwordhelper.maxword.html
+   MinWord sysutils/tqwordhelper.minword.html
+   MaxDword sysutils/tqwordhelper.maxdword.html
+   MinDword sysutils/tqwordhelper.mindword.html
    Parse sysutils/tqwordhelper.parse.html
    Size sysutils/tqwordhelper.size.html
    ToString sysutils/tqwordhelper.tostring.html
@@ -6703,9 +7330,60 @@
    ClearBit sysutils/tqwordhelper.clearbit.html
    ToggleBit sysutils/tqwordhelper.togglebit.html
    TestBit sysutils/tqwordhelper.testbit.html
+   Clear sysutils/tqwordhelper.clear.html
+   HighestSetBitPos sysutils/tqwordhelper.highestsetbitpos.html
+   LowestSetBitPos sysutils/tqwordhelper.lowestsetbitpos.html
+   SetBitsCount sysutils/tqwordhelper.setbitscount.html
+   Bits sysutils/tqwordhelper.bits.html
+   Nibbles sysutils/tqwordhelper.nibbles.html
+   Bytes sysutils/tqwordhelper.bytes.html
+   Words sysutils/tqwordhelper.words.html
+   DWords sysutils/tqwordhelper.dwords.html
+  TInt64Helper sysutils/tint64helper.html
+   MaxValue sysutils/tint64helper.maxvalue.html
+   MinValue sysutils/tint64helper.minvalue.html
+   MaxBit sysutils/tint64helper.maxbit.html
+   MinBit sysutils/tint64helper.minbit.html
+   MaxNibble sysutils/tint64helper.maxnibble.html
+   MinNibble sysutils/tint64helper.minnibble.html
+   MaxByte sysutils/tint64helper.maxbyte.html
+   MinByte sysutils/tint64helper.minbyte.html
+   MaxWord sysutils/tint64helper.maxword.html
+   MinWord sysutils/tint64helper.minword.html
+   MaxDword sysutils/tint64helper.maxdword.html
+   MinDword sysutils/tint64helper.mindword.html
+   Parse sysutils/tint64helper.parse.html
+   Size sysutils/tint64helper.size.html
+   ToString sysutils/tint64helper.tostring.html
+   TryParse sysutils/tint64helper.tryparse.html
+   ToBoolean sysutils/tint64helper.toboolean.html
+   ToDouble sysutils/tint64helper.todouble.html
+   ToExtended sysutils/tint64helper.toextended.html
+   ToBinString sysutils/tint64helper.tobinstring.html
+   ToHexString sysutils/tint64helper.tohexstring.html
+   ToSingle sysutils/tint64helper.tosingle.html
+   SetBit sysutils/tint64helper.setbit.html
+   ClearBit sysutils/tint64helper.clearbit.html
+   ToggleBit sysutils/tint64helper.togglebit.html
+   TestBit sysutils/tint64helper.testbit.html
+   Clear sysutils/tint64helper.clear.html
+   HighestSetBitPos sysutils/tint64helper.highestsetbitpos.html
+   LowestSetBitPos sysutils/tint64helper.lowestsetbitpos.html
+   SetBitsCount sysutils/tint64helper.setbitscount.html
+   Bits sysutils/tint64helper.bits.html
+   Nibbles sysutils/tint64helper.nibbles.html
+   Bytes sysutils/tint64helper.bytes.html
+   Words sysutils/tint64helper.words.html
+   DWords sysutils/tint64helper.dwords.html
   TNativeIntHelper sysutils/tnativeinthelper.html
    MaxValue sysutils/tnativeinthelper.maxvalue.html
    MinValue sysutils/tnativeinthelper.minvalue.html
+   MaxBit sysutils/tnativeinthelper.maxbit.html
+   MinBit sysutils/tnativeinthelper.minbit.html
+   MaxNibble sysutils/tnativeinthelper.maxnibble.html
+   MinNibble sysutils/tnativeinthelper.minnibble.html
+   MaxByte sysutils/tnativeinthelper.maxbyte.html
+   MinByte sysutils/tnativeinthelper.minbyte.html
    Parse sysutils/tnativeinthelper.parse.html
    Size sysutils/tnativeinthelper.size.html
    ToString sysutils/tnativeinthelper.tostring.html
@@ -6720,9 +7398,22 @@
    ClearBit sysutils/tnativeinthelper.clearbit.html
    ToggleBit sysutils/tnativeinthelper.togglebit.html
    TestBit sysutils/tnativeinthelper.testbit.html
+   Clear sysutils/tnativeinthelper.clear.html
+   HighestSetBitPos sysutils/tnativeinthelper.highestsetbitpos.html
+   LowestSetBitPos sysutils/tnativeinthelper.lowestsetbitpos.html
+   SetBitsCount sysutils/tnativeinthelper.setbitscount.html
+   Bits sysutils/tnativeinthelper.bits.html
+   Nibbles sysutils/tnativeinthelper.nibbles.html
+   Bytes sysutils/tnativeinthelper.bytes.html
   TNativeUIntHelper sysutils/tnativeuinthelper.html
    MaxValue sysutils/tnativeuinthelper.maxvalue.html
    MinValue sysutils/tnativeuinthelper.minvalue.html
+   MaxBit sysutils/tnativeuinthelper.maxbit.html
+   MinBit sysutils/tnativeuinthelper.minbit.html
+   MaxNibble sysutils/tnativeuinthelper.maxnibble.html
+   MinNibble sysutils/tnativeuinthelper.minnibble.html
+   MaxByte sysutils/tnativeuinthelper.maxbyte.html
+   MinByte sysutils/tnativeuinthelper.minbyte.html
    Parse sysutils/tnativeuinthelper.parse.html
    Size sysutils/tnativeuinthelper.size.html
    ToString sysutils/tnativeuinthelper.tostring.html
@@ -6737,6 +7428,13 @@
    ClearBit sysutils/tnativeuinthelper.clearbit.html
    ToggleBit sysutils/tnativeuinthelper.togglebit.html
    TestBit sysutils/tnativeuinthelper.testbit.html
+   Clear sysutils/tnativeuinthelper.clear.html
+   HighestSetBitPos sysutils/tnativeuinthelper.highestsetbitpos.html
+   LowestSetBitPos sysutils/tnativeuinthelper.lowestsetbitpos.html
+   SetBitsCount sysutils/tnativeuinthelper.setbitscount.html
+   Bits sysutils/tnativeuinthelper.bits.html
+   Nibbles sysutils/tnativeuinthelper.nibbles.html
+   Bytes sysutils/tnativeuinthelper.bytes.html
   TBooleanHelper sysutils/tbooleanhelper.html
    Parse sysutils/tbooleanhelper.parse.html
    Size sysutils/tbooleanhelper.size.html
@@ -6794,6 +7492,7 @@
   Date sysutils/date.html
   Time sysutils/time.html
   Now sysutils/now.html
+  NowUTC sysutils/nowutc.html
   IncMonth sysutils/incmonth.html
   IncAMonth sysutils/incamonth.html
   IsLeapYear sysutils/isleapyear.html
@@ -6806,7 +7505,9 @@
   FormatDateTime sysutils/formatdatetime.html
   DateTimeToString sysutils/datetimetostring.html
   DateTimeToFileDate sysutils/datetimetofiledate.html
+  UniversalToFileDate sysutils/universaltofiledate.html
   FileDateToDateTime sysutils/filedatetodatetime.html
+  FileDateToUniversal sysutils/filedatetouniversal.html
   TryStrToDate sysutils/trystrtodate.html
   TryStrToTime sysutils/trystrtotime.html
   TryStrToDateTime sysutils/trystrtodatetime.html
@@ -6815,9 +7516,12 @@
   StrToDateTimeDef sysutils/strtodatetimedef.html
   CurrentYear sysutils/currentyear.html
   GetLocalTime sysutils/getlocaltime.html
+  GetUniversalTime sysutils/getuniversaltime.html
   ReplaceTime sysutils/replacetime.html
   ReplaceDate sysutils/replacedate.html
   GetLocalTimeOffset sysutils/getlocaltimeoffset.html
+  UniversalTimeToLocal sysutils/universaltimetolocal.html
+  LocalTimeToUniversal sysutils/localtimetouniversal.html
   GetTickCount sysutils/gettickcount.html
   GetTickCount64 sysutils/gettickcount64.html
   NewStr sysutils/newstr.html
@@ -6891,7 +7595,7 @@
   TextToFloat sysutils/texttofloat.html
   FloatToText sysutils/floattotext.html
   FloatToDateTime sysutils/floattodatetime.html
-  FloattoCurr sysutils/floattocurr.html
+  FloatToCurr sysutils/floattocurr.html
   TryFloatToCurr sysutils/tryfloattocurr.html
   CurrToStr sysutils/currtostr.html
   StrToCurr sysutils/strtocurr.html
@@ -6922,6 +7626,7 @@
   LeftStr sysutils/leftstr.html
   RightStr sysutils/rightstr.html
   BCDToInt sysutils/bcdtoint.html
+  SafeFormat sysutils/safeformat.html
   ExceptObject sysutils/exceptobject.html
   ExceptAddr sysutils/exceptaddr.html
   ExceptFrameCount sysutils/exceptframecount.html
@@ -6930,11 +7635,16 @@
   ShowException sysutils/showexception.html
   Abort sysutils/abort.html
   OutOfMemoryError sysutils/outofmemoryerror.html
+  ListIndexError sysutils/listindexerror.html
+  ListIndexErrorMsg sysutils/listindexerrormsg.html
+  RangeIndexError sysutils/rangeindexerror.html
   Beep sysutils/beep.html
   SysErrorMessage sysutils/syserrormessage.html
   CreateGUID sysutils/createguid.html
   AddTerminateProc sysutils/addterminateproc.html
   CallTerminateProcs sysutils/callterminateprocs.html
+  IfThen sysutils/ifthen.html
+  Exchange sysutils/exchange.html
   StrLen sysutils/strlen.html
   StrCopy sysutils/strcopy.html
   StrLCopy sysutils/strlcopy.html
@@ -6957,8 +7667,8 @@
   StrPCopy sysutils/strpcopy.html
   StrPLCopy sysutils/strplcopy.html
   StrAlloc sysutils/stralloc.html
-  StrBufSize sysutils/strbufsize.html
   StrDispose sysutils/strdispose.html
+  StrBufSize sysutils/strbufsize.html
   AnsiCompareFileName sysutils/ansicomparefilename.html
   SameFileName sysutils/samefilename.html
   AnsiLowerCaseFileName sysutils/ansilowercasefilename.html
@@ -6998,6 +7708,7 @@
   ByteLength sysutils/bytelength.html
   UnicodeStringReplace sysutils/unicodestringreplace.html
   ChangeFileExt sysutils/changefileext.html
+  ChangeFilePath sysutils/changefilepath.html
   ExtractFilePath sysutils/extractfilepath.html
   ExtractFileDrive sysutils/extractfiledrive.html
   ExtractFileName sysutils/extractfilename.html
@@ -7025,6 +7736,7 @@
   FileExists sysutils/fileexists.html
   DirectoryExists sysutils/directoryexists.html
   FileSetDate sysutils/filesetdate.html
+  FileSetDateUTC sysutils/filesetdateutc.html
   FileGetAttr sysutils/filegetattr.html
   FileSetAttr sysutils/filesetattr.html
   DeleteFile sysutils/deletefile.html
@@ -7035,6 +7747,8 @@
   FileSearch sysutils/filesearch.html
   ExeSearch sysutils/exesearch.html
   FileIsReadOnly sysutils/fileisreadonly.html
+  FileAgeUTC sysutils/fileageutc.html
+  FileGetDateTimeInfo sysutils/filegetdatetimeinfo.html
   FileGetSymLinkTarget sysutils/filegetsymlinktarget.html
   FileRead sysutils/fileread.html
   FileWrite sysutils/filewrite.html
@@ -7043,9 +7757,12 @@
   FileClose sysutils/fileclose.html
   FileTruncate sysutils/filetruncate.html
   FileGetDate sysutils/filegetdate.html
+  FileGetDateUTC sysutils/filegetdateutc.html
   GetFileHandle sysutils/getfilehandle.html
   GetFileContents sysutils/getfilecontents.html
   GetFileAsString sysutils/getfileasstring.html
+  IsFileNameCaseSensitive sysutils/isfilenamecasesensitive.html
+  IsFileNameCasePreserving sysutils/isfilenamecasepreserving.html
   DiskFree sysutils/diskfree.html
   DiskSize sysutils/disksize.html
   GetCurrentDir sysutils/getcurrentdir.html
@@ -7064,6 +7781,10 @@
   GuidCase sysutils/guidcase.html
   SafeLoadLibrary sysutils/safeloadlibrary.html
   GetModuleName sysutils/getmodulename.html
+  ArrayOfConstToStr sysutils/arrayofconsttostr.html
+  ArrayOfConstToStrArray sysutils/arrayofconsttostrarray.html
+  GetCompiledArchitecture sysutils/getcompiledarchitecture.html
+  GetCompiledPlatform sysutils/getcompiledplatform.html
   AddDisk sysutils/adddisk.html
   InquireSignal sysutils/inquiresignal.html
   AbandonSignalHandler sysutils/abandonsignalhandler.html
@@ -7071,6 +7792,7 @@
   UnhookSignal sysutils/unhooksignal.html
   DefaultFormatSettings sysutils/defaultformatsettings.html
   FormatSettings sysutils/formatsettings.html
+  InitFormatSettingsHook sysutils/initformatsettingshook.html
   DateSeparator sysutils/dateseparator.html
   ShortDateFormat sysutils/shortdateformat.html
   LongDateFormat sysutils/longdateformat.html
@@ -7102,6 +7824,10 @@
   OnCreateGUID sysutils/oncreateguid.html
   OnShowException sysutils/onshowexception.html
  Types types/index.html
+  Epsilon types/epsilon.html
+  Epsilon2 types/epsilon2.html
+  CurveKappa types/curvekappa.html
+  CurveKappaInv types/curvekappainv.html
   GUID_NULL types/guid_null.html
   STGTY_STORAGE types/stgty_storage.html
   STGTY_STREAM types/stgty_stream.html
@@ -7159,6 +7885,10 @@
   STG_S_BLOCK types/stg_s_block.html
   STG_S_RETRYNOW types/stg_s_retrynow.html
   STG_S_MONITORING types/stg_s_monitoring.html
+  cPI types/cpi.html
+  cPIdiv180 types/cpidiv180.html
+  cPIdiv2 types/cpidiv2.html
+  cPIdiv4 types/cpidiv4.html
   TEndian types/tendian.html
   TDirection types/tdirection.html
   TValueRelationship types/tvaluerelationship.html
@@ -7175,6 +7905,7 @@
   PLargeuInt types/plargeuint.html
   TBooleanDynArray types/tbooleandynarray.html
   TByteDynArray types/tbytedynarray.html
+  TClassicByteDynArray types/tclassicbytedynarray.html
   TCardinalDynArray types/tcardinaldynarray.html
   TInt64DynArray types/tint64dynarray.html
   TIntegerDynArray types/tintegerdynarray.html
@@ -7183,9 +7914,13 @@
   TQWordDynArray types/tqworddynarray.html
   TShortIntDynArray types/tshortintdynarray.html
   TSmallIntDynArray types/tsmallintdynarray.html
-  TStringDynArray types/tstringdynarray.html
-  TObjectDynArray types/tobjectdynarray.html
+  TRTLStringDynArray types/trtlstringdynarray.html
+  TAnsiStringDynArray types/tansistringdynarray.html
   TWideStringDynArray types/twidestringdynarray.html
+  TUnicodeStringDynArray types/tunicodestringdynarray.html
+  TStringDynArray types/tstringdynarray.html
+  TClassicStringDynArray types/tclassicstringdynarray.html
+  TObjectDynArray types/tobjectdynarray.html
   TWordDynArray types/tworddynarray.html
   TCurrencyArray types/tcurrencyarray.html
   TSingleDynArray types/tsingledynarray.html
@@ -7196,17 +7931,162 @@
   PSmallPoint types/psmallpoint.html
   TSmallPoint types/tsmallpoint.html
   TSize types/tsize.html
+   Add types/tsize.add.html
+   Distance types/tsize.distance.html
+   IsZero types/tsize.iszero.html
+   Subtract types/tsize.subtract.html
+   equal(TSize,TSize):Boolean types/tsizeop-equal-tsize-tsize-boolean.html
+   notequal(TSize,TSize):Boolean types/tsizeop-notequal-tsize-tsize-boolean.html
+   add(TSize,TSize):TSize types/tsizeop-add-tsize-tsize-tsize.html
+   subtract(TSize,TSize):TSize types/tsizeop-subtract-tsize-tsize-tsize.html
+   Width types/tsize.width.html
+   Height types/tsize.height.html
   PSize types/psize.html
   TPoint types/tpoint.html
+   Zero types/tpoint.zero.html
+   Add types/tpoint.add.html
+   Distance types/tpoint.distance.html
+   IsZero types/tpoint.iszero.html
+   Subtract types/tpoint.subtract.html
+   SetLocation types/tpoint.setlocation.html
+   Offset types/tpoint.offset.html
+   Angle types/tpoint.angle.html
+   PointInCircle types/tpoint.pointincircle.html
+   equal(TPoint,TPoint):Boolean types/tpointop-equal-tpoint-tpoint-boolean.html
+   notequal(TPoint,TPoint):Boolean types/tpointop-notequal-tpoint-tpoint-boolean.html
+   add(TPoint,TPoint):TPoint types/tpointop-add-tpoint-tpoint-tpoint.html
+   subtract(TPoint,TPoint):TPoint types/tpointop-subtract-tpoint-tpoint-tpoint.html
+   assign(TSmallPoint):TPoint types/tpointop-assign-tsmallpoint-tpoint.html
+   explicit(TPoint):TSmallPoint types/tpointop-explicit-tpoint-tsmallpoint.html
   PPoint types/ppoint.html
   TSplitRectType types/tsplitrecttype.html
   TRect types/trect.html
+   Create types/trect.create.html
+   equal(TRect,TRect):Boolean types/trectop-equal-trect-trect-boolean.html
+   notequal(TRect,TRect):Boolean types/trectop-notequal-trect-trect-boolean.html
+   add(TRect,TRect):TRect types/trectop-add-trect-trect-trect.html
+   multiply(TRect,TRect):TRect types/trectop-multiply-trect-trect-trect.html
+   Empty types/trect.empty.html
+   NormalizeRect types/trect.normalizerect.html
+   IsEmpty types/trect.isempty.html
+   Contains types/trect.contains.html
+   IntersectsWith types/trect.intersectswith.html
+   Intersect types/trect.intersect.html
+   Union types/trect.union.html
+   Offset types/trect.offset.html
+   SetLocation types/trect.setlocation.html
+   Inflate types/trect.inflate.html
+   CenterPoint types/trect.centerpoint.html
+   SplitRect types/trect.splitrect.html
+   Height types/trect.height.html
+   Width types/trect.width.html
+   Size types/trect.size.html
+   Location types/trect.location.html
   PRect types/prect.html
   TagSize types/tagsize.html
   TagPoint types/tagpoint.html
+  PPointF types/ppointf.html
   TPointF types/tpointf.html
+   Add types/tpointf.add.html
+   Distance types/tpointf.distance.html
+   DotProduct types/tpointf.dotproduct.html
+   IsZero types/tpointf.iszero.html
+   Subtract types/tpointf.subtract.html
+   SetLocation types/tpointf.setlocation.html
+   Offset types/tpointf.offset.html
+   EqualsTo types/tpointf.equalsto.html
+   Scale types/tpointf.scale.html
+   Ceiling types/tpointf.ceiling.html
+   Truncate types/tpointf.truncate.html
+   Floor types/tpointf.floor.html
+   Round types/tpointf.round.html
+   Length types/tpointf.length.html
+   Rotate types/tpointf.rotate.html
+   Reflect types/tpointf.reflect.html
+   MidPoint types/tpointf.midpoint.html
+   PointInCircle types/tpointf.pointincircle.html
+   Zero types/tpointf.zero.html
+   Angle types/tpointf.angle.html
+   AngleCosine types/tpointf.anglecosine.html
+   CrossProduct types/tpointf.crossproduct.html
+   Normalize types/tpointf.normalize.html
+   Create types/tpointf.create.html
+   equal(TPointF,TPointF):Boolean types/tpointfop-equal-tpointf-tpointf-boolean.html
+   notequal(TPointF,TPointF):Boolean types/tpointfop-notequal-tpointf-tpointf-boolean.html
+   add(TPointF,TPointF):TPointF types/tpointfop-add-tpointf-tpointf-tpointf.html
+   subtract(TPointF,TPointF):TPointF types/tpointfop-subtract-tpointf-tpointf-tpointf.html
+   negative(TPointF):TPointF types/tpointfop-negative-tpointf-tpointf.html
+   multiply(TPointF,TPointF):TPointF types/tpointfop-multiply-tpointf-tpointf-tpointf.html
+   multiply(TPointF,single):TPointF types/tpointfop-multiply-tpointf-single-tpointf.html
+   multiply(single,TPointF):TPointF types/tpointfop-multiply-single-tpointf-tpointf.html
+   divide(TPointF,single):TPointF types/tpointfop-divide-tpointf-single-tpointf.html
+   assign(TPoint):TPointF types/tpointfop-assign-tpoint-tpointf.html
+   power(TPointF,TPointF):Single types/tpointfop-power-tpointf-tpointf-single.html
+  PSizeF types/psizef.html
+  TSizeF types/tsizef.html
+   Add types/tsizef.add.html
+   Distance types/tsizef.distance.html
+   IsZero types/tsizef.iszero.html
+   Subtract types/tsizef.subtract.html
+   SwapDimensions types/tsizef.swapdimensions.html
+   Scale types/tsizef.scale.html
+   Ceiling types/tsizef.ceiling.html
+   Truncate types/tsizef.truncate.html
+   Floor types/tsizef.floor.html
+   Round types/tsizef.round.html
+   Length types/tsizef.length.html
+   Create types/tsizef.create.html
+   equal(TSizeF,TSizeF):Boolean types/tsizefop-equal-tsizef-tsizef-boolean.html
+   notequal(TSizeF,TSizeF):Boolean types/tsizefop-notequal-tsizef-tsizef-boolean.html
+   add(TSizeF,TSizeF):TSizeF types/tsizefop-add-tsizef-tsizef-tsizef.html
+   subtract(TSizeF,TSizeF):TSizeF types/tsizefop-subtract-tsizef-tsizef-tsizef.html
+   negative(TSizeF):TSizeF types/tsizefop-negative-tsizef-tsizef.html
+   multiply(TSizeF,single):TSizeF types/tsizefop-multiply-tsizef-single-tsizef.html
+   multiply(single,TSizeF):TSizeF types/tsizefop-multiply-single-tsizef-tsizef.html
+   assign(TPointF):TSizeF types/tsizefop-assign-tpointf-tsizef.html
+   assign(TSize):TSizeF types/tsizefop-assign-tsize-tsizef.html
+   assign(TSizeF):TPointF types/tsizefop-assign-tsizef-tpointf.html
+   Width types/tsizef.width.html
+   Height types/tsizef.height.html
+  TVertRectAlign types/tvertrectalign.html
+  THorzRectAlign types/thorzrectalign.html
+  PRectF types/prectf.html
   TRectF types/trectf.html
+   Create types/trectf.create.html
+   equal(TRectF,TRectF):Boolean types/trectfop-equal-trectf-trectf-boolean.html
+   notequal(TRectF,TRectF):Boolean types/trectfop-notequal-trectf-trectf-boolean.html
+   add(TRectF,TRectF):TRectF types/trectfop-add-trectf-trectf-trectf.html
+   multiply(TRectF,TRectF):TRectF types/trectfop-multiply-trectf-trectf-trectf.html
+   assign(TRect):TRectF types/trectfop-assign-trect-trectf.html
+   Empty types/trectf.empty.html
+   Intersect types/trectf.intersect.html
+   Union types/trectf.union.html
+   Ceiling types/trectf.ceiling.html
+   CenterAt types/trectf.centerat.html
+   CenterPoint types/trectf.centerpoint.html
+   Contains types/trectf.contains.html
+   EqualsTo types/trectf.equalsto.html
+   Fit types/trectf.fit.html
+   FitInto types/trectf.fitinto.html
+   IntersectsWith types/trectf.intersectswith.html
+   IsEmpty types/trectf.isempty.html
+   PlaceInto types/trectf.placeinto.html
+   Round types/trectf.round.html
+   SnapToPixel types/trectf.snaptopixel.html
+   Truncate types/trectf.truncate.html
+   Inflate types/trectf.inflate.html
+   Normalize types/trectf.normalize.html
+   NormalizeRect types/trectf.normalizerect.html
+   Offset types/trectf.offset.html
+   SetLocation types/trectf.setlocation.html
+   Width types/trectf.width.html
+   Height types/trectf.height.html
+   Size types/trectf.size.html
+   Location types/trectf.location.html
   TDuplicates types/tduplicates.html
+  TPoint3D types/tpoint3d.html
+   Create types/tpoint3d.create.html
+   Offset types/tpoint3d.offset.html
   TOleChar types/tolechar.html
   POleStr types/polestr.html
   PPOleStr types/ppolestr.html
@@ -7254,17 +8134,31 @@
    UnsafeInTo types/tbitconverter.unsafeinto.html
    InTo types/tbitconverter.into.html
   EqualRect types/equalrect.html
+  NormalizeRectF types/normalizerectf.html
+  NormalizeRect types/normalizerect.html
   Rect types/rect.html
+  RectF types/rectf.html
   Bounds types/bounds.html
   Point types/point.html
+  PointF types/pointf.html
   PtInRect types/ptinrect.html
   IntersectRect types/intersectrect.html
+  RectCenter types/rectcenter.html
+  RectHeight types/rectheight.html
+  RectWidth types/rectwidth.html
   UnionRect types/unionrect.html
   IsRectEmpty types/isrectempty.html
   OffsetRect types/offsetrect.html
+  MultiplyRect types/multiplyrect.html
   CenterPoint types/centerpoint.html
   InflateRect types/inflaterect.html
   Size types/size.html
+  ScalePoint types/scalepoint.html
+  MinPoint types/minpoint.html
+  SplitRect types/splitrect.html
+  CenteredRect types/centeredrect.html
+  IntersectRectF types/intersectrectf.html
+  UnionRectF types/unionrectf.html
  TypInfo typinfo/index.html
   AuxiliaryTypinfo typinfo/auxiliarytypinfo.html
   ManipulatePropValues typinfo/manipulatepropvalues.html
@@ -7330,14 +8224,22 @@
   ShortStringBase typinfo/shortstringbase.html
   PParameterLocation typinfo/pparameterlocation.html
   TParameterLocation typinfo/tparameterlocation.html
+   Reference typinfo/tparameterlocation.reference.html
+   RegType typinfo/tparameterlocation.regtype.html
+   ShiftVal typinfo/tparameterlocation.shiftval.html
   PParameterLocations typinfo/pparameterlocations.html
   TParameterLocations typinfo/tparameterlocations.html
+   Location typinfo/tparameterlocations.location.html
+   Tail typinfo/tparameterlocations.tail.html
   PVmtFieldClassTab typinfo/pvmtfieldclasstab.html
   TVmtFieldClassTab typinfo/tvmtfieldclasstab.html
   PVmtFieldEntry typinfo/pvmtfieldentry.html
   TVmtFieldEntry typinfo/tvmtfieldentry.html
+   Tail typinfo/tvmtfieldentry.tail.html
+   Next typinfo/tvmtfieldentry.next.html
   PVmtFieldTable typinfo/pvmtfieldtable.html
   TVmtFieldTable typinfo/tvmtfieldtable.html
+   Field typinfo/tvmtfieldtable.field.html
   TTypeInfo typinfo/ttypeinfo.html
   PTypeInfo typinfo/ptypeinfo.html
   PPTypeInfo typinfo/pptypeinfo.html
@@ -7354,19 +8256,30 @@
   TProcedureParam typinfo/tprocedureparam.html
    ParamType typinfo/tprocedureparam.paramtype.html
    Flags typinfo/tprocedureparam.flags.html
+  PProcedureSignature typinfo/pproceduresignature.html
   TProcedureSignature typinfo/tproceduresignature.html
    ResultType typinfo/tproceduresignature.resulttype.html
    GetParam typinfo/tproceduresignature.getparam.html
   PVmtMethodParam typinfo/pvmtmethodparam.html
   TVmtMethodParam typinfo/tvmtmethodparam.html
+   Name typinfo/tvmtmethodparam.name.html
+   Tail typinfo/tvmtmethodparam.tail.html
+   Next typinfo/tvmtmethodparam.next.html
   PIntfMethodEntry typinfo/pintfmethodentry.html
   TIntfMethodEntry typinfo/tintfmethodentry.html
+   Name typinfo/tintfmethodentry.name.html
+   Param typinfo/tintfmethodentry.param.html
+   ResultLocs typinfo/tintfmethodentry.resultlocs.html
+   Tail typinfo/tintfmethodentry.tail.html
+   Next typinfo/tintfmethodentry.next.html
   PIntfMethodTable typinfo/pintfmethodtable.html
   TIntfMethodTable typinfo/tintfmethodtable.html
+   Method typinfo/tintfmethodtable.method.html
   PVmtMethodEntry typinfo/pvmtmethodentry.html
   TVmtMethodEntry typinfo/tvmtmethodentry.html
   PVmtMethodTable typinfo/pvmtmethodtable.html
   TVmtMethodTable typinfo/tvmtmethodtable.html
+   Entry typinfo/tvmtmethodtable.entry.html
   TRecOpOffsetEntry typinfo/trecopoffsetentry.html
   TRecOpOffsetTable typinfo/trecopoffsettable.html
   PRecOpOffsetTable typinfo/precopoffsettable.html
@@ -7374,15 +8287,25 @@
   TRecInitData typinfo/trecinitdata.html
   PInterfaceData typinfo/pinterfacedata.html
   TInterfaceData typinfo/tinterfacedata.html
+   UnitName typinfo/tinterfacedata.unitname.html
+   PropertyTable typinfo/tinterfacedata.propertytable.html
+   MethodTable typinfo/tinterfacedata.methodtable.html
   PInterfaceRawData typinfo/pinterfacerawdata.html
   TInterfaceRawData typinfo/tinterfacerawdata.html
+   UnitName typinfo/tinterfacerawdata.unitname.html
+   IIDStr typinfo/tinterfacerawdata.iidstr.html
+   PropertyTable typinfo/tinterfacerawdata.propertytable.html
+   MethodTable typinfo/tinterfacerawdata.methodtable.html
   PClassData typinfo/pclassdata.html
   TClassData typinfo/tclassdata.html
+   UnitName typinfo/tclassdata.unitname.html
+   PropertyTable typinfo/tclassdata.propertytable.html
   PTypeData typinfo/ptypedata.html
   TTypeData typinfo/ttypedata.html
    BaseType typinfo/ttypedata.basetype.html
    CompType typinfo/ttypedata.comptype.html
    ParentInfo typinfo/ttypedata.parentinfo.html
+   RecInitData typinfo/ttypedata.recinitdata.html
    HelperParent typinfo/ttypedata.helperparent.html
    ExtendedInfo typinfo/ttypedata.extendedinfo.html
    IntfParent typinfo/ttypedata.intfparent.html
@@ -7394,8 +8317,12 @@
    RefType typinfo/ttypedata.reftype.html
   PPropInfo typinfo/ppropinfo.html
   TPropData typinfo/tpropdata.html
+   Prop typinfo/tpropdata.prop.html
+   Tail typinfo/tpropdata.tail.html
   TPropInfo typinfo/tpropinfo.html
    PropType typinfo/tpropinfo.proptype.html
+   Tail typinfo/tpropinfo.tail.html
+   Next typinfo/tpropinfo.next.html
   TProcInfoProc typinfo/tprocinfoproc.html
   PPropList typinfo/pproplist.html
   TPropList typinfo/tproplist.html
@@ -7511,6 +8438,9 @@
   DEFAULT_UCA_COMPARISON_STRENGTH unicodedata/default_uca_comparison_strength.html
   ENDIAN_SUFFIX unicodedata/endian_suffix.html
   TUInt24Rec unicodedata/tuint24rec.html
+   byte0 unicodedata/tuint24rec.byte0.html
+   byte1 unicodedata/tuint24rec.byte1.html
+   byte2 unicodedata/tuint24rec.byte2.html
    implicit(TUInt24Rec):Cardinal unicodedata/tuint24recop-implicit-tuint24rec-cardinal.html
    implicit(TUInt24Rec):LongInt unicodedata/tuint24recop-implicit-tuint24rec-longint.html
    implicit(TUInt24Rec):Word unicodedata/tuint24recop-implicit-tuint24rec-word.html
@@ -7544,9 +8474,15 @@
   PUInt24 unicodedata/puint24.html
   PUC_Prop unicodedata/puc_prop.html
   TUC_Prop unicodedata/tuc_prop.html
+   CategoryData unicodedata/tuc_prop.categorydata.html
+   NumericIndex unicodedata/tuc_prop.numericindex.html
+   SimpleUpperCase unicodedata/tuc_prop.simpleuppercase.html
+   SimpleLowerCase unicodedata/tuc_prop.simplelowercase.html
+   DecompositionID unicodedata/tuc_prop.decompositionid.html
    Category unicodedata/tuc_prop.category.html
    WhiteSpace unicodedata/tuc_prop.whitespace.html
    HangulSyllable unicodedata/tuc_prop.hangulsyllable.html
+   UnifiedIdeograph unicodedata/tuc_prop.unifiedideograph.html
    NumericValue unicodedata/tuc_prop.numericvalue.html
   TUCA_PropWeights unicodedata/tuca_propweights.html
   PUCA_PropWeights unicodedata/puca_propweights.html
@@ -7587,6 +8523,15 @@
   PCollationTableItem unicodedata/pcollationtableitem.html
   TCollationTableItemArray unicodedata/tcollationtableitemarray.html
   TCollationTable unicodedata/tcollationtable.html
+   NormalizeName unicodedata/tcollationtable.normalizename.html
+   Clear unicodedata/tcollationtable.clear.html
+   IndexOf unicodedata/tcollationtable.indexof.html
+   Find unicodedata/tcollationtable.find.html
+   Add unicodedata/tcollationtable.add.html
+   Remove unicodedata/tcollationtable.remove.html
+   Item unicodedata/tcollationtable.item.html
+   Count unicodedata/tcollationtable.count.html
+   Capacity unicodedata/tcollationtable.capacity.html
   TCollationField unicodedata/tcollationfield.html
   TCollationFields unicodedata/tcollationfields.html
   TUCASortKeyItem unicodedata/tucasortkeyitem.html
@@ -7813,11 +8758,26 @@
   pthread_t unix/pthread_t.html
   tstatfs unix/tstatfs.html
   pstatfs unix/pstatfs.html
+  TTZInfo unix/ttzinfo.html
+  TTZInfoEx unix/ttzinfoex.html
   TFSearchOption unix/tfsearchoption.html
+  GetTzseconds unix/gettzseconds.html
+  Gettzdaylight unix/gettzdaylight.html
+  Gettzname unix/gettzname.html
+  GetTZInfo unix/gettzinfo.html
+  GetTZInfoEx unix/gettzinfoex.html
+  SetTZInfo unix/settzinfo.html
   GetLocalTimezone unix/getlocaltimezone.html
+  RefreshTZInfo unix/refreshtzinfo.html
   ReadTimezoneFile unix/readtimezonefile.html
   GetTimezoneFile unix/gettimezonefile.html
   ReReadLocalTime unix/rereadlocaltime.html
+  UniversalToEpoch unix/universaltoepoch.html
+  LocalToEpoch unix/localtoepoch.html
+  EpochToLocal unix/epochtolocal.html
+  EpochToUniversal unix/epochtouniversal.html
+  JulianToGregorian unix/juliantogregorian.html
+  GregorianToJulian unix/gregoriantojulian.html
   FpExecLE unix/fpexecle.html
   FpExecL unix/fpexecl.html
   FpExecLP unix/fpexeclp.html
@@ -7844,8 +8804,11 @@
   fpStatFS unix/fpstatfs.html
   fpfsync unix/fpfsync.html
   PClose unix/pclose.html
+  Tzseconds unix/tzseconds.html
   tzdaylight unix/tzdaylight.html
   tzname unix/tzname.html
+  TZInfo unix/tzinfo.html
+  TZInfoEx unix/tzinfoex.html
  unixcp unixcp/index.html
   UnixCpMapLimit unixcp/unixcpmaplimit.html
   UnixCpMap unixcp/unixcpmap.html
@@ -7999,7 +8962,7 @@
   sched_param unixtype/sched_param.html
   pthread_attr_t unixtype/pthread_attr_t.html
   _pthread_fastlock unixtype/_pthread_fastlock.html
-  PTHREAD_MUTEX_T unixtype/pthread_mutex_t.html
+  pthread_mutex_t unixtype/pthread_mutex_t.html
   pthread_mutexattr_t unixtype/pthread_mutexattr_t.html
   pthread_cond_t unixtype/pthread_cond_t.html
   pthread_condattr_t unixtype/pthread_condattr_t.html
@@ -8011,11 +8974,6 @@
  unixutil unixutil/index.html
   StringToPPChar unixutil/stringtoppchar.html
   ArrayStringToPPchar unixutil/arraystringtoppchar.html
-  LocalToEpoch unixutil/localtoepoch.html
-  EpochToLocal unixutil/epochtolocal.html
-  JulianToGregorian unixutil/juliantogregorian.html
-  GregorianToJulian unixutil/gregoriantojulian.html
-  Tzseconds unixutil/tzseconds.html
  Variants variants/index.html
   OrdinalVarTypes variants/ordinalvartypes.html
   FloatVarTypes variants/floatvartypes.html
@@ -8556,8 +9514,9 @@
 0MFrom
 0MUnsafeInTo
 0MInTo
-#rtl.sysutils.TANSISTRINGBUILDER #rtl.System.TObject
+#rtl.sysutils.TAnsiStringBuilder #rtl.System.TObject
 1MDefaultCapacity
+1MTCharEnumerator
 1MGetCapacity
 1MSetCapacity
 1MGetC
@@ -8582,6 +9541,7 @@
 3MCopyTo
 3MEnsureCapacity
 3MEquals
+3MGetEnumerator
 3MInsert
 3MRemove
 3MReplace
@@ -8590,8 +9550,9 @@
 3PLength rw
 3PCapacity rw
 3PMaxCapacity r
-#rtl.sysutils.TUNICODESTRINGBUILDER #rtl.System.TObject
+#rtl.sysutils.TUnicodeStringBuilder #rtl.System.TObject
 1MDefaultCapacity
+1MTCharEnumerator
 1MGetCapacity
 1MSetCapacity
 1MGetC
@@ -8616,6 +9577,7 @@
 3MCopyTo
 3MEnsureCapacity
 3MEquals
+3MGetEnumerator
 3MInsert
 3MRemove
 3MReplace
@@ -8636,6 +9598,7 @@
 3MCreateResHelp
 3MCreateResFmtHelp
 3MToString
+3MGetBaseException
 3PHelpContext rw
 3PMessage rw
 #rtl.sysutils.EExternal #rtl.sysutils.Exception
@@ -8679,6 +9642,7 @@
 #rtl.sysutils.EInvalidContainer #rtl.sysutils.Exception
 #rtl.sysutils.EInvalidInsert #rtl.sysutils.Exception
 #rtl.sysutils.EPackageError #rtl.sysutils.Exception
+#rtl.sysutils.ECFError #rtl.sysutils.Exception
 #rtl.sysutils.EOSError #rtl.sysutils.Exception
 3VErrorCode
 #rtl.sysutils.ESafecallException #rtl.sysutils.Exception
@@ -8686,6 +9650,10 @@
 #rtl.sysutils.ENoWideStringSupport #rtl.sysutils.Exception
 #rtl.sysutils.ENoDynLibsSupport #rtl.sysutils.Exception
 #rtl.sysutils.EProgrammerNotFound #rtl.sysutils.Exception
+#rtl.sysutils.EMonitor #rtl.sysutils.Exception
+#rtl.sysutils.EMonitorLockException #rtl.sysutils.EMonitor
+#rtl.sysutils.ENoMonitorSupportException #rtl.sysutils.EMonitor
+#rtl.sysutils.EObjectDisposed #rtl.sysutils.Exception
 #rtl.sysutils.ENotImplemented #rtl.sysutils.Exception
 #rtl.sysutils.EArgumentException #rtl.sysutils.Exception
 #rtl.sysutils.EArgumentOutOfRangeException #rtl.sysutils.EArgumentException
@@ -8695,8 +9663,15 @@
 #rtl.sysutils.EDirectoryNotFoundException #rtl.sysutils.Exception
 #rtl.sysutils.EFileNotFoundException #rtl.sysutils.Exception
 #rtl.sysutils.EPathNotFoundException #rtl.sysutils.Exception
+#rtl.sysutils.EInOutArgumentException #rtl.sysutils.EArgumentException
+3VPath
+3MCreate
+3MCreateRes
+3MCreateFmt
 #rtl.sysutils.EInvalidOpException #rtl.sysutils.Exception
 #rtl.sysutils.ENoConstructException #rtl.sysutils.Exception
+#rtl.sysutils.EListError #rtl.sysutils.Exception
+#rtl.sysutils.EOperationCancelled #rtl.sysutils.Exception
 #rtl.sysutils.EEncodingError #rtl.sysutils.Exception
 #rtl.sysutils.TEncoding #rtl.System.TObject
 6MTStandardEncoding
@@ -8835,7 +9810,7 @@
 0MNewGuid
 0MToByteArray
 0MToString
-#rtl.sysutils.TStringHelper 
+#rtl.sysutils.TAnsiStringHelper 
 1MGetChar
 1MGetLength
 3MEmpty
@@ -8896,6 +9871,202 @@
 3MTrimStart
 3PChars r
 3PLength r
+#rtl.sysutils.TWideStringHelper 
+1MGetChar
+1MGetLength
+3MEmpty
+3MCompare
+3MCompareOrdinal
+3MCompareText
+3MCopy
+3MCreate
+3MEndsText
+3MEquals
+3MFormat
+3MIsNullOrEmpty
+3MIsNullOrWhiteSpace
+3MJoin
+3MLowerCase
+3MParse
+3MToBoolean
+3MToDouble
+3MToExtended
+3MToInt64
+3MToInteger
+3MToSingle
+3MUpperCase
+3MCompareTo
+3MContains
+3MCopyTo
+3MCountChar
+3MDeQuotedString
+3MEndsWith
+3MGetHashCode
+3MIndexOf
+3MIndexOfUnQuoted
+3MIndexOfAny
+3MIndexOfAnyUnquoted
+3MInsert
+3MIsDelimiter
+3MIsEmpty
+3MLastDelimiter
+3MLastIndexOf
+3MLastIndexOfAny
+3MPadLeft
+3MPadRight
+3MQuotedString
+3MRemove
+3MReplace
+3MSplit
+3MStartsWith
+3MSubstring
+3MToCharArray
+3MToLower
+3MToLowerInvariant
+3MToUpper
+3MToUpperInvariant
+3MTrim
+3MTrimLeft
+3MTrimRight
+3MTrimEnd
+3MTrimStart
+3PChars r
+3PLength r
+#rtl.sysutils.TUnicodeStringHelper 
+1MGetChar
+1MGetLength
+3MEmpty
+3MCompare
+3MCompareOrdinal
+3MCompareText
+3MCopy
+3MCreate
+3MEndsText
+3MEquals
+3MFormat
+3MIsNullOrEmpty
+3MIsNullOrWhiteSpace
+3MJoin
+3MLowerCase
+3MParse
+3MToBoolean
+3MToDouble
+3MToExtended
+3MToInt64
+3MToInteger
+3MToSingle
+3MUpperCase
+3MCompareTo
+3MContains
+3MCopyTo
+3MCountChar
+3MDeQuotedString
+3MEndsWith
+3MGetHashCode
+3MIndexOf
+3MIndexOfUnQuoted
+3MIndexOfAny
+3MIndexOfAnyUnquoted
+3MInsert
+3MIsDelimiter
+3MIsEmpty
+3MLastDelimiter
+3MLastIndexOf
+3MLastIndexOfAny
+3MPadLeft
+3MPadRight
+3MQuotedString
+3MRemove
+3MReplace
+3MSplit
+3MStartsWith
+3MSubstring
+3MToCharArray
+3MToLower
+3MToLowerInvariant
+3MToUpper
+3MToUpperInvariant
+3MTrim
+3MTrimLeft
+3MTrimRight
+3MTrimEnd
+3MTrimStart
+3PChars r
+3PLength r
+#rtl.sysutils.TShortStringHelper 
+1MGetChar
+1MGetLength
+3MEmpty
+3MCompare
+3MCompareOrdinal
+3MCompareText
+3MCopy
+3MCreate
+3MEndsText
+3MEquals
+3MFormat
+3MIsNullOrEmpty
+3MIsNullOrWhiteSpace
+3MJoin
+3MLowerCase
+3MParse
+3MToBoolean
+3MToDouble
+3MToExtended
+3MToInt64
+3MToInteger
+3MToSingle
+3MUpperCase
+3MCompareTo
+3MContains
+3MCopyTo
+3MCountChar
+3MDeQuotedString
+3MEndsWith
+3MGetHashCode
+3MIndexOf
+3MIndexOfUnQuoted
+3MIndexOfAny
+3MIndexOfAnyUnquoted
+3MInsert
+3MIsDelimiter
+3MIsEmpty
+3MLastDelimiter
+3MLastIndexOf
+3MLastIndexOfAny
+3MPadLeft
+3MPadRight
+3MQuotedString
+3MRemove
+3MReplace
+3MSplit
+3MStartsWith
+3MSubstring
+3MToCharArray
+3MToLower
+3MToLowerInvariant
+3MToUpper
+3MToUpperInvariant
+3MTrim
+3MTrimLeft
+3MTrimRight
+3MTrimEnd
+3MTrimStart
+3PChars r
+3PLength r
+#rtl.sysutils.TCurrencyHelper 
+1MGetMaxValue
+1MGetMinValue
+3MCeil
+3MFloor
+3MFrac
+3MParse
+3MSize
+3MToString
+3MTrunc
+3MTryParse
+3PMaxValue r
+3PMinValue r
 #rtl.sysutils.TSingleHelper 
 1MGetB
 1MGetW
@@ -9002,12 +10173,20 @@
 3PExp rw
 3PFrac rw
 #rtl.sysutils.TByteHelper 
-3MMaxValue
-3MMinValue
+0MMaxValue
+0MMinValue
+0MMaxBit
+0MMinBit
+0MMaxNibble
+0MMinNibble
 3MParse
 3MSize
 3MToString
 3MTryParse
+2MGetBit
+2MPutBit
+2MGetNibble
+2MPutNibble
 3MToBoolean
 3MToDouble
 3MToExtended
@@ -9018,13 +10197,27 @@
 3MClearBit
 3MToggleBit
 3MTestBit
+3MClear
+3MHighestSetBitPos
+3MLowestSetBitPos
+3MSetBitsCount
+3PBits rw
+3PNibbles rw
 #rtl.sysutils.TShortIntHelper 
-3MMaxValue
-3MMinValue
+0MMaxValue
+0MMinValue
+0MMaxBit
+0MMinBit
+0MMaxNibble
+0MMinNibble
 3MParse
 3MSize
 3MToString
 3MTryParse
+2MGetBit
+2MPutBit
+2MGetNibble
+2MPutNibble
 3MToBoolean
 3MToDouble
 3MToExtended
@@ -9035,30 +10228,31 @@
 3MClearBit
 3MToggleBit
 3MTestBit
-#rtl.sysutils.TSmallIntHelper 
-3MMaxValue
-3MMinValue
-3MParse
-3MSize
-3MToString
-3MTryParse
-3MToBoolean
-3MToBinString
-3MToHexString
-3MToSingle
-3MToDouble
-3MToExtended
-3MSetBit
-3MClearBit
-3MToggleBit
-3MTestBit
+3MClear
+3MHighestSetBitPos
+3MLowestSetBitPos
+3MSetBitsCount
+3PBits rw
+3PNibbles rw
 #rtl.sysutils.TWordHelper 
-3MMaxValue
-3MMinValue
+0MMaxValue
+0MMinValue
+0MMaxBit
+0MMinBit
+0MMaxNibble
+0MMinNibble
+0MMaxByte
+0MMinByte
 3MParse
 3MSize
 3MToString
 3MTryParse
+2MGetBit
+2MPutBit
+2MGetNibble
+2MPutNibble
+2MGetByte
+2MPutByte
 3MToBoolean
 3MToDouble
 3MToExtended
@@ -9069,13 +10263,72 @@
 3MClearBit
 3MToggleBit
 3MTestBit
+3MClear
+3MHighestSetBitPos
+3MLowestSetBitPos
+3MSetBitsCount
+3PBits rw
+3PNibbles rw
+3PBytes rw
+#rtl.sysutils.TSmallIntHelper 
+0MMaxValue
+0MMinValue
+0MMaxBit
+0MMinBit
+0MMaxNibble
+0MMinNibble
+0MMaxByte
+0MMinByte
+3MParse
+3MSize
+3MToString
+3MTryParse
+2MGetBit
+2MPutBit
+2MGetNibble
+2MPutNibble
+2MGetByte
+2MPutByte
+3MToBoolean
+3MToBinString
+3MToHexString
+3MToSingle
+3MToDouble
+3MToExtended
+3MSetBit
+3MClearBit
+3MToggleBit
+3MTestBit
+3MClear
+3MHighestSetBitPos
+3MLowestSetBitPos
+3MSetBitsCount
+3PBits rw
+3PNibbles rw
+3PBytes rw
 #rtl.sysutils.TCardinalHelper 
-3MMaxValue
-3MMinValue
+0MMaxValue
+0MMinValue
+0MMaxBit
+0MMinBit
+0MMaxNibble
+0MMinNibble
+0MMaxByte
+0MMinByte
+0MMaxWord
+0MMinWord
 3MParse
 3MSize
 3MToString
 3MTryParse
+2MGetBit
+2MPutBit
+2MGetNibble
+2MPutNibble
+2MGetByte
+2MPutByte
+2MGetWord
+2MPutWord
 3MToBoolean
 3MToDouble
 3MToExtended
@@ -9086,13 +10339,33 @@
 3MClearBit
 3MToggleBit
 3MTestBit
+3MClear
+3MHighestSetBitPos
+3MLowestSetBitPos
+3MSetBitsCount
+3PBits rw
+3PNibbles rw
+3PBytes rw
+3PWords rw
 #rtl.sysutils.TIntegerHelper 
-3MMaxValue
-3MMinValue
+0MMaxValue
+0MMinValue
+0MMaxBit
+0MMinBit
+0MMaxNibble
+0MMinNibble
+0MMaxByte
+0MMinByte
 3MSize
 3MToString
 3MParse
 3MTryParse
+2MGetBit
+2MPutBit
+2MGetNibble
+2MPutNibble
+2MGetByte
+2MPutByte
 3MToBoolean
 3MToDouble
 3MToExtended
@@ -9103,13 +10376,36 @@
 3MClearBit
 3MToggleBit
 3MTestBit
-#rtl.sysutils.TInt64Helper 
-3MMaxValue
-3MMinValue
-3MParse
+3MClear
+3MHighestSetBitPos
+3MLowestSetBitPos
+3MSetBitsCount
+3PBits rw
+3PNibbles rw
+3PBytes rw
+#rtl.sysutils.TLongIntHelper 
+0MMaxValue
+0MMinValue
+0MMaxBit
+0MMinBit
+0MMaxNibble
+0MMinNibble
+0MMaxByte
+0MMinByte
+0MMaxWord
+0MMinWord
 3MSize
 3MToString
+3MParse
 3MTryParse
+2MGetBit
+2MPutBit
+2MGetNibble
+2MPutNibble
+2MGetByte
+2MPutByte
+2MGetWord
+2MPutWord
 3MToBoolean
 3MToDouble
 3MToExtended
@@ -9120,13 +10416,41 @@
 3MClearBit
 3MToggleBit
 3MTestBit
+3MClear
+3MHighestSetBitPos
+3MLowestSetBitPos
+3MSetBitsCount
+3PBits rw
+3PNibbles rw
+3PBytes rw
+3PWords rw
 #rtl.sysutils.TQWordHelper 
-3MMaxValue
-3MMinValue
+0MMaxValue
+0MMinValue
+0MMaxBit
+0MMinBit
+0MMaxNibble
+0MMinNibble
+0MMaxByte
+0MMinByte
+0MMaxWord
+0MMinWord
+0MMaxDword
+0MMinDword
 3MParse
 3MSize
 3MToString
 3MTryParse
+2MGetBit
+2MPutBit
+2MGetNibble
+2MPutNibble
+2MGetByte
+2MPutByte
+2MGetWord
+2MPutWord
+2MGetDword
+2MPutDword
 3MToBoolean
 3MToDouble
 3MToExtended
@@ -9137,13 +10461,80 @@
 3MClearBit
 3MToggleBit
 3MTestBit
+3MClear
+3MHighestSetBitPos
+3MLowestSetBitPos
+3MSetBitsCount
+3PBits rw
+3PNibbles rw
+3PBytes rw
+3PWords rw
+3PDWords rw
+#rtl.sysutils.TInt64Helper 
+0MMaxValue
+0MMinValue
+0MMaxBit
+0MMinBit
+0MMaxNibble
+0MMinNibble
+0MMaxByte
+0MMinByte
+0MMaxWord
+0MMinWord
+0MMaxDword
+0MMinDword
+3MParse
+3MSize
+3MToString
+3MTryParse
+2MGetBit
+2MPutBit
+2MGetNibble
+2MPutNibble
+2MGetByte
+2MPutByte
+2MGetWord
+2MPutWord
+2MGetDword
+2MPutDword
+3MToBoolean
+3MToDouble
+3MToExtended
+3MToBinString
+3MToHexString
+3MToSingle
+3MSetBit
+3MClearBit
+3MToggleBit
+3MTestBit
+3MClear
+3MHighestSetBitPos
+3MLowestSetBitPos
+3MSetBitsCount
+3PBits rw
+3PNibbles rw
+3PBytes rw
+3PWords rw
+3PDWords rw
 #rtl.sysutils.TNativeIntHelper 
-3MMaxValue
-3MMinValue
+0MMaxValue
+0MMinValue
+0MMaxBit
+0MMinBit
+0MMaxNibble
+0MMinNibble
+0MMaxByte
+0MMinByte
 3MParse
 3MSize
 3MToString
 3MTryParse
+2MGetBit
+2MPutBit
+2MGetNibble
+2MPutNibble
+2MGetByte
+2MPutByte
 3MToBoolean
 3MToDouble
 3MToExtended
@@ -9154,13 +10545,32 @@
 3MClearBit
 3MToggleBit
 3MTestBit
+3MClear
+3MHighestSetBitPos
+3MLowestSetBitPos
+3MSetBitsCount
+3PBits rw
+3PNibbles rw
+3PBytes rw
 #rtl.sysutils.TNativeUIntHelper 
-3MMaxValue
-3MMinValue
+0MMaxValue
+0MMinValue
+0MMaxBit
+0MMinBit
+0MMaxNibble
+0MMinNibble
+0MMaxByte
+0MMinByte
 3MParse
 3MSize
 3MToString
 3MTryParse
+2MGetBit
+2MPutBit
+2MGetNibble
+2MPutNibble
+2MGetByte
+2MPutByte
 3MToBoolean
 3MToDouble
 3MToExtended
@@ -9171,6 +10581,13 @@
 3MClearBit
 3MToggleBit
 3MTestBit
+3MClear
+3MHighestSetBitPos
+3MLowestSetBitPos
+3MSetBitsCount
+3PBits rw
+3PNibbles rw
+3PBytes rw
 #rtl.sysutils.TBooleanHelper 
 3MParse
 3MSize
@@ -9395,7 +10812,6 @@
 #rtl.Classes.EMethodNotFound #rtl.Classes.EFilerError
 #rtl.Classes.EInvalidImage #rtl.Classes.EFilerError
 #rtl.Classes.EResNotFound #rtl.sysutils.Exception
-#rtl.Classes.EListError #rtl.sysutils.Exception
 #rtl.Classes.EBitsError #rtl.sysutils.Exception
 #rtl.Classes.EStringListError #rtl.sysutils.Exception
 #rtl.Classes.EComponentError #rtl.sysutils.Exception
@@ -9446,6 +10862,7 @@
 3MExtract
 3MFirst
 3MGetEnumerator
+3MContains
 3MIndexOf
 3MIndexOfItem
 3MInsert
@@ -9502,6 +10919,7 @@
 3MExtract
 3MFirst
 3MGetEnumerator
+3MContains
 3MIndexOf
 3MInsert
 3MLast
@@ -9531,7 +10949,9 @@
 1VFSize
 1VFBSize
 1VfindIndex
-1VfindState
+1VfindXorMask
+1MScanFor1
+1MScanFor1Rev
 1MSetBit
 1MSetSize
 2MCheckBitIndex
@@ -9762,7 +11182,10 @@
 3MGetEnumerator
 3MGetNameValue
 3MGetText
+3MContains
+3MContainsObject
 3MIndexOf
+3MContainsName
 3MIndexOfName
 3MIndexOfObject
 3MInsert
@@ -9839,8 +11262,11 @@
 2MSetUpdateState
 2MInsertItem
 2MDoCompareText
+2MDoAddObject
+3MCreate
 3MDestroy
 3MAdd
+3MAddObject
 3MClear
 3MDelete
 3MExchange
@@ -9925,6 +11351,7 @@
 1VFFileName
 3MCreate
 3MDestroy
+3MFlush
 3PFileName r
 #rtl.Classes.TCustomMemoryStream #rtl.Classes.TStream
 1VFMemory
@@ -10027,6 +11454,7 @@
 3MReadBinary
 3MReadFloat
 3MReadSingle
+3MReadDouble
 3MReadDate
 3MReadCurrency
 3MReadIdent
@@ -10065,6 +11493,7 @@
 3MReadBinary
 3MReadFloat
 3MReadSingle
+3MReadDouble
 3MReadDate
 3MReadCurrency
 3MReadIdent
@@ -10122,6 +11551,7 @@
 3MEndOfList
 3MEndReferences
 3MFixupReferences
+3MSkipValue
 3MNextValue
 3MRead
 3MReadBoolean
@@ -10133,6 +11563,7 @@
 3MReadComponents
 3MReadFloat
 3MReadSingle
+3MReadDouble
 3MReadDate
 3MReadCurrency
 3MReadIdent
@@ -10188,11 +11619,14 @@
 3MWriteWideString
 3MWriteUnicodeString
 #rtl.Classes.TBinaryObjectWriter #rtl.Classes.TAbstractObjectWriter
+3MTBOWVersion
+3MUnitnameSeparator
 2VFStream
 2VFBuffer
 2VFBufSize
 2VFBufPos
 2VFBufEnd
+2VFVersion
 2MWriteWord
 2MWriteDWord
 2MWriteQWord
@@ -10225,6 +11659,7 @@
 3MWriteWideString
 3MWriteUnicodeString
 3MWriteVariant
+3PVersion rw
 #rtl.Classes.TTextObjectWriter #rtl.Classes.TAbstractObjectWriter
 #rtl.Classes.TWriter #rtl.Classes.TFiler
 1VFDriver
@@ -10351,6 +11786,7 @@
 1VFOnTerminate
 1VFFatalException
 1VFExternalThread
+1VFThreadQueueLockCounted
 1VFSynchronizeEntry
 1MGetCurrentThread
 1MGetIsSingleProcessor
@@ -10388,6 +11824,7 @@
 3MSleep
 3MYield
 3MGetSystemTimes
+3MGetCPUUsage
 3MGetTickCount
 3MGetTickCount64
 3MExecuteInThread
@@ -10397,7 +11834,9 @@
 3MSuspend
 3MTerminate
 3MWaitFor
+3MCurrentIsMain
 3PCurrentThread r
+3PCurrent r
 3PProcessorCount r
 3PIsSingleProcessor r
 3PFreeOnTerminate rw
@@ -10535,10 +11974,14 @@
 1VFOnChange
 1VFOnExecute
 1VFOnUpdate
+1MSetActionComponent
 2VFClients
 2MChange
+2MNotification
 2MSetOnExecute
 2POnChange rw
+2MClientCount
+2MGetClient
 3MCreate
 3MDestroy
 3MHandlesTarget
@@ -10548,9 +11991,11 @@
 3MRegisterChanges
 3MUnRegisterChanges
 3MUpdate
+3MSuspended
 3PActionComponent rw
 3POnExecute rw
 3POnUpdate rw
+3PClients r
 #rtl.Classes.IInterfaceList #rtl.System.IUnknown
 0MGet
 0MGetCapacity
@@ -10579,7 +12024,9 @@
 3MGetCurrent
 3MMoveNext
 3PCurrent r
-#rtl.Classes.TInterfaceList #rtl.System.TInterfacedObject,#rtl.Classes.IInterfaceList
+#rtl.Classes.IInterfaceListEx #rtl.Classes.IInterfaceList
+0MGetEnumerator
+#rtl.Classes.TInterfaceList #rtl.System.TInterfacedObject,#rtl.Classes.IInterfaceList,#rtl.Classes.IInterfaceListEx
 1VFList
 2MGet
 2MGetCapacity
@@ -10811,6 +12258,125 @@
 0Mdeterminant
 0Minverse
 0Mtranspose
+#rtl.DateUtils.TDateTimeHelper 
+1MGetDay
+1MGetDayOfWeek
+1MGetDayOfYear
+1MGetHour
+1MGetMillisecond
+1MGetMinute
+1MGetMonth
+1MGetSecond
+1MGetYear
+1MGetNow
+1MGetToday
+1MGetTomorrow
+1MGetYesterDay
+1MGetUnixTime
+1MGetTotalSecounds
+1MParse
+1MParseLocal
+3MCreate
+3MCreateLocal
+3MCreateUnixTime
+3MCreateTotalSeconds
+3PNow r
+3PToday r
+3PYesterday r
+3PTomorrow r
+3MGetDate
+3MGetTime
+3MToString
+3MFormat
+3MStartOfYear
+3MEndOfYear
+3MStartOfMonth
+3MEndOfMonth
+3MStartOfWeek
+3MEndOfWeek
+3MStartOfDay
+3MEndOfDay
+3MAddYears
+3MAddMonths
+3MAddDays
+3MAddHours
+3MAddMinutes
+3MAddSeconds
+3MAddMilliseconds
+3MCompareTo
+3MEquals
+3MIsSameDay
+3MInRange
+3MIsInLeapYear
+3MIsToday
+3MIsAM
+3MIsPM
+3MYearsBetween
+3MMonthsBetween
+3MWeeksBetween
+3MDaysBetween
+3MHoursBetween
+3MMinutesBetween
+3MSecondsBetween
+3MMilliSecondsBetween
+3MWithinPastYears
+3MWithinPastMonths
+3MWithinPastWeeks
+3MWithinPastDays
+3MWithinPastHours
+3MWithinPastMinutes
+3MWithinPastSeconds
+3MWithinPastMilliSeconds
+3MWithinYears
+3MWithinMonths
+3MWithinWeeks
+3MWithinDays
+3MWithinHours
+3MWithinMinutes
+3MWithinSeconds
+3MWithinMilliseconds
+3PDate r
+3PTime r
+3PDayOfWeek r
+3PDayOfYear r
+3PYear r
+3PMonth r
+3PDay r
+3PHour r
+3PMinute r
+3PSecond r
+3PMillisecond r
+3PUnixTime r
+3PTotalSeconds r
+#rtl.DateUtils.ELocalTimeInvalid #rtl.sysutils.Exception
+#rtl.DateUtils.EDateTimeException #rtl.sysutils.Exception
+#rtl.DateUtils.TTimeZone #rtl.System.TObject
+1V_Local
+1MGetUtcOffsetInSeconds
+1MGetCurrentAbbreviation
+1MGetCurrentDisplayName
+1MGetCurrentUtcOffset
+2MDoGetID
+2MDoGetDisplayName
+2MDoGetOffsetsAndType
+3MInit
+3MDone
+3MGetUtcOffset
+3MToUniversalTime
+3MToLocalTime
+3MGetDisplayName
+3MGetAbbreviation
+3MGetLocalTimeType
+3MHasDST
+3MIsStandardTime
+3MIsInvalidTime
+3MIsAmbiguousTime
+3MIsDaylightTime
+3PID r
+3PDisplayName r
+3PAbbreviation r
+3PUtcOffset r
+3PLocal r
 #rtl.Variants.EVariantParamNotFoundError #rtl.sysutils.EVariantError
 #rtl.Variants.EVariantInvalidOpError #rtl.sysutils.EVariantError
 #rtl.Variants.EVariantTypeCastError #rtl.sysutils.EVariantError
